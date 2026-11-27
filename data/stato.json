@@ -1,0 +1,107 @@
+{
+  "ultimoAggiornamento": "2026-11-27T08:18:31.791Z",
+  "dataRaccolta": "2026-11-27",
+  "totaleNotizie": 137,
+  "notizieValide": 87,
+  "notizieScartate": 50,
+  "nuoveAggiunte": 1,
+  "archiviate": 0,
+  "fonti": [
+    {
+      "id": "crossref-pse",
+      "nome": "Psychology of Sport and Exercise",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 13,
+      "errore": null
+    },
+    {
+      "id": "crossref-jasp",
+      "nome": "Journal of Applied Sport Psychology",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 12,
+      "errore": null
+    },
+    {
+      "id": "crossref-jsep",
+      "nome": "Journal of Sport and Exercise Psychology",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 5,
+      "errore": null
+    },
+    {
+      "id": "crossref-sepp",
+      "nome": "Sport, Exercise, and Performance Psychology",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 8,
+      "errore": null
+    },
+    {
+      "id": "crossref-ijsep",
+      "nome": "International Journal of Sport and Exercise Psychology",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 17,
+      "errore": null
+    },
+    {
+      "id": "crossref-tsp",
+      "nome": "The Sport Psychologist",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 3,
+      "errore": null
+    },
+    {
+      "id": "crossref-jcsp",
+      "nome": "Journal of Clinical Sport Psychology",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 1,
+      "errore": null
+    },
+    {
+      "id": "crossref-irsep",
+      "nome": "International Review of Sport and Exercise Psychology",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 2,
+      "errore": null
+    },
+    {
+      "id": "pubmed",
+      "nome": "PubMed (ricerca accademica)",
+      "categoria": "studi",
+      "stato": "ok",
+      "trovate": 60,
+      "errore": null
+    },
+    {
+      "id": "psyarxiv",
+      "nome": "PsyArXiv (preprint)",
+      "categoria": "preprint",
+      "stato": "ok",
+      "trovate": 11,
+      "errore": null
+    },
+    {
+      "id": "gnews-it",
+      "nome": "Google News (Italiano)",
+      "categoria": "divulgazione",
+      "stato": "ok",
+      "trovate": 3,
+      "errore": null
+    },
+    {
+      "id": "gnews-en",
+      "nome": "Google News (Inglese)",
+      "categoria": "divulgazione",
+      "stato": "ok",
+      "trovate": 2,
+      "errore": null
+    }
+  ]
+}

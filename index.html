@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Osservatorio Psicologia dello Sport</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-title-block">
+          <h1>Osservatorio Psicologia dello Sport</h1>
+          <p class="subtitle">
+            Studi pubblicati, preprint e divulgazione selezionati automaticamente ogni mattina
+          </p>
+          <p class="meta-status">
+            Ultimo aggiornamento: <strong id="last-updated">—</strong>
+            <span class="dot-sep" aria-hidden="true">·</span>
+            <span id="header-counts">Caricamento…</span>
+          </p>
+        </div>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            id="btn-theme-quick"
+            class="btn btn-ghost"
+            aria-label="Cambia tema chiaro o scuro"
+            title="Cambia tema chiaro o scuro"
+          >
+            <span id="theme-icon" aria-hidden="true">🌙</span>
+            <span class="btn-label-desktop">Tema</span>
+          </button>
+          <button type="button" id="btn-how-it-works" class="btn btn-secondary">
+            Come funziona
+          </button>
+          <button type="button" id="btn-settings" class="btn btn-secondary">
+            Impostazioni
+          </button>
+        </div>
+      </div>
+
+      <div class="container banners-wrap">
+        <div id="source-error-banner" class="banner banner-warning" role="status" hidden>
+          <span class="banner-icon" aria-hidden="true">⚠️</span>
+          <span id="source-error-text"></span>
+        </div>
+
+        <div id="new-items-banner" class="banner banner-info" role="status" hidden>
+          <span class="banner-text">
+            <span class="badge-new-inline">Nuova</span>
+            <span id="new-items-text"></span>
+          </span>
+          <button type="button" id="btn-mark-seen" class="btn btn-small">
+            Segna come viste
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Ricerca e filtri">
+      <div class="container">
+        <div class="search-row">
+          <label class="visually-hidden" for="search-input">
+            Cerca tra le notizie
+          </label>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Cerca per titolo, abstract, rivista o motivo…"
+            autocomplete="off"
+          />
+          <button
+            type="button"
+            id="btn-clear-search"
+            class="btn btn-ghost btn-clear"
+            hidden
+          >
+            Pulisci
+          </button>
+        </div>
+
+        <div class="preset-bar" role="tablist" aria-label="Filtri rapidi">
+          <button
+            type="button"
+            class="preset-btn is-active"
+            data-preset="da-leggere"
+            role="tab"
+            aria-selected="true"
+          >
+            Da leggere
+            <span class="preset-count" data-count-for="da-leggere">0</span>
+          </button>
+          <button
+            type="button"
+            class="preset-btn"
+            data-preset="selezione"
+            role="tab"
+            aria-selected="false"
+          >
+            La mia selezione
+            <span class="preset-count" data-count-for="selezione">0</span>
+          </button>
+          <button
+            type="button"
+            class="preset-btn"
+            data-preset="meglio-settimana"
+            role="tab"
+            aria-selected="false"
+          >
+            Meglio della settimana
+            <span class="preset-count" data-count-for="meglio-settimana">0</span>
+          </button>
+          <button
+            type="button"
+            class="preset-btn"
+            data-preset="solo-studi"
+            role="tab"
+            aria-selected="false"
+          >
+            Solo studi
+            <span class="preset-count" data-count-for="solo-studi">0</span>
+          </button>
+          <button
+            type="button"
+            class="preset-btn"
+            data-preset="divulgazione"
+            role="tab"
+            aria-selected="false"
+          >
+            Divulgazione
+            <span class="preset-count" data-count-for="divulgazione">0</span>
+          </button>
+          <button
+            type="button"
+            class="preset-btn"
+            data-preset="preferiti"
+            role="tab"
+            aria-selected="false"
+          >
+            Preferiti
+            <span class="preset-count" data-count-for="preferiti">0</span>
+          </button>
+          <button
+            type="button"
+            class="preset-btn"
+            data-preset="scartate"
+            role="tab"
+            aria-selected="false"
+          >
+            Scartate
+            <span class="preset-count" data-count-for="scartate">0</span>
+          </button>
+        </div>
+
+        <div class="toolbar-row">
+          <p id="results-summary" class="results-summary">Caricamento notizie…</p>
+          <button
+            type="button"
+            id="btn-toggle-advanced"
+            class="btn btn-ghost btn-small"
+            aria-expanded="false"
+            aria-controls="advanced-panel"
+          >
+            Filtri avanzati
+            <span id="advanced-active-badge" class="dot-active" hidden></span>
+          </button>
+        </div>
+
+        <div id="advanced-panel" class="advanced-panel" hidden>
+          <div class="advanced-grid">
+            <div class="field">
+              <label for="filter-category">Categoria</label>
+              <select id="filter-category">
+                <option value="tutte">Tutte le categorie</option>
+                <option value="studi">Studi pubblicati</option>
+                <option value="preprint">Preprint</option>
+                <option value="divulgazione">Divulgazione</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="filter-source">Fonte</label>
+              <select id="filter-source">
+                <option value="tutte">Tutte le fonti</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="filter-period">Periodo</label>
+              <select id="filter-period">
+                <option value="tutto">Tutto il periodo</option>
+                <option value="oggi">Solo oggi</option>
+                <option value="7">Ultimi 7 giorni</option>
+                <option value="30">Ultimi 30 giorni</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="filter-rating">Giudizio</label>
+              <select id="filter-rating">
+                <option value="tutti">Tutti i giudizi</option>
+                <option value="non-giudicate">Non giudicate</option>
+                <option value="interessante">Interessante</option>
+                <option value="ok">Ok</option>
+                <option value="meh">Meh</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="filter-min-score">Punteggio minimo</label>
+              <select id="filter-min-score">
+                <option value="tutti">Qualsiasi punteggio</option>
+                <option value="3">Almeno 3 punti</option>
+                <option value="5">Almeno 5 punti</option>
+                <option value="7">Almeno 7 punti</option>
+                <option value="9">Almeno 9 punti</option>
+              </select>
+            </div>
+
+            <div class="field field-actions">
+              <button type="button" id="btn-reset-filters" class="btn btn-secondary">
+                Azzera filtri
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="container main-content">
+      <div id="news-container" aria-live="polite"></div>
+
+      <div id="load-more-wrap" class="load-more-wrap" hidden>
+        <button type="button" id="btn-load-more" class="btn btn-primary">
+          Carica altre
+        </button>
+      </div>
+    </main>
+
+    <footer class="site-footer container">
+      <p>
+        Osservatorio personale a costo zero · I tuoi giudizi e preferiti restano salvati solo in questo browser.
+      </p>
+    </footer>
+
+    <!-- Modale Impostazioni -->
+    <div
+      id="modal-settings"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-settings-title"
+      hidden
+    >
+      <div class="modal-backdrop" data-close-modal="modal-settings"></div>
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <h2 id="modal-settings-title">Impostazioni</h2>
+          <button
+            type="button"
+            class="btn btn-ghost btn-icon"
+            data-close-modal="modal-settings"
+            aria-label="Chiudi impostazioni"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <div class="settings-group">
+            <h3>Aspetto e comportamento</h3>
+
+            <label class="toggle-row" for="opt-dark-mode">
+              <span>
+                <strong>Modalità scura</strong>
+                <small>Riduce l'affaticamento visivo con sfondo scuro</small>
+              </span>
+              <input type="checkbox" id="opt-dark-mode" />
+            </label>
+
+            <label class="toggle-row" for="opt-highlight-new">
+              <span>
+                <strong>Evidenzia le novità dall'ultima visita</strong>
+                <small>Mostra l'etichetta "Nuova" sulle notizie appena arrivate</small>
+              </span>
+              <input type="checkbox" id="opt-highlight-new" />
+            </label>
+
+            <label class="toggle-row" for="opt-remember-filters">
+              <span>
+                <strong>Ricorda gli ultimi filtri usati</strong>
+                <small>Ripristina filtro e ricerca quando riapri la pagina</small>
+              </span>
+              <input type="checkbox" id="opt-remember-filters" />
+            </label>
+          </div>
+
+          <div class="settings-group">
+            <h3>Backup dei tuoi giudizi</h3>
+            <p class="settings-note">
+              Giudizi e preferiti sono salvati nel browser di questo dispositivo. Esporta un file JSON per fare una copia di sicurezza o spostarli su un altro dispositivo (es. dal PC al telefono).
+            </p>
+            <p id="backup-stats" class="backup-stats">
+              Giudizi salvati: 0 · Preferiti: 0
+            </p>
+
+            <div class="backup-actions">
+              <button type="button" id="btn-export" class="btn btn-primary">
+                Esporta i miei giudizi
+              </button>
+              <button type="button" id="btn-import" class="btn btn-secondary">
+                Importa i miei giudizi
+              </button>
+              <input
+                type="file"
+                id="input-import-file"
+                accept=".json,application/json"
+                hidden
+              />
+            </div>
+
+            <p id="import-feedback" class="import-feedback" role="status" hidden></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modale Come funziona -->
+    <div
+      id="modal-how"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-how-title"
+      hidden
+    >
+      <div class="modal-backdrop" data-close-modal="modal-how"></div>
+      <div class="modal-dialog modal-dialog-wide">
+        <div class="modal-header">
+          <h2 id="modal-how-title">Come funziona l'Osservatorio</h2>
+          <button
+            type="button"
+            class="btn btn-ghost btn-icon"
+            data-close-modal="modal-how"
+            aria-label="Chiudi guida"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body prose">
+          <h3>1. Raccolta automatica ogni mattina</h3>
+          <p>
+            Uno script gratuito controlla ogni giorno riviste scientifiche, archivi di preprint e testate divulgative sulla psicologia dello sport, unisce i duplicati e conserva qui gli ultimi 90 giorni di notizie.
+          </p>
+
+          <h3>2. Come viene calcolato il punteggio (senza AI)</h3>
+          <p>
+            Ogni notizia riceve un punteggio automatico basato su regole trasparenti e modificabili nel file <code>config/parole-chiave.json</code>:
+          </p>
+          <div id="how-scoring-details"></div>
+
+          <h3>3. Cosa significa "Scartata"</h3>
+          <p>
+            Le notizie sotto la soglia minima non vengono cancellate: restano consultabili nel filtro <strong>Scartate</strong>, così puoi sempre controllare che non sia sfuggito nulla di utile.
+          </p>
+
+          <h3>4. I tuoi giudizi e la privacy</h3>
+          <p>
+            I pulsanti <strong>Interessante</strong>, <strong>Ok</strong>, <strong>Meh</strong> e la stella <strong>Preferiti</strong> salvano tutto solo nella memoria del tuo browser (<code>localStorage</code>). Nessun dato personale viene inviato all'esterno.
+          </p>
+
+          <h3>5. Le fonti controllate</h3>
+          <ul id="how-sources-list" class="sources-list"></ul>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

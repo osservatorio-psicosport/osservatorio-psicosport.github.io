@@ -1,0 +1,41 @@
+name: Raccolta giornaliera
+
+on:
+  schedule:
+    # Ogni giorno alle 05:00 UTC (06:00 ora solare / 07:00 ora legale in Italia)
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  raccolta:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Scarica il repository
+        uses: actions/checkout@v4
+
+      - name: Configura Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Esegui raccolta notizie
+        env:
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+        run: node scripts/raccogli.mjs
+
+      - name: Salva eventuali modifiche in data/
+        run: |
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/
+            DATA_OGGI=$(date -u +"%Y-%m-%d")
+            git commit -m "Raccolta del ${DATA_OGGI}"
+            git push
+          else
+            echo "Nessuna modifica in data/: nessun commit necessario."
+          fi

@@ -1,0 +1,101 @@
+{
+  "soglia": 3,
+  "paroleChiave": [
+    { "parola": "sport psychology", "peso": 3 },
+    { "parola": "psicologia dello sport", "peso": 3 },
+    { "parola": "performance anxiety", "peso": 3 },
+    { "parola": "ansia da prestazione", "peso": 3 },
+    { "parola": "burnout", "peso": 3 },
+    { "parola": "mental toughness", "peso": 3 },
+    { "parola": "mental health", "peso": 3 },
+    { "parola": "self-efficacy", "peso": 3 },
+    { "parola": "team cohesion", "peso": 3 },
+    { "parola": "goal setting", "peso": 3 },
+    { "parola": "overtraining", "peso": 3 },
+    { "parola": "motivation", "peso": 2 },
+    { "parola": "resilience", "peso": 2 },
+    { "parola": "mindfulness", "peso": 2 },
+    { "parola": "imagery", "peso": 2 },
+    {
+      "parola": "flow",
+      "peso": 2,
+      "escludiContesti": [
+        "blood flow",
+        "workflow",
+        "airflow",
+        "cash flow",
+        "inflow",
+        "outflow"
+      ]
+    },
+    { "parola": "talent development", "peso": 2 },
+    { "parola": "youth sport", "peso": 2 },
+    { "parola": "concussion", "peso": 2 },
+    { "parola": "sport anxiety", "peso": 2 },
+    { "parola": "well-being", "peso": 2, "varianti": ["wellbeing"] },
+    {
+      "parola": "psychological",
+      "peso": 2,
+      "varianti": [
+        "psicologico",
+        "psicologica",
+        "psicologici",
+        "psicologiche",
+        "psicologia"
+      ]
+    },
+    { "parola": "athlete", "peso": 1, "varianti": ["athletes", "athletic"] },
+    { "parola": "coach", "peso": 1, "varianti": ["coaches", "coaching"] },
+    { "parola": "injury", "peso": 1, "varianti": ["injuries", "injured"] },
+    { "parola": "atleta", "peso": 1, "varianti": ["atleti"] },
+    { "parola": "allenatore", "peso": 1, "varianti": ["allenatori"] }
+  ],
+  "tipiStudio": [
+    {
+      "tipo": "meta-analisi",
+      "etichetta": "meta-analisi",
+      "peso": 3,
+      "pattern": [
+        "meta-analysis",
+        "meta-analytic",
+        "meta analysis",
+        "meta-analisi"
+      ]
+    },
+    {
+      "tipo": "revisione",
+      "etichetta": "revisione sistematica",
+      "peso": 3,
+      "pattern": [
+        "systematic review",
+        "scoping review",
+        "umbrella review",
+        "revisione sistematica"
+      ]
+    },
+    {
+      "tipo": "rct",
+      "etichetta": "studio randomizzato controllato (RCT)",
+      "peso": 2,
+      "pattern": [
+        "randomized controlled trial",
+        "randomised controlled trial",
+        "randomized control trial",
+        "randomised control trial",
+        "rct"
+      ]
+    }
+  ],
+  "paroleEscluse": [
+    { "parola": "betting", "peso": -5 },
+    { "parola": "scommesse", "peso": -5 },
+    { "parola": "casino", "peso": -5 },
+    { "parola": "gambling", "peso": -3 },
+    { "parola": "sponsored", "peso": -4 },
+    { "parola": "promo code", "peso": -5 },
+    { "parola": "supplemental material", "peso": -12 },
+    { "parola": "acknowledgment", "peso": -12 },
+    { "parola": "erratum", "peso": -12 },
+    { "parola": "corrigendum", "peso": -12 }
+  ]
+}

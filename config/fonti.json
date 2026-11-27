@@ -1,0 +1,147 @@
+{
+  "giorniPredefiniti": 14,
+  "fonti": [
+    {
+      "id": "crossref-pse",
+      "nome": "Psychology of Sport and Exercise",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "1469-0292",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-jasp",
+      "nome": "Journal of Applied Sport Psychology",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "1041-3200",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-jsep",
+      "nome": "Journal of Sport and Exercise Psychology",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "0895-2779",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-sepp",
+      "nome": "Sport, Exercise, and Performance Psychology",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "2157-3905",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-ijsep",
+      "nome": "International Journal of Sport and Exercise Psychology",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "1612-197X",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-tsp",
+      "nome": "The Sport Psychologist",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "0888-4781",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-jcsp",
+      "nome": "Journal of Clinical Sport Psychology",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "1932-9261",
+      "giorni": 30
+    },
+    {
+      "id": "crossref-irsep",
+      "nome": "International Review of Sport and Exercise Psychology",
+      "categoria": "studi",
+      "peso": 3,
+      "attiva": true,
+      "tipo": "crossref",
+      "issn": "1750-984X",
+      "giorni": 30
+    },
+    {
+      "id": "pubmed",
+      "nome": "PubMed (ricerca accademica)",
+      "categoria": "studi",
+      "peso": 1,
+      "attiva": true,
+      "tipo": "pubmed",
+      "giorni": 14,
+      "maxRisultati": 60,
+      "query": "(\"sport psychology\"[Title/Abstract] OR athlete*[Title/Abstract]) AND (motivation[Title/Abstract] OR anxiety[Title/Abstract] OR burnout[Title/Abstract] OR \"mental health\"[Title/Abstract] OR performance[Title/Abstract] OR mindfulness[Title/Abstract] OR resilience[Title/Abstract])"
+    },
+    {
+      "id": "psyarxiv",
+      "nome": "PsyArXiv (preprint)",
+      "categoria": "preprint",
+      "peso": 1,
+      "attiva": true,
+      "tipo": "psyarxiv",
+      "giorni": 14,
+      "maxPagine": 5,
+      "filtroTesto": [
+        "sport",
+        "athlet",
+        "coach",
+        "esport",
+        "exercise",
+        "marathon",
+        "soccer",
+        "football",
+        "basketball",
+        "tennis",
+        "swimming",
+        "cycling",
+        "olympic",
+        "paralympic",
+        "referee",
+        "overtraining",
+        "concussion",
+        "performance anxiety",
+        "physical activity"
+      ]
+    },
+    {
+      "id": "gnews-it",
+      "nome": "Google News (Italiano)",
+      "categoria": "divulgazione",
+      "peso": 0,
+      "attiva": true,
+      "tipo": "rss",
+      "giorni": 14,
+      "url": "https://news.google.com/rss/search?q=%22psicologia+dello+sport%22&hl=it&gl=IT&ceid=IT:it"
+    },
+    {
+      "id": "gnews-en",
+      "nome": "Google News (Inglese)",
+      "categoria": "divulgazione",
+      "peso": 0,
+      "attiva": true,
+      "tipo": "rss",
+      "giorni": 14,
+      "url": "https://news.google.com/rss/search?q=%22sport+psychology%22&hl=en-US&gl=US&ceid=US:en"
+    }
+  ]
+}
