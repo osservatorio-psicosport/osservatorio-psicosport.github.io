@@ -86,9 +86,12 @@
 - Creata l'Organization gratuita e neutra `osservatorio-psicosport` su GitHub (con appartenenza dell'utente impostata come **Private**).
 - Creato il repository pubblico `https://github.com/osservatorio-psicosport/osservatorio-psicosport.github.io` e salvato il Secret `CONTACT_EMAIL` nelle impostazioni Actions.
 - Rigenerata una storia Git locale pulita con autore neutro (`Osservatorio <noreply@osservatorio-psicosport.github.io>`), escluso `.env` tramite `.gitignore` e caricato il progetto su `main`.
+- Attivato **GitHub Pages** su `main` (`/ (root)`) e verificato online su `https://osservatorio-psicosport.github.io/` (`HTTP 200` su tutti i file, **87 notizie valide** e **51 scartate**).
+- Eseguita la prima prova manuale del workflow **Raccolta giornaliera**: conclusa con successo (`48s`) e creazione del commit automatico `9356c26` (`Raccolta del 2026-11-27`) da `github-actions[bot]`.
+- Eliminato definitivamente il repository temporaneo iniziale.
 - Verificato che nessun file destinato al repository pubblico contenga l'email privata né il nome personale dell'utente.
 
 ### Decisioni e punti in attesa
-- In attesa di attivare GitHub Pages su `https://osservatorio-psicosport.github.io/`, testare il workflow automatico sul nuovo repository e rimuovere il repository precedente.
+- **Progetto completato.** In attesa solo della verifica dell'utente dal telefono e del controllo automatico di domani mattina.
 
 
