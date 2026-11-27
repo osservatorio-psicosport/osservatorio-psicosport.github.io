@@ -1,9 +1,9 @@
 {
-  "ultimoAggiornamento": "2026-11-27T08:18:31.791Z",
+  "ultimoAggiornamento": "2026-11-27T10:08:47.909Z",
   "dataRaccolta": "2026-11-27",
-  "totaleNotizie": 137,
+  "totaleNotizie": 138,
   "notizieValide": 87,
-  "notizieScartate": 50,
+  "notizieScartate": 51,
   "nuoveAggiunte": 1,
   "archiviate": 0,
   "fonti": [
@@ -84,7 +84,7 @@
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
       "stato": "ok",
-      "trovate": 11,
+      "trovate": 10,
       "errore": null
     },
     {
@@ -92,7 +92,7 @@
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 3,
+      "trovate": 2,
       "errore": null
     },
     {
