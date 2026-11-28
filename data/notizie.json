@@ -1,5 +1,384 @@
 [
   {
+    "id": "ab962bcf10fdb87b",
+    "titolo": "Effects of a mindfulness intervention on pre-competition mental states in youth athletes: a randomized controlled trial.",
+    "abstract": "INTRODUCTION: Adolescent athletes face heightened pre-competition stress, yet evidence on mindfulness interventions for this population remains limited to isolated psychological outcomes. This study examined the effects of a mindfulness-based intervention on three pre-competition mental states-anxiety, sleep quality, and psychological resilience-while testing sport type and baseline anxiety as…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104854/",
+    "doi": "10.3389/fpsyg.2026.1859465",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 10,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: mindfulness",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "736f64d6dbb2cbc0",
+    "titolo": "Effects of sports mouthguards on masticatory muscle activity in athletes: A systematic review of acute electromyographic and physiological evidence.",
+    "abstract": "OBJECTIVE: To synthesize evidence on the effects of occlusal splints and sports mouthguards on masticatory electromyographic (EMG) activity, tooth wear, and temporomandibular symptoms in athletes. METHODS: Eight databases were searched through June 2026, supplemented by a search without bruxism-related terms (October 2026). Eligible studies involved athletes receiving splints or mouthguards.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102902/",
+    "doi": "10.1080/08869634.2026.2770132",
+    "fonte": "pubmed",
+    "rivista": "Cranio : the journal of craniomandibular practice",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-11-27",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "63d5e8ded3718b2a",
+    "titolo": "Feasibility and acceptability of Ever-Steady, an AI-supported conversational coaching app for exercise engagement in Parkinson's disease: a single-arm mixed-methods study",
+    "abstract": "Background. Regular exercise confers benefits for motor symptoms and quality of life in Parkinson's disease; however, long-term adherence remains a substantial challenge. Ever-Steady is a web-based application, co-produced with people with Parkinson's, that combines personalised goal setting, conversational activity logging with an artificial intelligence (AI) coaching companion (\"Mr Steady\"),…",
+    "url": "https://osf.io/preprints/psyarxiv/wzvru_v1/",
+    "doi": "10.31234/osf.io/wzvru_v1",
+    "fonte": "psyarxiv",
+    "rivista": "PsyArXiv",
+    "categoria": "preprint",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-27",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 5,
+    "motivi": [
+      "+3 parola chiave: goal setting",
+      "+1 parola chiave: coach",
+      "+1 preprint (PsyArXiv)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "d93e98da06fb94a7",
+    "titolo": "Effects of acute caffeine ingestion on sport-specific skills, physical performance, on-field competition performance, and perceived fatigue in team sport athletes: a systematic review and meta-analysis.",
+    "abstract": "BACKGROUND: Caffeine is widely used by team-sport athletes, but its effects across sport-specific skills, physical performance, on-field competition performance, and perceived fatigue remain unclear. This systematic review and meta-analysis assessed acute caffeine effects across these four domains. METHODS: Following PRISMA 2020 and a preregistered protocol (OSF: 10.17605/OSF.IO/2BZ86), PubMed,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101109/",
+    "doi": "10.3389/fnut.2026.1943680",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in nutrition",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "05df66400100680c",
+    "titolo": "The Effects of Myofascial Release Techniques on Upper-Limb Mobility, Sensorimotor Function, and Performance in Female Volleyball Players.",
+    "abstract": "BACKGROUND: This study investigated the long-term effects of roller-based myofascial release (MFR) in volleyball players. HYPOTHESIS: MFR techniques would have beneficial effects compared with sham MFR in the shoulder and elbow regions of female volleyball players. STUDY DESIGN: Randomized controlled trial. LEVEL OF EVIDENCE: Level 2. METHODS: A total of 54 healthy female volleyball athletes…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099903/",
+    "doi": "10.1177/19417381261506188",
+    "fonte": "pubmed",
+    "rivista": "Sports health",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-11-26",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ebbd272bb257c9ab",
+    "titolo": "Acute Metabolic Responses to High-Intensity Dragon Boat Competition in Elite Female Athletes: A Urine Metabolomics Study.",
+    "abstract": "PURPOSE: There remains a substantial knowledge gap in exercise metabolomics research involving elite female athletes, particularly regarding acute metabolic responses under real-world competition conditions. In the present study, a nontargeted urinary metabolomics approach was employed to characterize the acute metabolic responses of world-class female dragon boat athletes following…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103400/",
+    "doi": "10.1123/ijspp.2026-0203",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physiology and performance",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-26",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "e9b2d611d16e6f1d",
+    "titolo": "Decoding the mechanical signature: a systems-based framework for athlete profiling in sports rehabilitation.",
+    "abstract": "Athlete profiling during rehabilitation is the cornerstone of implementing effective goal-directed interventions that look beyond localized pathology. Traditional rehabilitation often falls into a \"reductionist trap,\" conflating physical capacity, such as strength symmetry, with functional application. While technological advancements have led to an exponential increase in data, practitioners…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103325/",
+    "doi": "10.1016/j.ptsp.2026.102022",
+    "fonte": "pubmed",
+    "rivista": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-26",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "177db42958a0aad8",
+    "titolo": "Explainable Multimodal Machine Learning Estimates Weekly Countermovement Jump Readiness in Collegiate Badminton Players.",
+    "abstract": "Longitudinal athlete monitoring generates repeated information on training exposure, physiological status, sleep, and perceived recovery, but the extent to which these domains jointly estimate short-term neuromuscular readiness remains uncertain. This prospective longitudinal study evaluated an explainable multimodal machine-learning framework for estimating weekly countermovement-jump (CMJ)…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43102266/",
+    "doi": "10.3791/75519",
+    "fonte": "pubmed",
+    "rivista": "Journal of visualized experiments : JoVE",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-20",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "75fd93d83bc95a2a",
+    "titolo": "The relationship between sport flow and problematic short-form video application use among college students: sequential indirect effects via recovery experience and attentional control - Frontiers",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTy1zTGxMUGpBbS1EV3lmR1F0X19udXBBdmthUTVzYUFYZWdXaUcxaDZ3X2UtYWVZZHVVV3hkOFN0VThWN0R0Ti1MRWhXbENSTmxKRDNkQWd6anBXSkFJazlCZU8tZDFVUFdZNE9zNWdXVGw5R29tbjAxanJHeGppQzJ3eDdKM2ZLNTRWNmJBM19iQQ?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Frontiers",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-11-15",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+2 parola chiave: flow"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "47f8752b79a9b264",
+    "titolo": "Interleukin-6 and cortisol responses following a short- and long-term cycling test in team athletes with different cardiorespiratory fitness levels.",
+    "abstract": "BACKGROUND: This study investigated the effects of short- and long-term cycling exercise on salivary cortisol and IL-6 responses in team athletes with varying cardiorespiratory fitness levels. METHODS: Twenty-seven athletes were categorized into three fitness groups based on estimated VO 2max : very poor/poor (V/P), fair/good (F/G), and excellent/superior (E/S). Participants completed two…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099682/",
+    "doi": "10.1186/s13102-026-02043-7",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-04",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d1b7d5bdf35de44c",
+    "titolo": "Comparison of eccentric phase parameter and curve of countermovement jumps across different sports : a cross-sectional study.",
+    "abstract": "PURPOSE: The countermovement jump (CMJ) is a widely used for assessing neuromuscular performance in athletes across various sports. This study explored eccentric kinetics and kinematics in the CMJ and compared force, power, and velocity-time curves between basketball, judo, and weightlifting athletes. METHODS: Twenty-seven male college elite athletes (nine from each sport: basketball, judo, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43099637/",
+    "doi": "10.1186/s13102-026-01982-5",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-08-19",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d7c0783928a936a1",
+    "titolo": "Dietary intake of antioxidants and aerobic capacity among Collegiate and Masters athletes: a cross-sectional study.",
+    "abstract": "BACKGROUND: Effects of exogenous dietary antioxidants on endurance performance remain largely uncertain. PURPOSE: We evaluated dietary antioxidant intakes and aerobic capacity among female and male Collegiate and Masters athletes. METHODS: In this cross-sectional study, we assessed the dietary intakes of vitamins A, C and E, glutathione, lutein-zeaxanthin, and their relationship with aerobic…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105025/",
+    "doi": "10.3389/fnut.2026.1924633",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in nutrition",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6147811ac2590544",
+    "titolo": "Case Report: Running through transplant: preserved aerobic capacity in an elite endurance athlete after allogeneic hematopoietic cell transplantation.",
+    "abstract": "Allogeneic hematopoietic cell transplantation (HCT) imposes profound hematologic, inflammatory, and immunologic stress, and survivors typically show reduced cardiorespiratory fitness that may be further compromised by chronic graft-versus-host disease (cGvHD) and corticosteroid therapy. Competitive, performance-oriented endurance training through these phases has not been described. We report…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43104944/",
+    "doi": "10.3389/fimmu.2026.1940963",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in immunology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "9777ed230a7627c1",
+    "titolo": "Effects of an Integrated Half-Time Re-Warm-up Protocol (IRW-Soccer) on Neuromuscular Performance in Young-Adult Women's Soccer Players: An Exploratory Study.",
+    "abstract": "OBJECTIVES: To investigate the effects of a 3-minute half-time Integrated Re-Warm-up Soccer (IRW-Soccer) protocol on physical performance (sprinting and jumping) and self-reported readiness of young-adult women Soccer players. METHODS: Twenty-two players (n = 22) were divided into control (G1; n = 11; passive rest) and experimental (G2; n = 11; IRW-Soccer: 1'30'' FIFA 11+ and 1'30'' small-sided…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103394/",
+    "doi": "10.1123/ijspp.2026-0173",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physiology and performance",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-26",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "20e84b61f53ea9db",
+    "titolo": "Time-Motion Analysis in Para Taekwondo: Implications for Evidence-Based Classification.",
+    "abstract": "This study described the time-motion structure of Para taekwondo matches at the Paris 2024 Paralympic Games and examined differences according to observable impairment profile and weight division. A descriptive observational analysis was conducted using publicly available match recordings. Variables included total match time, movement time, high- and low-intensity movement time, pause time, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43103393/",
+    "doi": "10.1123/apaq.2026-0136",
+    "fonte": "pubmed",
+    "rivista": "Adapted physical activity quarterly : APAQ",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-26",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "2cfebb7d3fac00b1",
+    "titolo": "Professional identity among high school basketball teacher-coaches - Frontiers",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDRWN3ZUX1BPV0RIVy1FbHBsOW1QYVFHd1BsWE1vaDlHV3RpTlZrdmZRN2NhLWc1aW1jYy10MndDZ0hZX3Z2bFk3Qml1akhqQXpOcGtnYnZKTXdCRG9fTG1fMzU1MnJsdzVYVDhTWXRNQWtLODlhLUd0ZFlBVzd6TkJ1R0RPekxodmRvYjBpQklHQQ?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Frontiers",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-11-24",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 1,
+    "motivi": [
+      "+1 parola chiave: coach"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "672abbb442d275d8",
+    "titolo": "From behaviour to latent processes: mapping the computational architecture of the mental rotation gender gap across sport expertise.",
+    "abstract": "INTRODUCTION: The gender gap in mental rotation (MR) is a robust individual difference in spatial cognition, yet its association with sport expertise and the cognitive mechanisms that may underlie such an association remain poorly understood. The present study examined how long-term sport practice relates to the latent cognitive architecture of spatial decision-making and to the attenuation of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43101150/",
+    "doi": "10.3389/fnbeh.2026.1856374",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in behavioral neuroscience",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "02a8395671e8bef8",
+    "titolo": "Effects of menstrual cycle phase on straight punch performance and explosive power in elite female boxers.",
+    "abstract": "PURPOSE: To compare straight punch performance and explosive power across the early follicular, ovulatory, and mid-luteal phases of the menstrual cycle in elite female boxers, and to examine the relationship between hormone changes and performance changes. METHODS: Twenty-four national first-class female boxers participated in a prospective longitudinal repeated-measures design. Cycle phases…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43100706/",
+    "doi": "10.3389/fphys.2026.2014944",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "679b517b5eec81ab",
+    "titolo": "Sport Center Parma lancia la seconda edizione di “AllenaMente”: oltre 100 genitori al primo incontro - ParmaDaily.it",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ2tYdVAzZkdqZ2xvRnIza0pFWjg0MTFtaGoyRmFKUnNtRzRzSjNoNjdSM0NrakhscWRHRFdqVGpEQzdyZ1dhUnJDT0hjZG50ZTBZbDJlWVBST01WOFFzdDNIQ3E3UVhyYkxpaFEwaEh2NmNscWNpdVhvREtDN1ZSMlNZVGdEX0QxUjJnMzVKbm5zc1hDZ3ctMkFwdDdfeVNqYlY3ajc5amY5OUxUazQ4NktuUVJxWGZWaGM4OUJfLUhGdw?oc=5",
+    "doi": null,
+    "fonte": "gnews-it",
+    "rivista": "ParmaDaily.it",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-11-27",
+    "dataScoperta": "2026-11-28",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "565afcd63c1ca71b",
     "titolo": "Latent profiles of mental health, stress and burnout among athletes.",
     "abstract": "BACKGROUND: The competitive sports environment exposes athletes to numerous sources of stress. Achieving athletic goals also requires long-term and wholehearted dedication, which may increase the risk of mental health problems. Using three indicators of mental health-psychological distress, stress, and burnout-this study employed latent profile analysis (LPA) to identify distinct mental health…",

@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-11-27T10:08:47.909Z",
-  "dataRaccolta": "2026-11-27",
-  "totaleNotizie": 138,
-  "notizieValide": 87,
-  "notizieScartate": 51,
-  "nuoveAggiunte": 1,
+  "ultimoAggiornamento": "2026-11-28T13:51:15.014Z",
+  "dataRaccolta": "2026-11-28",
+  "totaleNotizie": 157,
+  "notizieValide": 92,
+  "notizieScartate": 65,
+  "nuoveAggiunte": 19,
   "archiviate": 0,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "nome": "Psychology of Sport and Exercise",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 13,
+      "trovate": 12,
       "errore": null
     },
     {
@@ -20,7 +20,7 @@
       "nome": "Journal of Applied Sport Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 12,
+      "trovate": 11,
       "errore": null
     },
     {
@@ -28,7 +28,7 @@
       "nome": "Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 5,
+      "trovate": 4,
       "errore": null
     },
     {
@@ -84,7 +84,7 @@
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
       "stato": "ok",
-      "trovate": 10,
+      "trovate": 8,
       "errore": null
     },
     {
@@ -92,7 +92,7 @@
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 3,
       "errore": null
     },
     {
@@ -100,7 +100,7 @@
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 3,
       "errore": null
     }
   ]
