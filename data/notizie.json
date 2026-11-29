@@ -1,5 +1,226 @@
 [
   {
+    "id": "506cde7fd7e6a5bd",
+    "titolo": "Mental health services for athletes with disabilities: a narrative review of biopsychosocial context, barriers to care, and integrated care pathways.",
+    "abstract": "Mental health problems are disproportionately prevalent among athletes with disabilities, yet service utilization remains strikingly low. This narrative review synthesizes evidence from sport psychology, rehabilitation medicine, and public health to provide a biopsychosocial understanding of mental health in athletes with disabilities and to analyze multi-level barriers to care through the lens…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105456/",
+    "doi": "10.3389/fpsyg.2026.1925039",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 8,
+    "motivi": [
+      "+3 parola chiave: sport psychology",
+      "+3 parola chiave: mental health",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "14f1a8b2adf6d839",
+    "titolo": "Impact of sports participation on university students’ sleep quality: mediating effects of self-control and regulatory emotional self-efficacy",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2764667",
+    "doi": "10.1080/1612197x.2026.2764667",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-28",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 6,
+    "motivi": [
+      "+3 parola chiave: self-efficacy",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "cfc1a02c51fadd9b",
+    "titolo": "Validity and Reliability of Portable VO 2 max Measurement Systems: A Systematic Review with GRADE.",
+    "abstract": "BACKGROUND: Maximal oxygen uptake (VO 2 max) is a fundamental marker of cardiorespiratory fitness, vital for clinical diagnosis, exercise prescription, and athlete performance monitoring. Traditional laboratory-based VO 2 max assessment devices offer high accuracy but are resource-intensive and lack portability. Portable metabolic gas analyzers have emerged as an accessible alternative for…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106376/",
+    "doi": "10.1186/s40798-026-01157-z",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine - open",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-11-28",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "4e52dab4a1f2253b",
+    "titolo": "Return-to-Play After Turf Toe Injuries in Elite American Football Players: A Systematic Review and Clinical Guide.",
+    "abstract": "Turf toe, a traumatic sprain of the first metatarsophalangeal joint capsuloligamentous complex, is a clinically important cause of missed playing time in elite American football players. Low-grade injuries are commonly managed conservatively, whereas complete Grade 3 disruptions present a more complex therapeutic challenge because management depends on joint stability, sesamoid alignment,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106847/",
+    "doi": "10.7759/cureus.118751",
+    "fonte": "pubmed",
+    "rivista": "Cureus",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-10-01",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "e2fff0458c7e3e26",
+    "titolo": "Exploring dietary knowledge and food choices in Chinese collegiate athletes: a cross-sectional study.",
+    "abstract": "BACKGROUND: Optimal nutritional intake is essential for training adaptation and competitive performance among collegiate athletes. However, a significant gap often exists between theoretical sports nutrition knowledge and actual food choice behaviors, and empirical evidence regarding this dynamic remains critically scarce within the context of Chinese collegiate athletic systems. OBJECTIVE: This…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106139/",
+    "doi": "10.1080/15502783.2026.2770278",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "e32d7c435d5a8a25",
+    "titolo": "Identification and validation of an interpretable machine learning model for predicting peak ACL force during side-cutting maneuvers.",
+    "abstract": "OBJECTIVE: To develop an interpretable machine learning model based on biomechanical measurement parameters to predict peak anterior cruciate ligament (ACL) force during side-cutting maneuvers, thereby providing an assessment method for sports training and monitoring. METHODS: A total of 204 male football and basketball athletes were recruited. Kinematic, kinetic, and electromyographic…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106600/",
+    "doi": "10.1186/s13102-026-02140-7",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-23",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "726df8e59967153b",
+    "titolo": "Bone stress injury location and running shoe use among collegiate long-distance runners: A three-year retrospective descriptive epidemiological study.",
+    "abstract": "OBJECTIVES: Bone stress injuries (BSIs) are a major concern among long-distance runners, most frequently affecting the tibia and fibula. Recent advancements in footwear technology have been shown to enhance running performance; however, these may also alter the distribution of mechanical loads on the body. This retrospective descriptive epidemiological study describes the shoe types used during…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43105881/",
+    "doi": "10.1016/j.asmart.2026.10.003",
+    "fonte": "pubmed",
+    "rivista": "Asia-Pacific journal of sports medicine, arthroscopy, rehabilitation and technology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-01",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3c5cc52807eb6b69",
+    "titolo": "Relationship between flywheel-derived mechanical variables and multidimensional fitness performance in trained intermittent-sport athletes.",
+    "abstract": "BACKGROUND: Mechanical outputs derived from flywheel resistance exercise have gained relevance in strength and conditioning due to their potential to capture meaningful aspects of neuromuscular performance. However, it remains unclear whether concentric peak power (PPconc), eccentric peak power (PPecc), eccentric overload (EOL), or relative concentric peak power (rPPconc) are associated with…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107219/",
+    "doi": "10.7717/peerj.21633",
+    "fonte": "pubmed",
+    "rivista": "PeerJ",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "224ef3694ebe41a7",
+    "titolo": "Expertise Strengthens Recognition Memory: Its \"Dark Side\" Reflects Familiarity That Non-Experts Share",
+    "abstract": "Recognition memory is typically enhanced by expertise. Chess masters better remember chess positions and radiologists better remember mammograms. However, in some contexts, expertise appears to impair memory through increased source confusion. For instance, when asked to recall a subset of NFL teams, football experts are more likely than novices to falsely remember unstudied teams. This has been…",
+    "url": "https://osf.io/preprints/psyarxiv/bwnd9_v1/",
+    "doi": "10.31234/osf.io/bwnd9_v1",
+    "fonte": "psyarxiv",
+    "rivista": "PsyArXiv",
+    "categoria": "preprint",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-29",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 1,
+    "motivi": [
+      "+1 preprint (PsyArXiv)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "0204b95bb88bdd68",
+    "titolo": "The Benefits of Capoeira Measuring Anxiety, Depression, and Stress in a Canadian Community Class.",
+    "abstract": "Capoeira is a martial arts dance hybrid which originates from Brazil. Research has shown that anxiety and depression symptoms can be alleviated through exercises such as dance, and martial arts, both of which are components of capoeira. However, it remains unclear whether capoeira can produce these benefits here in Canada. This study set out to investigate the effects of capoeira on anxiety and…",
+    "url": "https://osf.io/preprints/psyarxiv/89xyh_v1/",
+    "doi": "10.31234/osf.io/89xyh_v1",
+    "fonte": "psyarxiv",
+    "rivista": "PsyArXiv",
+    "categoria": "preprint",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-29",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 1,
+    "motivi": [
+      "+1 preprint (PsyArXiv)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "05475210eb58e7f0",
+    "titolo": "Health and Exercise at Moderate Altitude: Current Evidence and Knowledge Gaps.",
+    "abstract": "Physiological changes in humans ascending to altitude have captured scientific interest for over a century, and acute to chronic physiological responses to hypobaric hypoxia have been thoroughly investigated since then. However, most of the available literature focused on research conducted at high altitudes (> 2,500 m). Therefore, our understanding of the effects of milder hypoxic exposure at…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43106363/",
+    "doi": "10.1186/s40798-026-01169-9",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine - open",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-28",
+    "dataScoperta": "2026-11-29",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "ab962bcf10fdb87b",
     "titolo": "Effects of a mindfulness intervention on pre-competition mental states in youth athletes: a randomized controlled trial.",
     "abstract": "INTRODUCTION: Adolescent athletes face heightened pre-competition stress, yet evidence on mindfulness interventions for this population remains limited to isolated psychological outcomes. This study examined the effects of a mindfulness-based intervention on three pre-competition mental states-anxiety, sleep quality, and psychological resilience-while testing sport type and baseline anxiety as…",
