@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-11-29T13:57:42.770Z",
-  "dataRaccolta": "2026-11-29",
-  "totaleNotizie": 168,
-  "notizieValide": 96,
-  "notizieScartate": 72,
-  "nuoveAggiunte": 11,
+  "ultimoAggiornamento": "2026-11-30T16:32:38.247Z",
+  "dataRaccolta": "2026-11-30",
+  "totaleNotizie": 174,
+  "notizieValide": 99,
+  "notizieScartate": 75,
+  "nuoveAggiunte": 6,
   "archiviate": 0,
   "fonti": [
     {
@@ -44,7 +44,7 @@
       "nome": "International Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 18,
+      "trovate": 19,
       "errore": null
     },
     {
@@ -84,7 +84,7 @@
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
       "stato": "ok",
-      "trovate": 8,
+      "trovate": 9,
       "errore": null
     },
     {

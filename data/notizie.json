@@ -1,5 +1,121 @@
 [
   {
+    "id": "ff11126f266358f1",
+    "titolo": "Effects of complex training on physical performance in active individuals: an umbrella review.",
+    "abstract": "BACKGROUND: In the past few decades, sports scientists have developed complex training protocols by combining different exercises and sequencing various loads, and have examined their effects on the physical performance of diverse populations. This study aims to systematically review and synthesize the findings of published meta-analyses on complex training effects on physical performance, as…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108987/",
+    "doi": "10.7717/peerj.21972",
+    "fonte": "pubmed",
+    "rivista": "PeerJ",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-11-30",
+    "punteggio": 4,
+    "motivi": [
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "29a770bf0a68dd09",
+    "titolo": "Pressure manipulation in choking research: classification, interconnections, and effectiveness",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2765348",
+    "doi": "10.1080/1612197x.2026.2765348",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-11-30",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "4f0c90767ad7b8a3",
+    "titolo": "Criterion validity of the Japanese medial tibial stress syndrome score against palpation-based clinical assessment: evaluation of measurement properties in university athletes.",
+    "abstract": "BACKGROUND: Medial tibial stress syndrome (MTSS) is a common overuse injury among athletes, yet screening tools with sufficient validity for sports settings remain limited. Although translated versions of the MTSS score have been developed, its criterion validity against clinical assessment has not been established. OBJECTIVE: To translate and culturally adapt the MTSS score into Japanese and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43107620/",
+    "doi": "10.1080/09593985.2026.2760426",
+    "fonte": "pubmed",
+    "rivista": "Physiotherapy theory and practice",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-29",
+    "dataScoperta": "2026-11-30",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "9b2430558a63d32f",
+    "titolo": "Tendon-specific proteomic signatures reveal divergent ageing pathways.",
+    "abstract": "BACKGROUND: Tendon disease is a major cause of morbidity and reduced performance in equine athletes, being more prevalent with age. However, the molecular mechanisms underlying tendon ageing and the differing susceptibilities of functionally distinct tendons remain poorly understood. OBJECTIVES: To characterise age-related proteomic changes in grossly healthy equine tendons and compare…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43108697/",
+    "doi": "10.1002/evj.70377",
+    "fonte": "pubmed",
+    "rivista": "Equine veterinary journal",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-29",
+    "dataScoperta": "2026-11-30",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c11ff989d750eacf",
+    "titolo": "Expertise Improves Recognition Memory: Its \"Dark Side\" Reflects Familiarity With the Items, Not Weaker Memory",
+    "abstract": "Recognition memory is typically enhanced by expertise. Chess masters better remember chess positions and radiologists better remember mammograms. However, in some contexts, expertise appears to impair memory through increased source confusion. For instance, when asked to recall a subset of NFL teams, football experts are more likely than novices to falsely remember unstudied teams. This has been…",
+    "url": "https://osf.io/preprints/psyarxiv/bwnd9_v2/",
+    "doi": "10.31234/osf.io/bwnd9_v2",
+    "fonte": "psyarxiv",
+    "rivista": "PsyArXiv",
+    "categoria": "preprint",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-29",
+    "dataScoperta": "2026-11-30",
+    "punteggio": 1,
+    "motivi": [
+      "+1 preprint (PsyArXiv)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d632ed3653385c9d",
+    "titolo": "JMU faculty members honored as ‘Game Changers’ - James Madison University - JMU",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JT1VvaVYtWjdTRVNEOC1HVEduUV9QRndBWXhpUVVOQXhwa2dCMlFRcTFhNUJ3dDVabWd3QlpOQk4xVnNvNFJ0MGZZaElLWmxSeUktVUxQTWJncjFyeEpLNE5xNlk?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "James Madison University - JMU",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-11-30",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "506cde7fd7e6a5bd",
     "titolo": "Mental health services for athletes with disabilities: a narrative review of biopsychosocial context, barriers to care, and integrated care pathways.",
     "abstract": "Mental health problems are disproportionately prevalent among athletes with disabilities, yet service utilization remains strikingly low. This narrative review synthesizes evidence from sport psychology, rehabilitation medicine, and public health to provide a biopsychosocial understanding of mental health in athletes with disabilities and to analyze multi-level barriers to care through the lens…",
