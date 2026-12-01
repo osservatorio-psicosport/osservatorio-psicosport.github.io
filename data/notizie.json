@@ -1,5 +1,385 @@
 [
   {
+    "id": "6d8a8ebb4b97c321",
+    "titolo": "Effects of mindfulness-based interventions on sport performance and psychological outcomes in athletes: a systematic review and meta-analysis of randomised controlled trials.",
+    "abstract": "BACKGROUND AND OBJECTIVE: Athletes use mindfulness-based interventions (MBIs) as part of psychological preparation, but their effects on sport performance and related psychological outcomes remain uncertain. This review synthesised controlled trial evidence and explored potential sources of variation across programmes and sporting contexts. METHODS: Six databases were searched in August 2025:…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115236/",
+    "doi": "10.3389/fpsyg.2026.1997766",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 9,
+    "motivi": [
+      "+2 parola chiave: mindfulness",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "7f47fd69ff08031b",
+    "titolo": "The Perils of Perfectionism in Sports From a Mental Health Perspective: Are Depression and Anxiety Inevitable?",
+    "abstract": "The current article revisits perfectionism among athletes by considering the mental health perils that accompany pressures to be perfect. We illustrate how an extended conceptualization of perfectionism has various elements that represent numerous pathways leading to depression and anxiety. Vulnerability comes from trait perfectionism dimensions, cognitive manifestations of perfectionism, and…",
+    "url": "https://doi.org/10.1123/jcsp.2026-0111",
+    "doi": "10.1123/jcsp.2026-0111",
+    "fonte": "crossref-jcsp",
+    "rivista": "Journal of Clinical Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 7,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "36a05b97e6b6a218",
+    "titolo": "Comparing the effects of PETTLEP imagery and mindfulness interventions on passing and goal-kicking performance in male novice soccer players (Ages 10-14): A randomized controlled study.",
+    "abstract": "BACKGROUND: Psychological interventions such as PETTLEP imagery and mindfulness have been associated with improvements in motor skill performance and skill acquisition in sports. However, their comparative effects on passing and goal-kicking performance in youth soccer players remain unclear. This study aimed to compare the effects of PETTLEP imagery and mindfulness-based interventions (MBI) on…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114617/",
+    "doi": "10.1186/s40359-026-05564-5",
+    "fonte": "pubmed",
+    "rivista": "BMC psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-09",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 7,
+    "motivi": [
+      "+2 parola chiave: mindfulness",
+      "+2 parola chiave: imagery",
+      "+2 parola chiave: psychological",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "7985f8793bb9d776",
+    "titolo": "The effects of sprint interval training on explosive performance in high-level athletes: a systematic review and meta-analysis.",
+    "abstract": "Sprint interval training (SIT) has been widely implemented as an effective strategy to enhance explosive performance in athletes. However, the effects of different SIT modalities on anaerobic power output, sprint performance, and jumping ability in high-level athletes remain inconclusive. Therefore, the present study employed a meta-analytic approach to systematically evaluate the effects of SIT…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114550/",
+    "doi": "10.1186/s13102-026-02056-2",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-09-08",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "acfad75dae2f743a",
+    "titolo": "Co-creation of a shared mental model to identify and assess perceptual-cognitive skills in academy soccer",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2757848",
+    "doi": "10.1080/1612197x.2026.2757848",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ebeaef6789c34059",
+    "titolo": "Body Composition and Anaerobic Fitness of Division III Collegiate Cheer & STUNT Athletes.",
+    "abstract": "Montoye, AHK and Gilbert, AR. Body composition and anaerobic fitness of Division III collegiate Cheer & STUNT athletes. J Strength Cond Res XX(X): 000-000, 2026-This study compared body composition and anaerobic power of championship-caliber, collegiate Cheer & STUNT athletes over a competitive season. At 4 time points spanning August 2024-April 2025, 22 female athletes from a collegiate…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117885/",
+    "doi": "10.1519/jsc.0000000000005757",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "5ee73d089507527b",
+    "titolo": "Associations of Lower-Extremity Alignment and Neuromuscular Control with Vertical Jump Height in Female Volleyball Athletes: A Cross-Sectional Study.",
+    "abstract": "OBJECTIVES: To examine associations between vertical jump height, clinical lower-extremity alignment, and field-based neuromuscular control in female volleyball athletes. METHODS: Twenty-four female athletes participated in this analytical cross-sectional study. Jump height was measured using an optical timing system. Alignment was evaluated via quadriceps angle, femoral anteversion, Foot…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114994/",
+    "doi": null,
+    "fonte": "pubmed",
+    "rivista": "Journal of musculoskeletal & neuronal interactions",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b0c73b9a679d19a4",
+    "titolo": "Return to play and performance following surgical repair of achilles tendon rupture in National Basketball Association (NBA) players: a 25-year incidence analysis and matched cohort study.",
+    "abstract": "PURPOSE: To evaluate return-to-play rates (RTP), time to return, performance outcomes, and predictors of successful return following surgical repair of an Achilles tendon rupture or high-grade tear in National Basketball Association (NBA) athletes over a 25-year period (2000-2025). METHODS: This retrospective cohort study analyzed NBA players who sustained an Achilles tendon rupture or…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114395/",
+    "doi": "10.1186/s13102-026-02180-z",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "cb5d16300c471faa",
+    "titolo": "The Zavorsky Forecast: The 800 m World Record.",
+    "abstract": "Historical 800-m results were analyzed to estimate when athletes run their fastest times, when the next world records might occur, and the fastest-time boundaries, termed statistical endpoints, suggested by statistical models. The historical results were checked against the World Athletics all-time lists and updated through September 20, 2026, yielding 9,864 men's and 2,645 women's performances…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112802/",
+    "doi": "10.1152/japplphysiol.90166.2026",
+    "fonte": "pubmed",
+    "rivista": "Journal of applied physiology (Bethesda, Md. : 1985)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "2fa63c0732c00939",
+    "titolo": "Nomophobia, sleep-related behaviors, and daytime sleepiness in Tunisian athletes: A cross-sectional study.",
+    "abstract": "Smartphone-related concerns may coexist with sleep-related difficulties in athletes, but nomophobia should be distinguished from smartphone use and dependence. To examine associations of nomophobia with sleep-related behaviors, daytime sleepiness, and self-rated anxiety and stress. Seventy-seven Tunisian athletes (34 men, 43 women; 16-22 years) completed the Nomophobia Questionnaire (NMP-Q), a…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112063/",
+    "doi": "10.1097/md.0000000000051765",
+    "fonte": "pubmed",
+    "rivista": "Medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "cf77c7c5ac715c20",
+    "titolo": "From rehabilitation to high-performance disability sport: How athletes and allies partially demedicalized Paralympic sport.",
+    "abstract": "How do lay actors reduce the medicalization of a medical intervention? This study shows how the practice of sport within the Paralympic Games, the disabled counterpart to the able-bodied Olympic Games, was partially demedicalized. Specifically, I trace how disabled athletes and their allies transformed Paralympic sport, which began as medical and rehabilitative treatment for disabled patients,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43112618/",
+    "doi": "10.1016/j.socscimed.2026.120058",
+    "fonte": "pubmed",
+    "rivista": "Social science & medicine (1982)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-21",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c81507c73801470c",
+    "titolo": "Hydration management for athletes (2026): A joint consensus statement endorsed by the Sports Nutrition Branch of the China Sport Science Society and the Sports Nutrition Branch & Drinking Water Health Branch of the Chinese Nutrition Society.",
+    "abstract": "Hydration management plays a critical role in training quality, competitive performance, recovery, and exercise safety. Although international guidance on athlete hydration is well established, a systematically developed, evidence-based expert consensus is needed to support its application in China, where surveys have identified gaps in athletes' hydration knowledge and practice. To address…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43116170/",
+    "doi": "10.1016/j.smhs.2026.09.004",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine and health science",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b442fbbab67b554b",
+    "titolo": "Effects of adaptive, random, and self-controlled practice schedules on acquisition, retention, and transfer in highly skilled table tennis players: an experimental study.",
+    "abstract": "BACKGROUND: Evidence on the comparative effectiveness of random, learner-adaptive, and self-controlled practice schedules among skilled athletes remains limited. Their effects on motor learning and performance in applied table tennis settings require further investigation. The present study examined the motor performance and learning effects of random, learner-adaptive, and self-controlled…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43114400/",
+    "doi": "10.1186/s13102-026-02063-3",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-09",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "65c4faec707947ed",
+    "titolo": "Comparing Sumo and Conventional Deadlift Techniques in Competitive Powerlifters: Insights From International Powerlifting Federation World Championships.",
+    "abstract": "Meisterl, P and Pedersen, AV. Comparing sumo and conventional deadlift techniques in competitive powerlifters: Insights from International Powerlifting Federation World Championships. J Strength Cond Res XX(X): 000-000, 2026-Although the sumo deadlift (SDL) reduces vertical bar displacement and mechanical work compared with the conventional deadlift, whether this translates into superior…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117932/",
+    "doi": "10.1519/jsc.0000000000005770",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "f6a4bee76118d189",
+    "titolo": "Menstrual Cycle Phase Does Not Alter Countermovement Jump Force-Time Characteristics in Trained Women.",
+    "abstract": "Weakley, J, Kadlec, D, Pearson, M, Munteanu, G, Fernandez, F, Gardiner, C, Morrison, M, and Halson, S. Menstrual cycle phase does not alter countermovement jump force-time characteristics in trained females. J Strength Cond Res XX(X): 000-000, 2026-The aim of this study was to examine whether differences in force-time waveforms, assessed using statistical parametric mapping (SPM), existed during…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117915/",
+    "doi": "10.1519/jsc.0000000000005755",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6998fb788d2acd86",
+    "titolo": "Off-Ice Associations With Skating Performance Before and After Training in Male Youth Ice Hockey Players.",
+    "abstract": "Montalvo, S, Gonzalez, MP, Diaz-Ochoa, A, Ríos-Gallardo, PT, Dorgo, S, Flynn, JS, Loomis, G, and Dietze-Hermosa, M. Off-ice associations with skating performance before and after training in male youth ice hockey players. J Strength Cond Res XX(X): 000-000, 2026-This exploratory secondary analysis examined off-ice associations with skating performance before and after 8 weeks of training.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43117886/",
+    "doi": "10.1519/jsc.0000000000005769",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d22f767d3c911791",
+    "titolo": "Feasibility study finds mixed results modeling elite sport coach ill-being - Bioengineer.org",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX3dWTGZmTHgzRzNaYXB2U1p6YXQtWkxXR0Y0MTVmd2pTYzRTY0M3NkRLUVFkWmRmVVFrN2hYTjRtaTRjU0hWRkswQXdWVVZ6QXpyRUUzVnpJUFpkS3Bpbjd0dlVXZEFTWGhSZzV5ckg2aFJ2NEVCUWttX0dWaTZMMTlIaWJyLVdnanNDa3ZWS0dCcVhvNnpTUU9DY1VHc3Bu?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Bioengineer.org",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 parola chiave: coach"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "ba2951d009d50854",
+    "titolo": "Preparing OpenPowerlifting competition records for scientific analysis: a transparent and auditable framework.",
+    "abstract": "OpenPowerlifting and OpenIPF provide extensive openly accessible competition records, but their scientific use requires research-question-specific preparation. Federation, equipment, competition format, analytical period, and weight-class handling define the regulatory and technical context of the sample. Cross-federation performance comparisons should generally be avoided unless comparability…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115470/",
+    "doi": "10.3389/fspor.2026.1964949",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "8c7d4915ebfd6b70",
+    "titolo": "You can swim naked, you can run barefoot. Performance-enhancing technologies in non-technological sports: a restrictive view.",
+    "abstract": "This article reflects upon innovative performance-enhancing technologies in sports not requiring technological means such as swimming and running. From the perspectives of sport fairness, equal opportunity and the nature of sport as a test and comparison of individual performance capacity, swimming competition should, arguably be conducted naked. Similarly, humans can run barefoot. Introducing…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43115412/",
+    "doi": "10.3389/fspor.2026.1984980",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "ff11126f266358f1",
     "titolo": "Effects of complex training on physical performance in active individuals: an umbrella review.",
     "abstract": "BACKGROUND: In the past few decades, sports scientists have developed complex training protocols by combining different exercises and sequencing various loads, and have examined their effects on the physical performance of diverse populations. This study aims to systematically review and synthesize the findings of published meta-analyses on complex training effects on physical performance, as…",
