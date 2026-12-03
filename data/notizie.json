@@ -1,5 +1,226 @@
 [
   {
+    "id": "61c5d2cbc32e67c5",
+    "titolo": "The effects of mental fatigue on general and sport-specific cognitive performance in athletes: A systematic review and meta-analysis",
+    "abstract": "BACKGROUND: Mental fatigue has been widely studied for its effects on physical performance, but its cognitive impact in athletes has been less scrutinised, and rarely organised using an established framework. This systematic review and meta-analysis examined whether mental fatigue influences cognitive performance in athletic populations. METHODS: Four electronic databases were searched in…",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103281",
+    "doi": "10.1016/j.psychsport.2026.103281",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 7,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126455/"
+      }
+    ]
+  },
+  {
+    "id": "ce6aaaa0dad2c991",
+    "titolo": "Optimization of Health, Performance, and Resilience Across High-Performance Populations: A Cross-Domain Synthesis from the Courtside, Warside, Spaceside Symposium.",
+    "abstract": "Athletes, military personnel, and astronauts regularly face extreme physical, cognitive, and psychological challenges in demanding environments. Understanding the factors that sustain health, performance, and resilience for these high-performance groups is critical to maintaining optimal function and resilience. Although substantial research has been conducted within each of these populations,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43123274/",
+    "doi": "10.1007/s40279-026-02576-4",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine (Auckland, N.Z.)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-02",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "69e343ab0434baf2",
+    "titolo": "A 3PM-guided innovation for immune resilience and recovery in the elite athlete management.",
+    "abstract": "Elite-athlete immune-health management remains largely reactive, and no validated pathway links early risk detection to targeted immunonutrition and personalized medical services. This narrative review evaluates exercise-related immune responses, candidate immunonutritional strategies, and biological and digital monitoring tools. We propose the Precision Immunonutrition Athlete Care Framework…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121521/",
+    "doi": "10.1007/s13167-026-00475-2",
+    "fonte": "pubmed",
+    "rivista": "The EPMA journal",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "95056b448d0e4e17",
+    "titolo": "Psychological correlates of sport-specific anaerobic performance in kickboxing athletes.",
+    "abstract": "BACKGROUND: Kickboxing is a combat sport that requires repeated high-intensity effort, rapid perceptual-motor responses, and effective self-regulation under pressure. However, the psychological correlates of sport-specific performance in kickboxing remain understudied. METHODS: This cross-sectional study involved 78 Italian kickboxing athletes who completed self-report measures of tolerance,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121492/",
+    "doi": "10.3389/fspor.2026.1984380",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "00245f09d5c301fe",
+    "titolo": "Effects of pre-sleep relaxation techniques on effort perception and endurance performance during a time-to-exhaustion task",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2757845",
+    "doi": "10.1080/1612197x.2026.2757845",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "03723e415618cdf7",
+    "titolo": "A Balancing Act: Considerations to Support Optimal Performance in Athletes with Cerebral Palsy.",
+    "abstract": "The Paralympic movement continues to expand, with substantial representation from athletes with cerebral palsy (CP), a heterogenous group of disorders affecting movement and posture that vary by type, severity, and limb involvement. Sports practitioners supporting this cohort often rely on research involving non-disabled (ND) athletes, untrained individuals with CP, or mixed-impairment Para…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125606/",
+    "doi": "10.1139/apnm-2026-0314",
+    "fonte": "pubmed",
+    "rivista": "Applied physiology, nutrition, and metabolism = Physiologie appliquee, nutrition et metabolisme",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-02",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "852b4c86b35a0dce",
+    "titolo": "Lower quarter Y-Balance Test outcomes in German junior and senior national athletes.",
+    "abstract": "BACKGROUND: Neuromuscular control facilitates sports performance and efficient motor actions. The lower quarter Y-Balance Test (YBT-LQ) can be used to assess current individual neuromuscular control, its development over time, and may detect side-to-side asymmetries. However, population-specific outcomes and information on bodyside differences for athletes are currently lacking. Consequently,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43120616/",
+    "doi": "10.1186/s13102-026-02264-w",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "8b4bddfb0ec21c24",
+    "titolo": "Exploring Intersegment Differences for Red Meat Consumption and Reduction: An Application of the CADM model on the Quebecer Population",
+    "abstract": "People have different opinions, attitudes, and habits regarding red meat consumption and reduction, and research on this subject is multiplying. To date, researchers have explored red meat reduction using traditional behavioral framework such as TPB or NAM, with the absence namely of habitual processes within the model. Moreover, segmentation research has been mostly descriptive, limiting the…",
+    "url": "https://osf.io/preprints/psyarxiv/pr2w3_v1/",
+    "doi": "10.31234/osf.io/pr2w3_v1",
+    "fonte": "psyarxiv",
+    "rivista": "PsyArXiv",
+    "categoria": "preprint",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-02",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 1,
+    "motivi": [
+      "+1 preprint (PsyArXiv)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d90635b0d1dd9aae",
+    "titolo": "From race car telemetry to actionable insight: an open-source toolkit for researchers and practitioners.",
+    "abstract": "INTRODUCTION: The volume of data available to researchers and practitioners in sports has grown substantially over the past decade. Yet abundance creates its own challenge: when data are plentiful, extracting meaningful insights is not trivial. For researchers, such insights from raw data collected during training and competition can help assess the performance and learning outcomes of their…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43121551/",
+    "doi": "10.3389/fspor.2026.2005550",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b7183951c9679235",
+    "titolo": "Working as an academy sport psychologist - BBC",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4X09jdk8xN2lHd2NiT2YwekozdHIzRDZGM1IzUXNaSXVVQUZfeUtoRDYxY0JES2VtdEk0YXl4Y1VqLWRzSVNfNHVPMXBDQ1V2U2xReHZSdzhpSmM?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "BBC",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-02",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3959b6e83ad09746",
+    "titolo": "Sport and Exercise Psychology students gain insight into elite performance at British Cycling - Keele University",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWXNhMDc0TGtycGhPOVpfVUpXTEJRTXlCaFpOck04V25pWjhYTm5TSVNPd1NTaTZfeWNNSE9RNWZ5TVlwVDZva1d1ekh1SUFtSGpoZ2F3ZkRXOW4zZllGOGZTSHhTZG54UWt5UG80ek01TXpWOTNNdU5wSFF5TzY0QnNmYzJqZVM4ZDVmUUNURl9PZXlGSGNZOVpB?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Keele University",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-12-03",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "6d8a8ebb4b97c321",
     "titolo": "Effects of mindfulness-based interventions on sport performance and psychological outcomes in athletes: a systematic review and meta-analysis of randomised controlled trials.",
     "abstract": "BACKGROUND AND OBJECTIVE: Athletes use mindfulness-based interventions (MBIs) as part of psychological preparation, but their effects on sport performance and related psychological outcomes remain uncertain. This review synthesised controlled trial evidence and explored potential sources of variation across programmes and sporting contexts. METHODS: Six databases were searched in August 2025:…",
@@ -130,7 +351,7 @@
     "titolo": "Associations of Lower-Extremity Alignment and Neuromuscular Control with Vertical Jump Height in Female Volleyball Athletes: A Cross-Sectional Study.",
     "abstract": "OBJECTIVES: To examine associations between vertical jump height, clinical lower-extremity alignment, and field-based neuromuscular control in female volleyball athletes. METHODS: Twenty-four female athletes participated in this analytical cross-sectional study. Jump height was measured using an optical timing system. Alignment was evaluated via quadriceps angle, femoral anteversion, Foot…",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43114994/",
-    "doi": null,
+    "doi": "10.22540/jmni-26-624",
     "fonte": "pubmed",
     "rivista": "Journal of musculoskeletal & neuronal interactions",
     "categoria": "studi",
@@ -3728,7 +3949,7 @@
     "rivista": "Boston University",
     "categoria": "divulgazione",
     "tipoStudio": null,
-    "dataPubblicazione": "2026-11-25",
+    "dataPubblicazione": "2026-11-24",
     "dataScoperta": "2026-11-27",
     "punteggio": 0,
     "motivi": [],
