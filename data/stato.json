@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-03T04:34:49.555Z",
-  "dataRaccolta": "2026-12-03",
-  "totaleNotizie": 204,
-  "notizieValide": 109,
+  "ultimoAggiornamento": "2026-12-04T05:44:08.514Z",
+  "dataRaccolta": "2026-12-04",
+  "totaleNotizie": 205,
+  "notizieValide": 110,
   "notizieScartate": 95,
-  "nuoveAggiunte": 11,
+  "nuoveAggiunte": 1,
   "archiviate": 0,
   "fonti": [
     {
@@ -52,7 +52,7 @@
       "nome": "The Sport Psychologist",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 1,
       "errore": null
     },
     {
@@ -75,24 +75,24 @@
       "id": "pubmed",
       "nome": "PubMed (ricerca accademica)",
       "categoria": "studi",
-      "stato": "ok",
-      "trovate": 60,
-      "errore": null
+      "stato": "errore",
+      "trovate": 0,
+      "errore": "HTTP 400 da eutils.ncbi.nlm.nih.gov"
     },
     {
       "id": "psyarxiv",
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
-      "stato": "ok",
-      "trovate": 9,
-      "errore": null
+      "stato": "errore",
+      "trovate": 0,
+      "errore": "HTTP 500 da api.osf.io"
     },
     {
       "id": "gnews-it",
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 1,
       "errore": null
     },
     {

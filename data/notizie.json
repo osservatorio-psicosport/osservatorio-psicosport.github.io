@@ -1,5 +1,24 @@
 [
   {
+    "id": "e407bb4dc3b5e0fb",
+    "titolo": "FEPSAC Newsletter",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103300",
+    "doi": "10.1016/j.psychsport.2026.103300",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-04",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
     "id": "61c5d2cbc32e67c5",
     "titolo": "The effects of mental fatigue on general and sport-specific cognitive performance in athletes: A systematic review and meta-analysis",
     "abstract": "BACKGROUND: Mental fatigue has been widely studied for its effects on physical performance, but its cognitive impact in athletes has been less scrutinised, and rarely organised using an established framework. This systematic review and meta-analysis examined whether mental fatigue influences cognitive performance in athletic populations. METHODS: Four electronic databases were searched in…",
