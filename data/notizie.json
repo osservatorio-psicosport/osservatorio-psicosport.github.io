@@ -1,5 +1,668 @@
 [
   {
+    "id": "9ae85e988b9e804f",
+    "titolo": "Effects of A Smartphone-Delivered Mindfulness Program on Pre-Competition Anxiety and Self-Efficacy in Competitive Sprinters.",
+    "abstract": "This study tested a self-report psychological intervention in an 8-week app-based mental training program (MindSprint) using a two-arm, parallel randomized controlled trial involving 70 track athletes allocated to an intervention group (n = 35) or waitlist control (n = 35) and assessed at baseline (T0), week 4 (T1), week 8 (T2), and week 12 follow-up (T3). Five participants withdrew from the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129399/",
+    "doi": "10.52082/jssm.2026.892",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 11,
+    "motivi": [
+      "+3 parola chiave: self-efficacy",
+      "+2 parola chiave: mindfulness",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "c1c9ff7c3c5509fa",
+    "titolo": "Exploring American football coaches' efficacy in supporting athlete social-emotional health: a mixed methods study.",
+    "abstract": "Adolescent male athletes are at elevated risk for mental health concerns due to masculine norms and stigma associated with sport that often discourage help-seeking. Coaches are key social agents in the sports setting uniquely positioned to promote athlete social-emotional health (SEH); however, little is known about the factors that influence efficacy in this area. This mixed methods study used…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135013/",
+    "doi": "10.3389/fpsyg.2026.1971983",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 6,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "fd660da3bfe3864b",
+    "titolo": "Moral injury and coach burnout in high-performance sport: responsibility, trust, and the moral limits of coaching work.",
+    "abstract": "High-performance coach burnout is commonly explained through occupational demands, inadequate resources, and mismatches between individuals and their working environments. However, some morally significant experiences may involve disturbances that are not fully characterised by these accounts. This conceptual analysis examines whether moral injury can provide a complementary interpretation of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129669/",
+    "doi": "10.3389/fspor.2026.2025873",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 6,
+    "motivi": [
+      "+3 parola chiave: burnout",
+      "+1 parola chiave: coach",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b66a09669c202348",
+    "titolo": "Body appreciation and sport participation motivation in female athletes: the mediating role of objectified body consciousness and the moderating role of sport type (aesthetic versus non-aesthetic).",
+    "abstract": "INTRODUCTION: Female athletes train in settings where the body serves at once as an instrument of performance and as an object of evaluation. Whether body appreciation relates to the quality of sport participation motivation, and through which psychological route, remains underexamined. Drawing on objectification theory and self-determination theory, this study tested whether objectified body…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128585/",
+    "doi": "10.3389/fpsyg.2026.2019873",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: motivation",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "7762ec79d4567c7a",
+    "titolo": "Acute caffeine ingestion and reaction time-related cognitive performance in athletes: a systematic review and multilevel meta-analysis.",
+    "abstract": "OBJECTIVE: This study aimed to systematically evaluate the effects of acute caffeine supplementation on reaction time-related cognitive performance in athletes and to explore potential moderators of these effects. METHODS: Following PRISMA guidelines, PubMed, Web of Science, Embase, and the Cochrane Library were systematically searched. Both randomized parallel-group controlled trials and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140073/",
+    "doi": "10.1080/15502783.2026.2770929",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b43417a692ce6662",
+    "titolo": "Evaluating Passing Performance in Youth Football: A Systematic Review Toward an Ecological Dynamics Framework.",
+    "abstract": "Passing is a fundamental component of football performance, yet current approaches to evaluating passing performance in youth football remain methodologically diverse and conceptually fragmented. This systematic review aimed to map and critically evaluate existing approaches to evaluating passing performance in youth football, focusing on evaluation dimensions, indicators, tools, scenarios, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129345/",
+    "doi": "10.52082/jssm.2026.1021",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 4,
+    "motivi": [
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "9a70ae05be359038",
+    "titolo": "Are health and social care professionals trusted for promoting physical activity? Views from disabled people",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103302",
+    "doi": "10.1016/j.psychsport.2026.103302",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-04",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "c93bea88c1814bd8",
+    "titolo": "Epilepsy in Elite Sport: Clinical Challenges, Risk Factors, and Safe Participation.",
+    "abstract": "Epilepsy in high-performance sport remains a clinically and socially complex condition, historically shaped by stigma, underreporting, and overly restrictive participation advice. The elite setting is, in several respects, a distinct scenario because it concentrates environmental, psychological, and physiological stressors, amplifies the consequences of a seizure-related event, and imposes…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127164/",
+    "doi": "10.1186/s40798-026-01171-1",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine - open",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-02",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 3,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3f6e509a2cef8461",
+    "titolo": "Effects of Blood Flow Restriction Training with Power-Loss Monitoring Versus Alternative Squat-Training Strategies on Countermovement-Jump Performance in Collegiate Female Basketball Players: A Randomized Controlled Trial.",
+    "abstract": "To compare blood flow restriction training with power-loss monitoring (BFRT-PL), blood flow restriction training (BFRT), power-loss monitoring training (PL), and resistance training (RT) for countermovement-jump (CMJ) and related lower-limb performance in collegiate female basketball players. Forty players were randomized (1:1:1:1) and trained twice weekly for 8 weeks. BFRT-PL and BFRT used…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129750/",
+    "doi": "10.52082/jssm.2026.985",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 3,
+    "motivi": [
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "32529f7a116c94a2",
+    "titolo": "Return to sport after anterior cruciate ligament reconstruction: Physical capacity, psychological readiness and sport exposure.",
+    "abstract": "Return to sport after anterior cruciate ligament reconstruction (ACLR) requires a plan for progression through training and competition, with reassessment as sporting demands increase. This editorial proposes interpreting the limb symmetry index alongside absolute or body size-adjusted measures of quadriceps strength and hop performance, clinical findings, patient-reported outcomes and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129614/",
+    "doi": "10.1002/jeo2.71009",
+    "fonte": "pubmed",
+    "rivista": "Journal of experimental orthopaedics",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 3,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "88849d97f4c7bf56",
+    "titolo": "Artificial intelligence and wearable technology in athlete load management and injury prediction: a systematic literature review.",
+    "abstract": "BACKGROUND: The emergence of sports science is marked by a change in the integration of the artificial intelligence segment to examine the high-rate burst of development of the wearable devices that is needed to decipher functional, physiological, and biomechanical areas of interest. The given review of literature performs the analysis of the status of artificial intelligence to summarize this…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133539/",
+    "doi": "10.1186/s13102-026-02016-w",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-10",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "440687c4a97ecfce",
+    "titolo": "PERIOD3 VNTR genotype and individual variation in match performance of professional rugby players following trans-meridian travel.",
+    "abstract": "Trans-meridian travel disrupts circadian rhythms, consequently impairing cognitive and physical performance, albeit with notable inter-individual variability. Rapid re-entrainment of the circadian system is critical to athletes crossing multiple time zones ahead of tournaments to minimise the effects of jet-lag on performance. The PERIOD3 variable number tandem repeat ( PER3 VNTR) polymorphism…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133728/",
+    "doi": "10.1080/07420528.2026.2705374",
+    "fonte": "pubmed",
+    "rivista": "Chronobiology international",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-03",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "66cf2884a5ac8517",
+    "titolo": "Potential Sporting Applications for Palmitoylethanolamide (PEA): A Narrative Review.",
+    "abstract": "Pain management remains a critical challenge in both elite and recreational athletes, with high reliance on non-steroidal anti-inflammatory drugs (NSAIDs) despite well-documented adverse effects on gastrointestinal, renal, and cardiovascular health. Chronic NSAID use may also impair muscle adaptation by inhibiting prostaglandin-mediated anabolic pathways. This has led to a growing interest in…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130926/",
+    "doi": "10.1186/s40798-026-01166-y",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine - open",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-03",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b75e51cb9a607c15",
+    "titolo": "Effects of 10% Versus 30% Velocity Loss Thresholds on Strength and Explosive Performance in Trained Female Collegiate Athletes: A Randomized Parallel-Group Trial.",
+    "abstract": "This study compared the effects of 10% and 30% velocity-loss thresholds during Smith-machine squat training on maximal strength, jumping, and sprint performance in trained female collegiate athletes. Twenty-eight athletes were randomly assigned to a 10% velocity-loss group (VL10) or a 30% velocity-loss group (VL30).Both groups completed 8 weeks of supervised squat training twice weekly,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129759/",
+    "doi": "10.52082/jssm.2026.838",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c8dde2c1142f20f5",
+    "titolo": "Acute Post-Activation Performance Enhancement (PAPE) Effects of A Ballistic Medicine Ball Throw Versus Maximal Strength Activation on Upper Body Push Power.",
+    "abstract": "Upper body push power is a critical factor in numerous sports, and coaches often seek effective methods like conditioning activities (CA) to acutely enhance performance through post-activation performance enhancement (PAPE). While various CAs have been studied, comparisons between opposite ends of the intensity spectrum, high-load versus low-load ballistic activities, remain unclear in upper…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129752/",
+    "doi": "10.52082/jssm.2026.903",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "02b1f34d354a4faf",
+    "titolo": "Acute Effects of Upper-Extremity Dynamic Stretching Alone or Combined with Static Stretching or Massage Ball Rolling in Overhead Athletes with Posterior Shoulder Tightness: A Randomized Crossover Trial.",
+    "abstract": "Limited research has examined upper-extremity warm-up strategies in overhead athletes with posterior shoulder tightness (PST). The purpose of this study was to compare the immediate effects of dynamic stretching alone versus dynamic stretching combined with static stretching or massage ball rolling on shoulder range of motion (ROM), muscle stiffness, shoulder strength and endurance, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129427/",
+    "doi": "10.52082/jssm.2026.1055",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b44cccd3fd6d9036",
+    "titolo": "A Progressive 20m Shuttle Run Test to Estimate Maximum Oxygen Consumption in Ten Different Sports.",
+    "abstract": "Cardiorespiratory fitness is a fundamental determinant of both health outcomes and athletic performance, and is most objectively quantified through maximal oxygen uptake (VO 2 max). Although laboratory-based graded exercise testing (GXT) with expired gas analysis remains the criterion method for VO 2 max assessment, its practical application is limited by cost, equipment requirements, and the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43129357/",
+    "doi": "10.52082/jssm.2026.866",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports science & medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b9744bd273fd93d7",
+    "titolo": "Sex-dependent association between blood pressure variability reactivity to paced breathing and switching of central settings in trained athletes.",
+    "abstract": "Whether blood pressure variability (BPV) reactivity relates to sensorimotor performance, and whether this differs by sex, is unknown. In 121 trained athletes (78 men, 43 women; 14-44 years), spiroarteriocardiorhythmography was recorded at rest and during paced breathing at 0.1 Hz (resonance) and 0.25 Hz, and switching of central settings (SCS; lower = faster) was measured by computerized motion…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131928/",
+    "doi": "10.1016/j.jphyss.2026.100122",
+    "fonte": "pubmed",
+    "rivista": "The journal of physiological sciences : JPS",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "1f1737ece7dcb15c",
+    "titolo": "Reporting Return-to-Sport Criteria After Anterior Cruciate Ligament Reconstruction Using StaRI: A Single-Site Retrospective Proof-of-Concept Study.",
+    "abstract": "Background More than half of athletes return to sport after anterior cruciate ligament (ACL) reconstruction without meeting return-to-sport (RTS) criteria, contributing to reinjury rates approaching 25%. While extensive literature recommends individual RTS assessment components, few studies document real-world implementation or provide systematic reporting frameworks for clinical protocols.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135563/",
+    "doi": "10.7759/cureus.119044",
+    "fonte": "pubmed",
+    "rivista": "Cureus",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "7405cb13cab2c591",
+    "titolo": "Psychosocial and behavioral factors associated with temporomandibular disorder symptoms in university athletes: a cross-sectional study.",
+    "abstract": "BACKGROUND: Temporomandibular disorder symptoms are common in young adults and may be influenced by psychosocial and behavioral factors. This study estimated the prevalence of self-reported TMD symptoms and examined associated factors among university athletes in Lima, Peru. METHODS: An analytical cross-sectional study was conducted in 2023 among 203 team-sport athletes from two private…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127573/",
+    "doi": "10.1186/s12903-026-09601-y",
+    "fonte": "pubmed",
+    "rivista": "BMC oral health",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-14",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "1e62255ce7dad8ac",
+    "titolo": "Metacognitive calibration, precompetitive cognitive anxiety, and subsequent performance in collegiate Wushu Taolu athletes.",
+    "abstract": "BACKGROUND: Accurate self-evaluation may contribute to competitive self-regulation, but its association with subsequent sport performance remains insufficiently understood. This study examined associations between precompetitive cognitive anxiety, performance-specific calibration error, and subsequent performance in collegiate Wushu Taolu athletes. METHODS: In a two-wave observational study, 188…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135051/",
+    "doi": "10.3389/fpsyg.2026.2020947",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "939fbc75a6568460",
+    "titolo": "Exploratory development and internal validation of leakage-resistant, imbalance-aware machine-learning models for incident tendinopathy in athletes.",
+    "abstract": "BACKGROUND: Tendinopathy is common in physically active populations yet difficult to predict in screening settings where cohorts are small, and outcomes are rare. Before machine learning (ML)-assisted screening can be justified, models must be evaluated with leakage-resistant methods and mapped to clinically meaningful operating points. OBJECTIVE: To develop and benchmark a reproducible…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134987/",
+    "doi": "10.3389/fmed.2026.1918715",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "705b24794f8e9637",
+    "titolo": "Physical Fatigue Impairs Serve Performance in Elite Tennis Athletes: A Critically Appraised Topic.",
+    "abstract": "CLINICAL SCENARIO: Serve velocity and accuracy are key indicators of elite tennis performance and are associated with match success. However, given the substantial variability in match duration and intensity, the effects of physical fatigue on serve performance remain poorly understood. Therefore, the purpose of this critically appraised topic was to synthesize current research examining the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134419/",
+    "doi": "10.26603/001c.175354",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physical therapy",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d9c42765d1199922",
+    "titolo": "A three-factor representation of decathlon performance yielded an inadmissible longitudinal CFA solution across academic years in Japanese collegiate decathletes.",
+    "abstract": "INTRODUCTION: The factor structures of decathlon performance are often derived from athletes' peak marks; however, their persistence across collegiate development is unclear. We evaluated whether a three-factor representation comprising the multi-indicator factors from a previously proposed five-factor model could be established as a longitudinal configural CFA model in Japanese collegiate…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128824/",
+    "doi": "10.3389/fspor.2026.1830906",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "1d200f887476ed58",
+    "titolo": "Normal is not sufficient: reading athletes' laboratory results beyond population reference intervals.",
+    "abstract": "Athletes' laboratory results are interpreted against population reference intervals (RIs), which represent the central 95% of an apparently healthy population. These RIs describe a reference population and support clinical interpretation, but they do not judge nutrient sufficiency for training, readiness, and long-term health. They fail athletes in two directions: training physiology (plasma…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128784/",
+    "doi": "10.3389/fnut.2026.2030035",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in nutrition",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "91ff86a95bb34d9b",
+    "titolo": "Longitudinal changes in body composition and blood biomarkers across an Olympic-season training cycle in elite luge athletes.",
+    "abstract": "BACKGROUND: Longitudinal evidence on body composition and blood biomarkers in elite luge athletes is limited. Understanding how these measures vary across an Olympic-season training cycle may help practitioners interpret routine monitoring data in this high-performance setting. METHODS: Routine monitoring data were analyzed for 11 Chinese national-team luge athletes (six men and five women) from…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128708/",
+    "doi": "10.3389/fspor.2026.2026066",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "e947c286ecdd432a",
+    "titolo": "Talent or timing? Skeletal maturity, biological maturation, and the relative age effect in youth athletes: a cross-sectional study from a high-performance sporting environment.",
+    "abstract": "AIM: We characterised the skeletal maturity profile, relative age distribution, and sport-type differences in biological maturation within a cohort of selected youth athletes from a high-performance sport environment. METHODS: Thirty-seven youth athletes (20 male, 17 female; mean chronological age: 14.92 ± 1.81 years) from 21 clubs across 15 sports in Split, Croatia, were assessed during the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128654/",
+    "doi": "10.3389/fspor.2026.1979741",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b80064e619d53bc5",
+    "titolo": "A Socioecological Account of Income-Based Socioeconomic Status",
+    "abstract": "Socioeconomic status (SES) shapes how individuals think, feel and behave. In this chapter, we focus on income as a distinct dimension of SES and propose that financial resources shape individuals’ opportunities to exercise control over their everyday circumstances and important life outcomes. We review evidence suggesting that sense of control can help explain socioeconomic differences in…",
+    "url": "https://osf.io/preprints/psyarxiv/sf3xt_v1/",
+    "doi": "10.31234/osf.io/sf3xt_v1",
+    "fonte": "psyarxiv",
+    "rivista": "PsyArXiv",
+    "categoria": "preprint",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-03",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 1,
+    "motivi": [
+      "+1 preprint (PsyArXiv)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "5ae93afb926159fb",
+    "titolo": "An integrated force-time regression model for explaining weightlifting performance in youth weightlifters.",
+    "abstract": "BACKGROUND: Countermovement jump (CMJ) and isometric mid-thigh pull (IMTP) force-time variables are commonly used to assess dynamic propulsive output, isometric force-production capacity, and explosive neuromuscular qualities related to weightlifting performance. Previous studies have usually examined CMJ and IMTP variables separately, leaving limited evidence on whether these measures can be…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133555/",
+    "doi": "10.1186/s13102-026-02074-0",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-21",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "f9b118345604bd9f",
+    "titolo": "Tactical behaviour in elite U-12 boys' tennis: an observational mixed methods case study of the Open Super 12 Auray tournament.",
+    "abstract": "Evidence on tactical behaviour in elite U-12 tennis remains limited, particularly regarding how the serve interacts with rally development and point outcome. This observational mixed methods case study used a quantitatively driven qual → QUAN → qual analytical sequence to characterise the tactical profile of elite international U-12 boys competing at the 2023 Open Super 12 Auray tournament.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43135201/",
+    "doi": "10.3389/fpsyg.2026.1951457",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3fcf03c68865d805",
+    "titolo": "Anthropometric Characteristics Modulate Performance of the Single Leg Side Hop Test.",
+    "abstract": "BACKGROUND: The side hop test (SHT) is a functional performance assessment commonly used to evaluate lower-limb function. Although differences in task outcome between groups have been reported previously, comparatively little is known about factors that modulate performance. PURPOSE: The present study aims to determine whether anthropometrics, namely height and body mass, are associated with SHT…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134405/",
+    "doi": "10.26603/001c.175356",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physical therapy",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "4cd71d0e787a2ff4",
+    "titolo": "Auditory deprivation impairs badminton players' stroke and anticipatory performance: a field experimental study.",
+    "abstract": "BACKGROUND: Accurate anticipation and precise motor execution are critical to success in badminton, yet most previous research has focused on visual information, with limited evidence regarding the role of auditory information. The present study used a two-part field design to investigate the effects of auditory information on stroke performance and anticipatory performance in badminton.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43128353/",
+    "doi": "10.3389/fpsyg.2026.1958855",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "cb551ba5f0389997",
+    "titolo": "Research from the Sports Research Institute Present at the 30th ACPE Psychology of Physical Activity and Sport Conference - Universitat Autònoma de Barcelona",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOQVFmMUtlUHZyOUJ6OEQ2S3VrSFFUUmdvR3RzYzBqbm1udEQ3Y2ZBT2RCbm1qdTJzN0lTRXozZFlKdzNNVmRKZ0tIR3hodzlyMTJReVFzLUkxQnQwV2l5TXNMS1pJZ2hnZUF0OElJanNLTzhqYk9qYjIyd3pVb09XdWItenJKeFhnLUQxbEJvQjhsMGZhb1d5b0l4cEJiQ0tNenVoVmNSTkE0VTJULVktRG1HckhHNGpzeG1VeDNZMmhVN0w0NWxGTGVibkctVG91bHNBVHBjejJvd1QzS2xsdGdybGlRcTRTdFE2VmxKVWh2WndXVUx0ckJQalRtQklSTmdkREtRVVdsRVhuVkVzaXdTUndLNmM3dmJQTTlIN1RYX0lyYlhNbGVScFZVMmd1QTFCRzhpdFJZTXVacy1sT2VlY01JTTFfWkwzd1NRRXZlNWkyeDVjRU5oZzk1LXdWVXpmM2ZFWmtpSjUxYUxhTndVWDhxcFJiNXdaa2haUWQwUHR2UGM1VGJwT3lRWUQ1Q2M1b0VkU2xJSVdIQV9lTQ?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Universitat Autònoma de Barcelona",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-04",
+    "dataScoperta": "2026-12-05",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "e407bb4dc3b5e0fb",
     "titolo": "FEPSAC Newsletter",
     "abstract": "",

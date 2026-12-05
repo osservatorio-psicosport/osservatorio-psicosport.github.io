@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-04T05:44:08.514Z",
-  "dataRaccolta": "2026-12-04",
-  "totaleNotizie": 205,
-  "notizieValide": 110,
-  "notizieScartate": 95,
-  "nuoveAggiunte": 1,
+  "ultimoAggiornamento": "2026-12-05T13:59:34.801Z",
+  "dataRaccolta": "2026-12-05",
+  "totaleNotizie": 238,
+  "notizieValide": 121,
+  "notizieScartate": 117,
+  "nuoveAggiunte": 33,
   "archiviate": 0,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "nome": "Psychology of Sport and Exercise",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 13,
+      "trovate": 14,
       "errore": null
     },
     {
@@ -44,7 +44,7 @@
       "nome": "International Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 19,
+      "trovate": 18,
       "errore": null
     },
     {
@@ -75,24 +75,24 @@
       "id": "pubmed",
       "nome": "PubMed (ricerca accademica)",
       "categoria": "studi",
-      "stato": "errore",
-      "trovate": 0,
-      "errore": "HTTP 400 da eutils.ncbi.nlm.nih.gov"
+      "stato": "ok",
+      "trovate": 60,
+      "errore": null
     },
     {
       "id": "psyarxiv",
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
-      "stato": "errore",
-      "trovate": 0,
-      "errore": "HTTP 500 da api.osf.io"
+      "stato": "ok",
+      "trovate": 11,
+      "errore": null
     },
     {
       "id": "gnews-it",
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 1,
+      "trovate": 2,
       "errore": null
     },
     {
@@ -100,7 +100,7 @@
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 5,
+      "trovate": 6,
       "errore": null
     }
   ]
