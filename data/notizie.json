@@ -1,5 +1,218 @@
 [
   {
+    "id": "e918a3a9ed602de9",
+    "titolo": "Sport-related traumatic brain injury in professional athletes: The neuroimaging outcome paradox and its quantifiable career and financial consequences, a scoping review with nine case vignettes.",
+    "abstract": "Professional athletes are a unique population for studying the economic consequences of traumatic brain injury (TBI). Unlike the general population, elite athletes have publicly documented performance metrics, salary figures, and career trajectories that permit highly-informed quantification of concussion costs. This review aimed to map the career, financial, and performance consequences of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140745/",
+    "doi": "10.1177/2689288x261509666",
+    "fonte": "pubmed",
+    "rivista": "Neurotrauma reports",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 8,
+    "motivi": [
+      "+2 parola chiave: concussion",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "956e2d95ab979943",
+    "titolo": "Social and organizational resources and mental toughness among secondary-school athletes: the indirect role of personal psychological resources.",
+    "abstract": "AIM: Mental toughness is an important psychological attribute that enables athletes to maintain confidence, persistence, and emotional control when confronted with competitive demands and adversity. Understanding how contextual and personal psychological resources are associated with mental toughness is essential for advancing a resource-based perspective in sport. Grounded in Conservation of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140550/",
+    "doi": "10.3389/fpsyg.2026.1959311",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 7,
+    "motivi": [
+      "+3 parola chiave: mental toughness",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f145af7a79898aa8",
+    "titolo": "Tracing the Influence: An Interpretative Phenomenological Analysis of Mentorship in the Athletic Journeys of High-Performance Women Athletes",
+    "abstract": "Researchers have identified mentorship as a promising approach for facilitating positive outcomes for girls and women in sport (e.g., increased sport participation). Multiple figures, such as coaches and teammates, serve in mentoring roles at different points throughout women athletes' careers. However, few researchers have examined how women athletes make sense of mentorship in sport settings…",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103303",
+    "doi": "10.1016/j.psychsport.2026.103303",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143216/"
+      }
+    ]
+  },
+  {
+    "id": "c3fc57af7733c780",
+    "titolo": "Psicologia dello sport, il brindisino Salvatore Barbarossa eletto presidente del Comitato Puglia e Campania - Senza Colonne News",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6NHZKV3YtSDBrMUJ4RWFwanQ4QVY0Z3NQenVFZ1ZWeVQybWJoT3ZuamVPWHM2S1VRVmlQbGttZDVQZzk3TE1ndTBwcHRJOEtCUk9zdDVURkc1b2hIYmpyVm94VkZnUnM?oc=5",
+    "doi": null,
+    "fonte": "gnews-it",
+    "rivista": "Senza Colonne News",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-11-25",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 5,
+    "motivi": [
+      "+3 parola chiave: psicologia dello sport",
+      "+2 parola chiave: psychological"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "fc3df9426550541a",
+    "titolo": "Enriched eggs as a sustainable approach to enhance omega-3 status in elite athletes.",
+    "abstract": "BACKGROUND: Omega-3 (n-3) dietary intakes have consistently been shown to be insufficient in the athletic population. The current randomized controlled trial investigated n-3 enriched eggs as a food first strategy to improve elite athletes' n-3 status and subjective recovery-stress outcomes. METHODS: The current study investigated the impact of consuming n-3 enriched eggs on omega-3 index (O3I)…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143547/",
+    "doi": "10.1080/15502783.2026.2770960",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "41f964dbf9902897",
+    "titolo": "Motivational factor scores and competence-development preferences among elite rhythmic gymnasts, artistic gymnasts, and handball players.",
+    "abstract": "BACKGROUND AND OBJECTIVE: Motivation plays a crucial role in athletes' development, performance, and commitment to sport. Examining motivational processes related to athletic competencies and preferences for competence development may contribute to a better understanding of athletes' individual development needs. The aim of the present study was to compare motivational factor scores and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140718/",
+    "doi": "10.3389/fspor.2026.1995419",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: motivation",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "9a9279490eae2b0d",
+    "titolo": "Effects of a hypnosis-based psychological skills training program on anxiety, self-confidence and stress-related psychological characteristics in young female athletes: a prospective, non-randomized field study.",
+    "abstract": "BACKGROUND: Elite athletes devote considerable attention to psychological preparation and typically follow structured mental training routines before competition. However, many young athletes lack access to sport psychologists during the early stages of their athletic development. Therefore, early psychological preparation is essential because self-regulation skills require systematic practice.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140538/",
+    "doi": "10.3389/fpsyg.2026.1950288",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f31666f1b17a81cd",
+    "titolo": "The effect of plyometric training on speed, jumping and agility performance in different sports: a systematic review and meta-analysis.",
+    "abstract": "INTRODUCTION: Plyometric training is a training method widely used to develop explosive power and sport-specific physical performance characteristics. However, the effects of plyometric training on speed, jumping ability and agility may vary depending on the sport and the specific characteristics of the training programme. AIM: The aim of this study is to determine the effects of plyometric…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43140402/",
+    "doi": "10.3389/fphys.2026.1976717",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 4,
+    "motivi": [
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "70f18ddd6662a400",
+    "titolo": "Association between kinetic chain muscle function and upper extremity physical performance-based tests in professional tennis athletes: A cross-sectional study.",
+    "abstract": "BACKGROUND: Upper extremity physical performance (UEPP) tests, such as the Closed Kinetic Chain Upper Extremity Stability Test (CKCUEST) and modified Upper Quarter Y-Balance Test (mUQYBT), are widely used in overhead athletes, although the contribution of kinetic chain components remains unclear. We investigated associations between kinetic chain muscle function and UEPP in professional tennis…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43143696/",
+    "doi": "10.1177/17585732261509376",
+    "fonte": "pubmed",
+    "rivista": "Shoulder & elbow",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-04",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c2e8a5da54a9066b",
+    "titolo": "Modeling Marathon Performance on the Basis of Course and Weather: Evidence from the World Marathon Majors.",
+    "abstract": "Aim: To examine World Marathon Majors as natural experiments and quantify how environmental factors, course characteristics, and the modern marathon era after introduction of advanced footwear technology shape elite front-end marathon performance. Methods: Official race results, GPX-derived course characteristics, and reanalysis-based environmental data were analyzed for each sex and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142750/",
+    "doi": "10.1152/japplphysiol.90261.2026",
+    "fonte": "pubmed",
+    "rivista": "Journal of applied physiology (Bethesda, Md. : 1985)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-05",
+    "dataScoperta": "2026-12-06",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "9ae85e988b9e804f",
     "titolo": "Effects of A Smartphone-Delivered Mindfulness Program on Pre-Competition Anxiety and Self-Efficacy in Competitive Sprinters.",
     "abstract": "This study tested a self-report psychological intervention in an 8-week app-based mental training program (MindSprint) using a two-arm, parallel randomized controlled trial involving 70 track athletes allocated to an intervention group (n = 35) or waitlist control (n = 35) and assessed at baseline (T0), week 4 (T1), week 8 (T2), and week 12 follow-up (T3). Five participants withdrew from the…",
