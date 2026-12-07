@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-06T14:10:13.604Z",
-  "dataRaccolta": "2026-12-06",
-  "totaleNotizie": 248,
-  "notizieValide": 129,
-  "notizieScartate": 119,
-  "nuoveAggiunte": 10,
+  "ultimoAggiornamento": "2026-12-07T16:38:12.883Z",
+  "dataRaccolta": "2026-12-07",
+  "totaleNotizie": 253,
+  "notizieValide": 131,
+  "notizieScartate": 122,
+  "nuoveAggiunte": 5,
   "archiviate": 0,
   "fonti": [
     {
@@ -68,7 +68,7 @@
       "nome": "International Review of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 1,
       "errore": null
     },
     {
@@ -84,7 +84,7 @@
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
       "stato": "ok",
-      "trovate": 11,
+      "trovate": 9,
       "errore": null
     },
     {
@@ -92,7 +92,7 @@
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 3,
+      "trovate": 2,
       "errore": null
     },
     {
@@ -100,7 +100,7 @@
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 4,
+      "trovate": 5,
       "errore": null
     }
   ]

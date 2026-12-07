@@ -1,5 +1,103 @@
 [
   {
+    "id": "50aee7e56785d658",
+    "titolo": "A randomised controlled trial testing the efficacy of a theory-based online physical activity promotion intervention for inactive parent-child dyads",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2769288",
+    "doi": "10.1080/1612197x.2026.2769288",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-07",
+    "punteggio": 5,
+    "motivi": [
+      "+2 studio randomizzato controllato (RCT)",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b3e8638af32067c3",
+    "titolo": "First cohort of Saudi sport psychology academy graduates - Arab News",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ1NJSjE5ekZlRmV4WktfcmpTY0RMckNhenRmcjRYc2NOejFXLU91SldVYzIwODhZTWs5ZmNBbE9mNzRuQ1RYRkRJdHViRS1HcTlQQkpZcC1yQ3BWSW1ReXFvWXNjcnlRaVFVSlpQNDBTelJIMWdueUgydTF3VTVtcG5YanYwUHQ2TTVqdW5hNTlvR0lsUTh2blNfbw?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Arab News",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-06",
+    "dataScoperta": "2026-12-07",
+    "punteggio": 3,
+    "motivi": [
+      "+3 parola chiave: sport psychology"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f8ecb3ef379179e8",
+    "titolo": "Myocardial metabolites on proton magnetic resonance spectroscopyfor classifying cardiac remodeling in athletes: development and internal validation of a machine learning model.",
+    "abstract": "BACKGROUND: Myocardial metabolic adaptations may accompany exercise-associated cardiac remodeling (CR), but the relationship between myocardial metabolite profiles and more pronounced remodeling in athletes remains incompletely understood. This study aimed to assess the value of proton magnetic resonance spectroscopy ( 1 H-MRS)-derived myocardial metabolites combined with machine learning (ML)…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146259/",
+    "doi": "10.21037/qims-2026-0603",
+    "fonte": "pubmed",
+    "rivista": "Quantitative imaging in medicine and surgery",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-07",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3a94d03091261904",
+    "titolo": "The kidney-exercise axis: from athletic performance to kidney disease-a bidirectional relationship transformed by modern therapeutics.",
+    "abstract": "INTRODUCTION: Kidney function and exercise are bidirectionally linked. The kidneys regulate determinants of sports performance (blood composition/pressure, osteopenia, Klotho-mediated aging); exercise may protect or stress the kidney, depending on intensity, duration, and health status. SOURCES OF DATA: Narrative review of PubMed and Cochrane Library studies up to January 2026 on exercise, acute…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145663/",
+    "doi": "10.1093/bmb/ldag051",
+    "fonte": "pubmed",
+    "rivista": "British medical bulletin",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-05",
+    "dataScoperta": "2026-12-07",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c53d92a0e080d4c0",
+    "titolo": "The cognitive-motor coordination dataset: gait analysis under combined blindfold, virtual reality-induced cognitive load, and vibrotactile feedback.",
+    "abstract": "How cognitive load and impairments in visual perception affect gait quality and how vibrotactile feedback can substitute high cognitive load and impaired vision in such conditions are two fundamental research questions in the fields of motor control and cognitive science. Answering these questions can provide us with a better understanding of our cognitive-motor coordination and help us to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43145114/",
+    "doi": "10.1038/s41597-026-08103-4",
+    "fonte": "pubmed",
+    "rivista": "Scientific data",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-08-24",
+    "dataScoperta": "2026-12-07",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "e918a3a9ed602de9",
     "titolo": "Sport-related traumatic brain injury in professional athletes: The neuroimaging outcome paradox and its quantifiable career and financial consequences, a scoping review with nine case vignettes.",
     "abstract": "Professional athletes are a unique population for studying the economic consequences of traumatic brain injury (TBI). Unlike the general population, elite athletes have publicly documented performance metrics, salary figures, and career trajectories that permit highly-informed quantification of concussion costs. This review aimed to map the career, financial, and performance consequences of…",
@@ -873,7 +971,12 @@
     "punteggio": 0,
     "motivi": [],
     "scartata": true,
-    "altriLink": []
+    "altriLink": [
+      {
+        "fonte": "gnews-en",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOaEt2YXNQdHBWYU9RYkthNkxILTZ1RkFBdzJxVjA2d2gwa2lPYXBaYUh3a0RHNVEzaWFCSnZuSEVaenFqckFPd2c2bGRnS2tOVlg0c1FoN05kcmFJaWx6a1FGMzNjUnhpNkRadlU4Nk9hR21fY1dLNURoVEgtQ0I4emdMeDdLR0Y1QllLTE5qZVMzYTNjMXdYcDJVUkdQTEZoREhLd0tqTmotcUJGVm1lRE1hdlVrTU9PZDM4Tmw0RGxyamFyTlhqNnNrakswZnVTOUs5dHpDVDk2NmpkSnhLTmVwVkNBN0V4allwQUlmYmhYOGdRV3VTTk5CNFA1QW1peF93UHZQS2s1RE9rTkNvQ04yZFd0MHNHdFpBWWhkVnU5X0NPeUNCbFhKVl9tM0RP?oc=5"
+      }
+    ]
   },
   {
     "id": "e407bb4dc3b5e0fb",
