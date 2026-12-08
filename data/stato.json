@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-07T16:38:12.883Z",
-  "dataRaccolta": "2026-12-07",
-  "totaleNotizie": 253,
-  "notizieValide": 131,
-  "notizieScartate": 122,
-  "nuoveAggiunte": 5,
+  "ultimoAggiornamento": "2026-12-08T16:12:05.645Z",
+  "dataRaccolta": "2026-12-08",
+  "totaleNotizie": 263,
+  "notizieValide": 136,
+  "notizieScartate": 127,
+  "nuoveAggiunte": 10,
   "archiviate": 0,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "nome": "Psychology of Sport and Exercise",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 15,
+      "trovate": 17,
       "errore": null
     },
     {
@@ -20,7 +20,7 @@
       "nome": "Journal of Applied Sport Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 8,
+      "trovate": 10,
       "errore": null
     },
     {
@@ -84,16 +84,16 @@
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
       "stato": "ok",
-      "trovate": 9,
+      "trovate": 7,
       "errore": null
     },
     {
       "id": "gnews-it",
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
-      "stato": "ok",
-      "trovate": 2,
-      "errore": null
+      "stato": "errore",
+      "trovate": 0,
+      "errore": "HTTP 429 da news.google.com"
     },
     {
       "id": "gnews-en",

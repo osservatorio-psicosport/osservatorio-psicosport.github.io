@@ -1,5 +1,208 @@
 [
   {
+    "id": "ccd45dc290e3cce8",
+    "titolo": "Resilience after injury in youth football - How long does it take to psychologically and physically bounce back?",
+    "abstract": "Time-loss injuries require athletes to demonstrate resilience, that is, to recover physically and psychologically. Psychological and physical responses to injury have each been studied among adult athletes, but they are rarely tracked over time, and rarely in youth athletes. This study therefore aimed to characterize trajectories in psychological and physical injury recovery among football…",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103307",
+    "doi": "10.1016/j.psychsport.2026.103307",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 9,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148679/"
+      }
+    ]
+  },
+  {
+    "id": "635f34fb5c8a576b",
+    "titolo": "What is athlete confidence to return to sport following concussion?",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/10413200.2026.2771791",
+    "doi": "10.1080/10413200.2026.2771791",
+    "fonte": "crossref-jasp",
+    "rivista": "Journal of Applied Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: concussion",
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "0cc667737f975b90",
+    "titolo": "Hamstring stretching as an adjunct to physiotherapy in athletes with chronic non-specific low back pain: a randomized controlled trial.",
+    "abstract": "BACKGROUND: Hamstring stretching is frequently incorporated into rehabilitation for chronic nonspecific low back pain (NSLBP). However, its added value beyond conventional physiotherapy in recreational athletes remains uncertain. OBJECTIVE: To investigate the additional benefits of hamstring stretching for mobility, flexibility, pain, disability, and maximal jump reach in recreational athletes…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146953/",
+    "doi": "10.1080/09593985.2026.2762058",
+    "fonte": "pubmed",
+    "rivista": "Physiotherapy theory and practice",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b8d4f7132662bfd3",
+    "titolo": "Editorial Board",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103294",
+    "doi": "10.1016/j.psychsport.2026.103294",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "d1c5c9cae94a8ed7",
+    "titolo": "Beyond trait labels: Using functional profiles to guide goal-setting, intervention, and contextual adaptation in sport",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/10413200.2026.2771788",
+    "doi": "10.1080/10413200.2026.2771788",
+    "fonte": "crossref-jasp",
+    "rivista": "Journal of Applied Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "95cd757348d0109f",
+    "titolo": "Effects of Post-Exercise Ischemic Conditioning on Physical, Physiological, and Perceptual Recovery Following Repeated Sprint Efforts in Competitive Male Team Sport Athletes.",
+    "abstract": "This study aimed to determine whether post-exercise ischemic conditioning (PEIC), applied immediately after exercise, enhances recovery following a muscle-damaging repeated-sprint protocol. Twelve competitive male team-sport athletes were recruited, and nine (24.4 ± 4.5 years; 181.0 ± 7.6 cm; 81.6 ± 12.5 kg; 15.6 ± 5.1 years of team-sport experience) completed two identical repeated-sprint…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43149928/",
+    "doi": "10.1002/ejsc.70285",
+    "fonte": "pubmed",
+    "rivista": "European journal of sport science",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2027-01-01",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c24a85e2dc7d8216",
+    "titolo": "A perceptual-motor signature of anticipation in expert relay runners: Insights from virtual reality.",
+    "abstract": "Successful baton transmission in the 4 × 100 m relay depends on the receiving athlete's ability to precisely time their initiation to their teammate's approach, an anticipation behavior that is difficult to train and assess on the field due to repeated sprints' physical demands and scarcity of objective feedback tools. This study used a custom-built virtual reality (VR) relay simulator to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146910/",
+    "doi": "10.1080/02640414.2026.2773895",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports sciences",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "cc77ae550cac37eb",
+    "titolo": "[Early functional and patient-reported outcomes after augmented primary repair of the anterior cruciate ligament].",
+    "abstract": "INTRODUCTION: Arthroscopic internal brace-augmented primary repair of the anterior cruciate ligament offers anatomic advantages, including avoidance of donor-site morbidity and preservation of proprioceptive fibers, which may reduce kinesiophobia. Should revision become necessary, conventional anterior cruciate ligament reconstruction remains a viable option. Research interest in this technique…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147200/",
+    "doi": "10.1556/650.2026.33703",
+    "fonte": "pubmed",
+    "rivista": "Orvosi hetilap",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-06",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "9372e3d4479947a1",
+    "titolo": "Laboratory cognitive and soccer-specific task performance in soccer players: an exploratory study.",
+    "abstract": "BACKGROUND: Soccer performance involves cognitive processing and technical execution. This exploratory study compared players with and without national Level-1 soccer certification on laboratory cognitive tasks and newly developed soccer-specific field tasks, and described the observed performance patterns without directly testing differences between contexts. METHODS: Thirty-eight male soccer…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150394/",
+    "doi": "10.1186/s40359-026-05931-2",
+    "fonte": "pubmed",
+    "rivista": "BMC psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-18",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b22e2e04e4d25da6",
+    "titolo": "Graduating Redbirds: Mason Kaplan finds purpose in leadership, service, and sport - Illinois State University News",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd00tYjBudkNsTEdPbTRTLTNxWmJVczVGdHJsZ1A3ZkdXVzV5dnRUaUtZakJ0TVVVU3VwRlQxMHRvODRaaFR0SjJOREJyempIQ0F4LVNjckJjOWxuUFR5OTRwTVVwQVdrRk9Yd2hSWWhGODFpYVFfaW9QQ0VubHRPcjdVUEk0NXF6QW81X3BYRnk4TXVHUUlZVV8wbEdBUFMwZHkwcTExYVB2bnB2OEVBODBNdUE1TGZ0elE?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Illinois State University News",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-08",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "50aee7e56785d658",
     "titolo": "A randomised controlled trial testing the efficacy of a theory-based online physical activity promotion intervention for inactive parent-child dyads",
     "abstract": "",
