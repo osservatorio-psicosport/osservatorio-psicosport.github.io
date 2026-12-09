@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-08T16:12:05.645Z",
-  "dataRaccolta": "2026-12-08",
-  "totaleNotizie": 263,
-  "notizieValide": 136,
-  "notizieScartate": 127,
-  "nuoveAggiunte": 10,
+  "ultimoAggiornamento": "2026-12-09T18:41:01.887Z",
+  "dataRaccolta": "2026-12-09",
+  "totaleNotizie": 281,
+  "notizieValide": 147,
+  "notizieScartate": 134,
+  "nuoveAggiunte": 18,
   "archiviate": 0,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "nome": "Psychology of Sport and Exercise",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 17,
+      "trovate": 19,
       "errore": null
     },
     {
@@ -91,9 +91,9 @@
       "id": "gnews-it",
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
-      "stato": "errore",
-      "trovate": 0,
-      "errore": "HTTP 429 da news.google.com"
+      "stato": "ok",
+      "trovate": 1,
+      "errore": null
     },
     {
       "id": "gnews-en",

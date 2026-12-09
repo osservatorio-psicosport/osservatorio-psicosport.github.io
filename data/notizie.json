@@ -1,5 +1,377 @@
 [
   {
+    "id": "9c4e9b61ffeda7f4",
+    "titolo": "Who is at risk? Mental health and perfectionism-coping profiles in strength and conditioning coaches.",
+    "abstract": "Despite growing recognition of mental health in sport environments, research has focused primarily on athletes, with far less attention given to support staff such as strength and conditioning (S&C) coaches. To capture how perfectionism dimensions and coping strategies naturally co-occur within individuals, this study utilized a person-centered approach to identify high-risk psychological…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155839/",
+    "doi": "10.1186/s40359-026-05602-2",
+    "fonte": "pubmed",
+    "rivista": "BMC psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-18",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 8,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "cf39f514d820bf91",
+    "titolo": "Correction: Organizational stressors and athlete burnout in elite soccer players: the mediating role of basic psychological need frustration and the moderating role of coach autonomy support.",
+    "abstract": "[This corrects the article DOI: 10.3389/fpsyg.2026.1933382.].",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157144/",
+    "doi": "10.3389/fpsyg.2026.2028883",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 8,
+    "motivi": [
+      "+3 parola chiave: burnout",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "6da02114cc5e4c79",
+    "titolo": "The association of physical activity levels with motivational function, cognitive function, and psychological resilience in para-athletes.",
+    "abstract": "BACKGROUND: This research explored the relation between physical activity levels, motivational function, cognitive function, and psychological resilience among para-athletes. METHODS: A total of 100 para-athletes (57% male, 43% female; mean age 31.0 ± 9.2 years) registered with the Turkish Federation for Sports for the Physically Disabled took part in this cross-sectional study. Routine physical…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155807/",
+    "doi": "10.1186/s13102-026-02094-w",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-17",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3c003f459d62c398",
+    "titolo": "Developing Paralympic-informed mental health guidelines across the Paralympic Games cycle: a protocol for a multi-phase participatory modified e-Delphi study.",
+    "abstract": "INTRODUCTION: Mental health has become an established component of athlete health and safety in elite sport, reflected in a growing number of consensus statements and practice guidelines. However, existing elite sport guidance has largely been developed within non-disabled sport contexts and may require some adaptation to reflect the organisational, structural and lived realities of Paralympic…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154640/",
+    "doi": "10.1136/bmjopen-2026-125361",
+    "fonte": "pubmed",
+    "rivista": "BMJ open",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-08",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 5,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "2a1d952567e1934a",
+    "titolo": "When support falls short: Using daily diaries to explore the role of social support during athletic injury recovery",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103309",
+    "doi": "10.1016/j.psychsport.2026.103309",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ee887ff8e400719b",
+    "titolo": "Effects of β-alanine supplementation on high-intensity intermittent exercise performance and post-exercise blood lactate responses in team-sport athletes: a systematic review and three-level meta-analysis.",
+    "abstract": "BACKGROUND: β-Alanine is widely used for high-intensity exercise, but its effects in team-sport athletes are uncertain. This systematic review and three-level meta-analysis evaluated high-intensity intermittent exercise (HIIE) performance and post-exercise blood lactate. METHODS: Following PRISMA 2020, five databases were searched from inception to May 30, 2026 for randomized controlled trials…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155808/",
+    "doi": "10.1186/s13102-026-02101-0",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-09-17",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "77d5e56e6a3168c1",
+    "titolo": "Relationship of 24-hour movement behaviours on energy availability in free-living athletes.",
+    "abstract": "Energy availability (EA) is a key determinant of athlete health and performance, yet the contribution of free-living movement behaviours outside structured training remains unclear. This study examined associations between physical activity patterns and EA, as well as their relationship with subjective well-being, in elite and pre-elite athletes. Forty-nine elite and pre-elite athletes (33 men,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154200/",
+    "doi": "10.1055/a-3025-4767",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-08",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: well-being",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b897c81ac6dcf9c5",
+    "titolo": "Intrateam conflict, commitment, and turnover intentions among collegiate student athletes",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103306",
+    "doi": "10.1016/j.psychsport.2026.103306",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "28a25a00ed7abf82",
+    "titolo": "Evaluating Motivators for Organized Sport Participation among High School Female Athletes.",
+    "abstract": "Female adolescents participate in sports at a lower frequency than male adolescents and drop out at two times the rate. The purpose of this study was to describe the factors (intrinsic vs extrinsic) that motivate sports participation among adolescent females and to evaluate the association between sports participation motivators and demographic, medical history, and psychological measures. We…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158299/",
+    "doi": "10.1249/jsr.0000000000001387",
+    "fonte": "pubmed",
+    "rivista": "Current sports medicine reports",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "bf946ecde8157458",
+    "titolo": "Beyond static thresholds: adaptive reference ranges as a complementary framework for interpreting longitudinal baseline concussion testing in jockeys.",
+    "abstract": "OBJECTIVES: Baseline neurocognitive testing is central to concussion protocols in professional sport, yet interpretation commonly relies on static population norms or single-baseline Reliable Change Index (RCI) rules that do not account for within-athlete longitudinal variability. This study demonstrates the rationale and feasibility of adaptive reference ranges (ARRs) as a personalised,…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154916/",
+    "doi": "10.1016/j.jsams.2026.11.011",
+    "fonte": "pubmed",
+    "rivista": "Journal of science and medicine in sport",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-21",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: concussion",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "5282cfa48f5d111a",
+    "titolo": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data.",
+    "abstract": "Fatigue alters running kinematics, affecting athletes' performance and increasing injury risk. While objective fatigue detection is conducted in laboratory settings, this approach is costly and cannot provide real-time feedback. Wearable sensors offer an alternative, capturing running kinematics and enabling real-time analysis and feedback. Therefore, we aimed to develop machine learning (ML)…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158451/",
+    "doi": "10.1080/14763141.2026.2766970",
+    "fonte": "pubmed",
+    "rivista": "Sports biomechanics",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-09",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "91d8d3b82c8a7606",
+    "titolo": "Explainable machine learning identifies biomechanical profiles distinguishing ACL-reconstructed athletes from uninjured controls.",
+    "abstract": "PURPOSE: Persistent neuromuscular differences after anterior cruciate ligament reconstruction (ACLR) may not be captured by conventional assessments that evaluate single variables against predefined thresholds. This cross-sectional study investigated whether combined biomechanical assessments with explainable machine learning could discriminate between ACLR athletes and uninjured controls, how…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158030/",
+    "doi": "10.1002/ksa.70737",
+    "fonte": "pubmed",
+    "rivista": "Knee surgery, sports traumatology, arthroscopy : official journal of the ESSKA",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-09",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "68c3cc1da1ab85b9",
+    "titolo": "Can preseason functional tests identify in-season injury risk in collegiate volleyball players? A prospective cohort study.",
+    "abstract": "BACKGROUND: This study aimed to investigate whether preseason functional screening tests were associated with in-season time-loss injuries in sub-elite collegiate volleyball players. METHODS: Forty sub-elite collegiate volleyball players (21 females, 19 males) completed preseason assessments including the Functional Movement Screen (FMS), lower- and upper-quarter Y-Balance tests (LQ-YBT and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43157987/",
+    "doi": "10.23736/s0022-4707.26.18279-6",
+    "fonte": "pubmed",
+    "rivista": "The Journal of sports medicine and physical fitness",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-09",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "7a9fa9b0c348479b",
+    "titolo": "Quantifying execution variability in the CMJ: phase-specific responses to sport practice.",
+    "abstract": "To determine whether basketball practice alters within-athlete variability of countermovement jump (CMJ) force-time metrics. Fifteen male and thirteen female collegiate basketball athletes completed three CMJs on dual force plates immediately before and after practice, twice weekly across 10 in-season weeks. Jump height, phase-specific temporal metrics, and phase-specific strategy metrics were…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155032/",
+    "doi": "10.1080/14763141.2026.2772054",
+    "fonte": "pubmed",
+    "rivista": "Sports biomechanics",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-08",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "8ed0e23c4cc9a819",
+    "titolo": "Location-based movement pattern classification and completed-bout outcome discrimination in taekwondo under the best-of-three system.",
+    "abstract": "BACKGROUND: Event-based taekwondo analyses describe technical and tactical actions but provide limited information about where these actions occur and whether spatial organization is maintained across independently scored rounds. This study classified athlete-level spatial-behavioral profiles and examined their relationships with completed-bout outcome discrimination, scoring efficiency, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155811/",
+    "doi": "10.1186/s13102-026-02051-7",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-17",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3e4d781ab45979f1",
+    "titolo": "Skeletal muscle characteristics of wild mammals - A glimpse into elite performance.",
+    "abstract": "Skeletal muscle is a dynamic tissue composed of multiple fibre types with distinct contractile and metabolic characteristics, critically influencing locomotion and performance. Many wild and domestic mammals, such as the cheetah, lion or horse are known for their exceptional speed, strength, and endurance, respectively. To understand the pinnacle of muscle performance and function, it is…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154248/",
+    "doi": "10.1016/j.cbpa.2026.112105",
+    "fonte": "pubmed",
+    "rivista": "Comparative biochemistry and physiology. Part A, Molecular & integrative physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-08",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "daf19c685a717af8",
+    "titolo": "Performance Factors Associated With 10-Minute Rowing Ergometer Test in Female Traditional Rowers: A Machine Learning Approach.",
+    "abstract": "PURPOSE: Owing to the specific physiological, morphological, and technical characteristics of female traditional rowing and the scarcity of evidence in this category, this study identified the main parameters associated with performance during a 10-minute maximal rowing ergometer test. METHODS: Twenty-two female traditional rowers competing in the second division of Biscay participated in the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154132/",
+    "doi": "10.1123/ijspp.2026-0089",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physiology and performance",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-08",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "8a29fbc16bbb1b48",
+    "titolo": "Evidence supporting the trunk test battery in para-kayak classification: relationships between trunk muscle function, trunk control, and sport performance.",
+    "abstract": "INTRODUCTION: Trunk function is crucial for force generation, stability and performance in seated parasports such as para-kayak. In para-kayak classification, trunk function is assessed using the Trunk Test Battery (TTB), consisting of Manual Muscle Testing (MMT) and a Seated Trunk Assessment (STA). However, limited evidence exists regarding whether classification-based assessments of trunk…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43156755/",
+    "doi": "10.3389/fspor.2026.1927289",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "ccd45dc290e3cce8",
     "titolo": "Resilience after injury in youth football - How long does it take to psychologically and physically bounce back?",
     "abstract": "Time-loss injuries require athletes to demonstrate resilience, that is, to recover physically and psychologically. Psychological and physical responses to injury have each been studied among adult athletes, but they are rarely tracked over time, and rarely in youth athletes. This study therefore aimed to characterize trajectories in psychological and physical injury recovery among football…",
