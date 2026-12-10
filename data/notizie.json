@@ -1,5 +1,335 @@
 [
   {
+    "id": "efdbfc0e2ce17408",
+    "titolo": "Flourishing Under Pressure: The Role of Social Identity and Basic Psychological Needs in the Well-Being of Elite Youth Rugby Players",
+    "abstract": "Elite Youth Athletes are exposed to intense performance pressure, which can threaten mental health during critical developmental stages. Positive mental health in youth athletes has received limited attention. Drawing on self-determination theory and the social identity approach, this study examined how basic psychological needs and social identity processes jointly predict well-being in…",
+    "url": "https://doi.org/10.1123/jcsp.2025-0115",
+    "doi": "10.1123/jcsp.2025-0115",
+    "fonte": "crossref-jcsp",
+    "rivista": "Journal of Clinical Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 11,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+2 parola chiave: well-being",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "516c0ed4a49de174",
+    "titolo": "The association between social support and competitive anxiety symptoms in elite wushu taolu athletes: the parallel mediating roles of athlete burnout and psychological resilience.",
+    "abstract": "BACKGROUND: Social support is an important external resource that helps athletes cope with pre-competition stress. However, the roles of internal psychological resources in the association between social support and competitive anxiety symptoms among elite wushu taolu athletes remain unclear. Based on conservation of resources theory, this study used a parallel mediation model to examine…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162809/",
+    "doi": "10.3389/fpsyg.2026.1986445",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 9,
+    "motivi": [
+      "+3 parola chiave: burnout",
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "933d89f01cf30efe",
+    "titolo": "Facilitating flow states in sport: a systematic review of psychological and attentional interventions.",
+    "abstract": "UNLABELLED: Flow interventions in sport are frequently described as effective despite uncertainty about experimental control and what flow measures represent. We systematically reviewed non-pharmacological interventions with an explicit psychological flow outcome in established athletes or regular participants in organised sport. PubMed, Scopus, Web of Science and six EBSCOhost databases were…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162604/",
+    "doi": "10.3389/fpsyg.2026.1947914",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 9,
+    "motivi": [
+      "+2 parola chiave: flow",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "fd0c21535c3ba40a",
+    "titolo": "Problematic cannabis use in student athletes and non-athletes: associations with mental health.",
+    "abstract": "BACKGROUND: Cannabis is the most widely used illicit substance, and young adults exhibit the highest prevalence of use in the United States. College athletes represent a unique subgroup where cannabis use may intersect with mental health outcomes differently than in non-athletes. This study investigated cannabis-related problems and mental health difficulties among college student athletes and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163453/",
+    "doi": "10.5114/hpr/221106",
+    "fonte": "pubmed",
+    "rivista": "Health psychology report",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 5,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "1289e9bc0c2c0127",
+    "titolo": "Athletes’ Psychosocial Profiles and Achievement Emotions: A Control–Value Theory and Social Identification Perspective",
+    "abstract": "In sport, cognitive appraisals and social factors can contribute to varying emotions. Control–value theory posits that how much perceived control or value one has in a particular setting influences their achievement emotions. Identifying strongly with one’s sport group and one’s standard of success also shape emotions. We examine psychosocial profiles that emerge based on athletes’ cognitive…",
+    "url": "https://doi.org/10.1123/jsep.2026-0008",
+    "doi": "10.1123/jsep.2026-0008",
+    "fonte": "crossref-jsep",
+    "rivista": "Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "bcc7707c3856686f",
+    "titolo": "Beyond the finish line: Personalized stress markers for performance, recovery, and mental health in elite sport.",
+    "abstract": "Advances in psychoneuroendocrine stress research have transformed the objective assessment of acute and chronic stress across laboratory and applied settings. Among the most influential methodological developments are the Trier Social Stress Test (TSST), salivary cortisol as a robust non-invasive biomarker, and hair cortisol analysis for assessing cumulative stress exposure . The present…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163886/",
+    "doi": "10.1016/j.cpnec.2026.100396",
+    "fonte": "pubmed",
+    "rivista": "Comprehensive psychoneuroendocrinology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 4,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "84cb3d81ecdcc371",
+    "titolo": "Biomechanical relevance, validation design, and reported performance of wearable sensor-based stroke classification in racket sports: a systematic review and meta-analysis.",
+    "abstract": "BACKGROUND: Wearable sensors are increasingly used for stroke and action classification in racket sports, yet reported performance may reflect not only model capability but also sensor placement, validation design, participant-level dependence, and potential data leakage. OBJECTIVE: This systematic review and meta-analysis synthesized reported testing-instance-level performance of wearable…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161690/",
+    "doi": "10.1186/s13102-026-02057-1",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-09-18",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 4,
+    "motivi": [
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "d755482b27a6a504",
+    "titolo": "Motivation in combat sports: a cross-cultural study on judokas from Brazil, India, and Poland.",
+    "abstract": "BACKGROUND: This study aimed to (1) validate the Sport Motivation Scale (SMS) for Indian athletes and (2) compare sports motivation among judokas from India, Poland, and Brazil to explore cultural differences in motivational patterns. PARTICIPANTS AND PROCEDURE: Study 1 involved 305 Indian athletes across various sports. Confirmatory factor analysis (CFA), reliability testing, and measurement…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163120/",
+    "doi": "10.5114/hpr/219222",
+    "fonte": "pubmed",
+    "rivista": "Health psychology report",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: motivation",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "e9704464b5c43835",
+    "titolo": "Experiences and meanings of the functional-instrumental body in elite artistic gymnasts: a qualitative study.",
+    "abstract": "INTRODUCTION: The meaning attributed to the body influences identity and self-perception within specific social contexts. In sports, the body is viewed as a tool for performance, which can conflict with dominant esthetic ideals. For female athletes, these constructions of the body affect their well-being, self-concept, and exposure to external pressures, including appearance standards and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162917/",
+    "doi": "10.3389/fpsyg.2026.2012521",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: well-being",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "cacc1c29060f48ad",
+    "titolo": "Rehabilitation environments in elite and professional sport: a Bourdieusian analysis",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/10413200.2026.2773577",
+    "doi": "10.1080/10413200.2026.2773577",
+    "fonte": "crossref-jasp",
+    "rivista": "Journal of Applied Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-09",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "146b62f8f79943b5",
+    "titolo": "Multimodal high-intensity interval training elicits greater improvements in aerobic capacity and sprint performance versus small-sided games and drill-based HIIT in adolescent basketball players: a randomized controlled trial.",
+    "abstract": "BACKGROUND: Traditional high-intensity interval training (HIIT) often lacks sport specificity, while small-sided games (SSG) may fail to isolate specific physiological qualities. Integrating both approaches could optimize training efficiency. Therefore, this study aimed to compare the effects of a multimodal HIIT (M-HIIT) protocol versus conventional small-sided games (SSG) and drill-based HIIT…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161911/",
+    "doi": "10.1186/s13102-026-02088-8",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-09-19",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 3,
+    "motivi": [
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b46b12038ffa8ad1",
+    "titolo": "Joint-Level Kinematics and Kinetics of Horizontal Deceleration Following Short Sprints in Male Athletes: A Statistical Parametric Mapping Study.",
+    "abstract": "Chen, Z, Deng, J, Zhang, Q, Girard, O, Harper, DJ, Ainsworth, B, Dai, B, and Li, Y. Joint-level kinematics and kinetics of horizontal deceleration following short sprints in male athletes: A statistical parametric mapping study. J Strength Cond Res XX(X): 000-000, 2026-This study aimed to compare the kinetics and kinematics of lower limb joints during the first and second steps of horizontal…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159729/",
+    "doi": "10.1519/jsc.0000000000005771",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-09",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "cb2c652ac91d631b",
+    "titolo": "Early-Phase Biomechanics of Ecologically Enhanced Single-Leg Jump-Header Landings in Male ACL-Reconstructed and Uninjured Soccer Players.",
+    "abstract": "Single-leg landing after heading is a recognized non-contact ACL injury mechanism in soccer. Yet, jump-landing tasks in return-to-sport (RTS) testing have limited ecological validity for capturing landing demands. Extended reality (XR) may improve testing by embedding soccer-specific task constraints. This study compared unilateral landing mechanics during single-leg countermovement jumps (SLL)…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164425/",
+    "doi": "10.1111/sms.70413",
+    "fonte": "pubmed",
+    "rivista": "Scandinavian journal of medicine & science in sports",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "4eab307acc15efad",
+    "titolo": "When can enhancement-permissive sport count as harm reduction? A legitimacy test for the enhanced games.",
+    "abstract": "BACKGROUND: The Enhanced Games publicly permit performance-enhancing substances and thereby challenge prohibition-centred anti-doping regimes. The event's proponents invoke transparency, medical supervision, science and athlete autonomy to argue that open and supervised enhancement may be less harmful than clandestine use. The key question is not merely whether enhancement can be allowed, but…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43161647/",
+    "doi": "10.1186/s12954-026-01548-1",
+    "fonte": "pubmed",
+    "rivista": "Harm reduction journal",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-19",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "5d94d152724372e6",
+    "titolo": "Repeated-running sprint decrement and its sex-associated mechanical and physiological correlates in national-level athletes.",
+    "abstract": "INTRODUCTION: Understanding the mechanisms underlying performance fatigability is essential for optimizing training strategies in team sports. Aerobic power ( V ˙ O 2peak ) and repeated sprint ability are key predictors associated with team-sport performance. However, most studies were conducted in males, used cycling protocols, and included recovery periods longer than those experienced in team…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162857/",
+    "doi": "10.3389/fphys.2026.1894887",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "444f21f8a4dce069",
+    "titolo": "Problematic exercise and substance use in sport: an integrative conceptual model.",
+    "abstract": "Problematic exercise and substance use in sport have largely been studied separately, leaving their potential relationships poorly understood. This article integrates findings from both areas of research to propose a novel conceptual model. Problematic exercise is understood as a potentially dysfunctional pattern of physical activity that may involve behavioral rigidity, difficulty limiting…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43163253/",
+    "doi": "10.3389/fpsyg.2026.1983261",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-10",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "9c4e9b61ffeda7f4",
     "titolo": "Who is at risk? Mental health and perfectionism-coping profiles in strength and conditioning coaches.",
     "abstract": "Despite growing recognition of mental health in sport environments, research has focused primarily on athletes, with far less attention given to support staff such as strength and conditioning (S&C) coaches. To capture how perfectionism dimensions and coping strategies naturally co-occur within individuals, this study utilized a person-centered approach to identify high-risk psychological…",
@@ -46,6 +376,33 @@
     "altriLink": []
   },
   {
+    "id": "2a1d952567e1934a",
+    "titolo": "When support falls short: Using daily diaries to explore the role of social support during athletic injury recovery",
+    "abstract": "Athletes derive meaningful social connections and a sense of identity through sport. However, injuries can disrupt such experiences and negatively affect psychological and physical outcomes. Although researchers are generating valuable insights regarding social support for injured athletes during recovery, the literature has yet to fully explore their dynamic, daily experiences. Therefore, the…",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103309",
+    "doi": "10.1016/j.psychsport.2026.103309",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-09",
+    "punteggio": 7,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160465/"
+      }
+    ]
+  },
+  {
     "id": "6da02114cc5e4c79",
     "titolo": "The association of physical activity levels with motivational function, cognitive function, and psychological resilience in para-athletes.",
     "abstract": "BACKGROUND: This research explored the relation between physical activity levels, motivational function, cognitive function, and psychological resilience among para-athletes. METHODS: A total of 100 para-athletes (57% male, 43% female; mean age 31.0 ± 9.2 years) registered with the Turkish Federation for Sports for the Physically Disabled took part in this cross-sectional study. Routine physical…",
@@ -84,27 +441,6 @@
       "+3 parola chiave: mental health",
       "+1 parola chiave: athlete",
       "+1 fonte accademica (PubMed)"
-    ],
-    "scartata": false,
-    "altriLink": []
-  },
-  {
-    "id": "2a1d952567e1934a",
-    "titolo": "When support falls short: Using daily diaries to explore the role of social support during athletic injury recovery",
-    "abstract": "",
-    "url": "https://doi.org/10.1016/j.psychsport.2026.103309",
-    "doi": "10.1016/j.psychsport.2026.103309",
-    "fonte": "crossref-pse",
-    "rivista": "Psychology of Sport and Exercise",
-    "categoria": "studi",
-    "tipoStudio": "altro",
-    "dataPubblicazione": "2026-12-01",
-    "dataScoperta": "2026-12-09",
-    "punteggio": 5,
-    "motivi": [
-      "+1 parola chiave: athlete",
-      "+1 parola chiave: injury",
-      "+3 rivista specializzata"
     ],
     "scartata": false,
     "altriLink": []
