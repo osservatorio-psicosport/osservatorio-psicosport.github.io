@@ -1,5 +1,222 @@
 [
   {
+    "id": "ef18c4f3bdf5fd9a",
+    "titolo": "Psychological demands and regulatory processes in video assistant referee officiating: a critical realist study of elite dedicated VAR officials",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/10413200.2026.2773574",
+    "doi": "10.1080/10413200.2026.2773574",
+    "fonte": "crossref-jasp",
+    "rivista": "Journal of Applied Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3e5de4dd7d7b6dbf",
+    "titolo": "Do changes in health problems track changes in motivation? A four-year study of 128 adolescent elite athletes.",
+    "abstract": "BACKGROUND: The associations between health problems and motivation in athletes are largely unknown. The aim of this study was to investigate possible associations between dimensions of motivation and the burden of illness and injury in a group of adolescent elite athletes. METHODS: We followed elite adolescent athletes from Norwegian Sport Academy High Schools for 189 weeks. We invited athletes…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169301/",
+    "doi": "10.1016/j.jsampl.2026.100168",
+    "fonte": "pubmed",
+    "rivista": "JSAMS plus",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: motivation",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f07f0277528206a5",
+    "titolo": "Rethinking construct validity in mental fatigue research: toward a comparative, theory-guided framework",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777268",
+    "doi": "10.1080/1612197x.2026.2777268",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f4b0cd2e7181fa93",
+    "titolo": "Between Pain and Hope: Volleyball Players' Experiences of Complementary and Alternative Medicine (CAM) in Sports Rehabilitation — A Phenomenological Study",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103308",
+    "doi": "10.1016/j.psychsport.2026.103308",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "0935b581672b94be",
+    "titolo": "Exercise Training and Regulation of the Gut-Brain Axis: How Stress Impairs Gut-Brain Communication in Athletes - A Narrative Review and Bioinformatic Analysis.",
+    "abstract": "BACKGROUND: The gut-brain axis facilitates bidirectional communication between the gastrointestinal tract and the central nervous system through neuronal, hormonal, and immunological pathways. Exercise influences this axis; however, the specific mechanistic nodes and signaling convergence points remain poorly understood. The objective of this integrative review is to consolidate knowledge about…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43166722/",
+    "doi": "10.1016/j.physbeh.2026.115585",
+    "fonte": "pubmed",
+    "rivista": "Physiology & behavior",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "a328fa5a486df5b2",
+    "titolo": "Optimising Iron Status in Female Athletes: Risk Factors, Hormonal Influences and Targeted Supplementation Strategies.",
+    "abstract": "Female athletes experience a disproportionately high risk of iron deficiency (ID). This is often attributed to a combination of exercise-induced iron loss, exercise-associated reductions in iron absorption, menstrual blood loss and the potential influence of ovarian hormones on iron metabolism. Emerging evidence suggests that fluctuations in ovarian hormones, along with changes to iron…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43164952/",
+    "doi": "10.1007/s40279-026-02587-1",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine (Auckland, N.Z.)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "56966d6a9f08cf9d",
+    "titolo": "Countermovement jump performance following 60% and 80% intensity conditioning protocols in Muay Thai athletes during and after Ramadan: a comparative study.",
+    "abstract": "This study examined countermovement jump (CMJ) height and estimated average and peak power following two resistance-based half-squat conditioning protocols performed at 60% and 80% of estimated one-repetition maximum (1RM) during the last ten days of Ramadan and after Ramadan in Muay Thai athletes. These conditioning activities were investigated in relation to subsequent voluntary explosive…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167792/",
+    "doi": "10.1186/s13102-026-02292-6",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "a53535e8b565bc78",
+    "titolo": "Heterogeneous developmental trajectories of Chinese male 100-m reserve talents: a latent class growth analysis based on national competition data from 2019 to 2025.",
+    "abstract": "BACKGROUND: The developmental pathways of youth sprint athletes are often assumed to follow a single average trend. This exploratory study aimed to identify distinct growth trajectories among Chinese male 100 m sprint reserve talents aged 18 to 21 years and to describe differences in performance characteristics across trajectory classes. METHODS: National competition data from 2019 to 2025 from…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43167903/",
+    "doi": "10.1186/s13102-026-02085-x",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-19",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "a2ea6046475af292",
+    "titolo": "Dominant-Limb Structural Adaptation Without Proportional Functional Asymmetry in Elite US Fencers.",
+    "abstract": "Holmes, K, Schowlter, S, Huang, M, Bottoms, L, Zhuo, X, and Rojas, M. Dominant-limb structural adaptation without proportional functional asymmetry in elite U.S. fencers. J Strength Cond Res XX(X): 000-000, 2026-Fencing is a highly asymmetric sport characterized by repeated unilateral propulsion, braking, and rapid directional changes, yet the relationship between structural and functional…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165887/",
+    "doi": "10.1519/jsc.0000000000005777",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "860bdb232312e54d",
+    "titolo": "Molecules, Medals, and Medicine: Maximizing Human Potential Through Exercise and Technology. The Joseph B. Wolffe Memorial Lecture.",
+    "abstract": "In pre-historic times, physical activity was obligatory for securing food and avoiding predators, with superior stamina and thermoregulatory capacity underpinning vital evolutionary adaptations that allowed Homo sapiens to outlast other hominids. Against this background, humans inherited a genome that evolved under intense natural selection and essential for survival, although compared to other…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43165516/",
+    "doi": "10.1249/mss.0000000000004225",
+    "fonte": "pubmed",
+    "rivista": "Medicine and science in sports and exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-08",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "9d7d6982d63e61a2",
+    "titolo": "Menstrual cycle time-point variations in performance, physiological, perceptual, and neuromuscular outcomes in physically active females: a within-subject repeated-measures study.",
+    "abstract": "BACKGROUND: Menstrual cycle timing may influence exercise performance, but findings remain controversial, partly because of methodological heterogeneity and the limited multidimensional assessment of performance - most studies examine single performance domains rather than integrating physiological, perceptual, and neuromuscular measures. This study investigated phase-related variations in…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43169808/",
+    "doi": "10.3389/fspor.2026.1996358",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-11",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "efdbfc0e2ce17408",
     "titolo": "Flourishing Under Pressure: The Role of Social Identity and Basic Psychological Needs in the Well-Being of Elite Youth Rugby Players",
     "abstract": "Elite Youth Athletes are exposed to intense performance pressure, which can threaten mental health during critical developmental stages. Positive mental health in youth athletes has received limited attention. Drawing on self-determination theory and the social identity approach, this study examined how basic psychological needs and social identity processes jointly predict well-being in…",
@@ -99,7 +316,7 @@
     "rivista": "Journal of Sport and Exercise Psychology",
     "categoria": "studi",
     "tipoStudio": "altro",
-    "dataPubblicazione": "2026-12-10",
+    "dataPubblicazione": "2026-12-09",
     "dataScoperta": "2026-12-10",
     "punteggio": 4,
     "motivi": [
@@ -107,7 +324,12 @@
       "+3 rivista specializzata"
     ],
     "scartata": false,
-    "altriLink": []
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166472/"
+      }
+    ]
   },
   {
     "id": "bcc7707c3856686f",
