@@ -1,5 +1,187 @@
 [
   {
+    "id": "05680264f7c0d429",
+    "titolo": "Association Between Poor Oral Health Parameters and Sports Injuries/Reinjuries in Elite Athletes: A Systematic Review and Meta-Analysis.",
+    "abstract": "Background/Objectives: Poor oral health is common among elite athletes, but its association with non-dental sports injuries remains uncertain. This systematic review and meta-analysis aimed to determine whether poor oral health parameters are associated with sports injuries and reinjuries in elite athletes. Methods: We conducted a systematic search in four databases (PubMed, Web of Science Core…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175350/",
+    "doi": "10.3390/jcm15239396",
+    "fonte": "pubmed",
+    "rivista": "Journal of clinical medicine",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-11-30",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 6,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3a9d6dccc01b3231",
+    "titolo": "Time-Dependent Conservative Strategies for Lower-Limb DOMS and Post-Exercise Recovery in Endurance Athletes: A Systematic Review and Network Meta-Analysis.",
+    "abstract": "Background/Objectives: Conservative strategies are widely used to manage lower-limb delayed-onset muscle soreness (DOMS). This review compared their effects at separate post-exercise assessments in endurance athletes and recreational endurance participants. Methods: MEDLINE, CENTRAL, and Embase were searched to 26 March 2026 for randomized controlled trials (RCTs). Frequentist random-effects…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43175470/",
+    "doi": "10.3390/jcm15239519",
+    "fonte": "pubmed",
+    "rivista": "Journal of clinical medicine",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-12-03",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "82d6e430f1824469",
+    "titolo": "Does Lighter Mean Faster? Dietary Restriction and Fasting in Athletics: A Systematic Review.",
+    "abstract": "BACKGROUND/OBJECTIVES: Reducing body mass is common in weight-sensitive athletics, yet whether dietary restriction improves performance remains uncertain. This systematic review examined performance, body composition, and physiological responses to prescribed energy restriction, controlled low energy availability, time-restricted eating and Ramadan fasting during continued training in athletics.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174871/",
+    "doi": "10.3390/nu18233904",
+    "fonte": "pubmed",
+    "rivista": "Nutrients",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-11-22",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 4,
+    "motivi": [
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "d377c41da0f72ab9",
+    "titolo": "Inside a world-class high-performance sport environment: a case study of Danish badminton",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777277",
+    "doi": "10.1080/1612197x.2026.2777277",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-11",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "12234defbf7c09d7",
+    "titolo": "Stem Cell Therapy for Orthopedic Sport-Related Injuries and Chronic Conditions.",
+    "abstract": "Sport-related orthopedic injuries and chronic musculoskeletal conditions frequently affect athletes, impairing physical performance, quality of life, and the ability to return to sport. Conventional treatments, including surgery, rehabilitation, and physical therapy, may provide incomplete tissue restoration and can be associated with post-traumatic osteoarthritis and other long-term…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43176048/",
+    "doi": "10.3390/ijms272310611",
+    "fonte": "pubmed",
+    "rivista": "International journal of molecular sciences",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-24",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "2ddb8fc67c839e2b",
+    "titolo": "Care for the adolescent athlete experiencing the female athlete triad and relative energy deficiency in sport.",
+    "abstract": "PURPOSE OF REVIEW: Irregular menses and amenorrhea in female athletes should not be normalized, as it can be indicative of low energy availability (LEA; e.g. a mismatch in energy intake and energy expenditure). Menstrual changes should always prompt a thorough endocrine evaluation, as functional hypothalamic amenorrhea related to LEA is a diagnosis of exclusion. If the female athlete triad - a…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43177852/",
+    "doi": "10.1097/gco.0000000000001170",
+    "fonte": "pubmed",
+    "rivista": "Current opinion in obstetrics & gynecology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-11",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6898da0fb2a8e50d",
+    "titolo": "Optimal Nutrition and Supplements for Human Performance.",
+    "abstract": "This article offers a pragmatic, evidence-based approach to optimal nutrition for adults and athletes seeking to enhance their strength, endurance, and recovery. We begin with key concepts related to a clean, anti-inflammatory eating pattern of whole and minimally processed foods, with special attention to protein (muscle protein synthesis), carbohydrates, fats, and fiber. Ergogenic supplements…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174882/",
+    "doi": "10.3390/nu18233915",
+    "fonte": "pubmed",
+    "rivista": "Nutrients",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-23",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "0e831f53d2518c1a",
+    "titolo": "Longitudinal Changes in Iron-Related Biomarkers, 25-Hydroxyvitamin D, Vitamin B12, Calcium, and Magnesium in Supplemented Male Runners and Triathletes Across a Competitive Season: A Prospective Single-Arm Study.",
+    "abstract": "BACKGROUND/OBJECTIVES: Endurance athletes may be vulnerable to suboptimal micronutrient status because of dietary inadequacies, exercise-associated losses, and substantial training demands. This study primarily assessed longitudinal changes in iron-related biomarkers, 25-hydroxyvitamin D [25(OH)D], vitamin B12, calcium, and magnesium during a five-month physician-prescribed supplementation…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43174865/",
+    "doi": "10.3390/nu18233898",
+    "fonte": "pubmed",
+    "rivista": "Nutrients",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-22",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "269f2e523101e2a1",
+    "titolo": "Former Division I athlete brings sports performance psychology services to Lafourche Parish - The Lafourche Gazette",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOenBSdlg2eDhIemNpekdXLUNTRlFrdlAxMlRsWUlkZWZiRG5mUlpFNjNleFFUdEdibE9CZVphVVFGQlV3eXFsdXprSnE0NUpwRTg2bEF4OTJCQTg1QWh2Y1F0NS1TODZER1R1OTl0aFJoOWplaWNhLS1PQi1rYldjQWtPZTc2R0VaMXJUaXZOeFhzV01mVTJtbXMyMWFNUjZJS1ZiX1JXb1hBcFN0Y1VQNHhIcmVQUUIzakZla1BZbGNVZzRQenlYaThoR284aUk0VGJubTZaUnRCeFY4UjVwTFZPalJXYTcyY3JwM0NTS2llOXhrMkZvRC1QLU9HX3IyNHNNOWMybVVRUjlKU2ZRcFVyN2lnUlU?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "The Lafourche Gazette",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-11",
+    "dataScoperta": "2026-12-12",
+    "punteggio": 1,
+    "motivi": [
+      "+1 parola chiave: athlete"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "ef18c4f3bdf5fd9a",
     "titolo": "Psychological demands and regulatory processes in video assistant referee officiating: a critical realist study of elite dedicated VAR officials",
     "abstract": "",
