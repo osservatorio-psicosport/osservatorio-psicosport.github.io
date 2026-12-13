@@ -1,5 +1,131 @@
 [
   {
+    "id": "b5e324efc47a3612",
+    "titolo": "Genetic Polymorphisms Associated with Non-contact Muscle Injuries and Biochemical Markers of Exercise-Induced Muscle Damage: A Systematic Review.",
+    "abstract": "BACKGROUND: Non-contact muscle injuries (NCMI) or exercise-induced muscle damage (EIMD) are frequently observed following physical activities and can substantially impair athletes' health, availability, and performance. Inter-individual variability in susceptibility to NCMI and EIMD suggests a potential genetic contribution. This systematic review aimed to: i) identify all single-nucleotide…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180438/",
+    "doi": "10.1186/s40798-026-01163-1",
+    "fonte": "pubmed",
+    "rivista": "Sports medicine - open",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-13",
+    "dataScoperta": "2026-12-13",
+    "punteggio": 6,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "a2a7224c9c8c8549",
+    "titolo": "Editorial: The drive to thrive: nurturing growth, facilitating resilience, and learning from nature for the wellbeing of artists and athletes.",
+    "abstract": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178486/",
+    "doi": "10.3389/fpsyg.2026.2051727",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-13",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: well-being",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3c2acd019f7982a8",
+    "titolo": "Machine learning-based injury prediction models in athletes: a systematic review of predictive performance and injury-related outcomes.",
+    "abstract": "BACKGROUND: Machine learning (ML), a subfield of artificial intelligence (AI), is increasingly used to predict injury risk in athletes. However, the predictive performance, methodological reliability, and generalizability of these models across sporting contexts are not yet clear. In this systematic review, ML-based injury prediction models developed for athlete populations were examined in…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43178162/",
+    "doi": "10.3389/fpubh.2026.1938641",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in public health",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-13",
+    "punteggio": 6,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "6052dea02850fbec",
+    "titolo": "Is Self-Reported Ankle Instability Associated With Dynamic Balance and Jump Performance in Athletes With Chronic Ankle Instability?",
+    "abstract": "BACKGROUND: Chronic ankle instability (CAI) causes recurrent sprains, perceived instability, and functional deficits. This study investigated the relationship between perceived instability and dynamic balance and jump performance in competitive athletes with CAI. METHODS: This cross-sectional study included 45 competitive basketball and volleyball athletes with CAI (28 females, 17 males).…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43180920/",
+    "doi": "10.1177/10711007261511950",
+    "fonte": "pubmed",
+    "rivista": "Foot & ankle international",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-13",
+    "dataScoperta": "2026-12-13",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "92c8c3fd8834ea62",
+    "titolo": "A Water-Based Shuttle Paddle Test for Kayak Polo: Test-Retest Stability and Heart Rate Agreement.",
+    "abstract": "PURPOSE: This work sought to develop a continuous, water-based shuttle paddle test for kayak polo (formerly canoe polo) and report its test-retest stability, association with the 20-m shuttle run, and reference values. METHODS: The test protocol, developed during pilot testing (2023), requires athletes to paddle 29-m shuttles at a starting speed of 5.5 km·h-1, increasing by 0.25 km·h-1·min-1…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179921/",
+    "doi": "10.1123/ijspp.2026-0379",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physiology and performance",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-12",
+    "dataScoperta": "2026-12-13",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "30b95247753fef75",
+    "titolo": "Training Quality and Periodization in Elite Road Cycling: Perspectives From Elite and International Road Cycling Coaches.",
+    "abstract": "PURPOSE: This work describes the training quality and periodization practices reported by elite and international road cycling coaches, with specific attention to understanding shared principles and individual variations. METHODS: Eighteen coaches with a mean coaching experience of 10 (6.6) years, spanning national to international/professional road-cycling contexts (8 of 18 coaching level 5, 14…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179923/",
+    "doi": "10.1123/ijspp.2026-0245",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physiology and performance",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-11",
+    "dataScoperta": "2026-12-13",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "05680264f7c0d429",
     "titolo": "Association Between Poor Oral Health Parameters and Sports Injuries/Reinjuries in Elite Athletes: A Systematic Review and Meta-Analysis.",
     "abstract": "Background/Objectives: Poor oral health is common among elite athletes, but its association with non-dental sports injuries remains uncertain. This systematic review and meta-analysis aimed to determine whether poor oral health parameters are associated with sports injuries and reinjuries in elite athletes. Methods: We conducted a systematic search in four databases (PubMed, Web of Science Core…",

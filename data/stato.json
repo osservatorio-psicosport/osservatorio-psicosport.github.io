@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-12T20:23:27.631Z",
-  "dataRaccolta": "2026-12-12",
-  "totaleNotizie": 317,
-  "notizieValide": 167,
-  "notizieScartate": 150,
-  "nuoveAggiunte": 9,
+  "ultimoAggiornamento": "2026-12-13T19:43:02.496Z",
+  "dataRaccolta": "2026-12-13",
+  "totaleNotizie": 323,
+  "notizieValide": 170,
+  "notizieScartate": 153,
+  "nuoveAggiunte": 6,
   "archiviate": 0,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "nome": "Psychology of Sport and Exercise",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 17,
+      "trovate": 16,
       "errore": null
     },
     {
@@ -20,7 +20,7 @@
       "nome": "Journal of Applied Sport Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 9,
+      "trovate": 8,
       "errore": null
     },
     {
@@ -91,17 +91,17 @@
       "id": "gnews-it",
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
-      "stato": "ok",
+      "stato": "errore",
       "trovate": 0,
-      "errore": null
+      "errore": "HTTP 503 da news.google.com"
     },
     {
       "id": "gnews-en",
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
-      "stato": "ok",
-      "trovate": 5,
-      "errore": null
+      "stato": "errore",
+      "trovate": 0,
+      "errore": "HTTP 503 da news.google.com"
     }
   ]
 }
