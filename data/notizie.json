@@ -1,5 +1,221 @@
 [
   {
+    "id": "d30392c3e6ff285f",
+    "titolo": "An investigation of a self-determination theory based model of life skills development in youth sports.",
+    "abstract": "This study examined the relationships between coach autonomy support (CAS), basic psychological needs satisfaction (BPNS), motivation, and life skills development among Brazilian youth athletes. A sample of 461 athletes aged 10-17 years from various sports completed validated questionnaires assessing perceptions of coach autonomy support (PASECQ), psychological need satisfaction (BNSSS),…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183482/",
+    "doi": "10.1080/02640414.2026.2775095",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports sciences",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 7,
+    "motivi": [
+      "+2 parola chiave: motivation",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "317e4a514bbd7921",
+    "titolo": "High Return to Sport in High-Level and Elite Athletes After Hip Arthroscopy: A Systematic Review.",
+    "abstract": "PURPOSE: To systematically evaluate return-to-sport (RTS) rates, time to competition, performance outcomes, patient-reported outcome measures, and secondary surgeries after hip arthroscopy in high-level and elite athletes. METHODS: A systematic review was conducted in October 2025 according to Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines across multiple databases…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43183157/",
+    "doi": "10.1002/arj.70737",
+    "fonte": "pubmed",
+    "rivista": "Arthroscopy : the journal of arthroscopic & related surgery : official publication of the Arthroscopy Association of North America and the International Arthroscopy Association",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "4b4dfa329f0b931c",
+    "titolo": "Sport psychology program gives Indiana University students head start helping athletes mentally prepare | Newswise - Newswise",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdzlfeGxscm4xR0cwRWJMMkszQWxSRGNXUjVPMk5rR1pjQlV6cWdWWEQwd1I3YW9FZ1R5YWxFUjJPUTRtV3lpaFoxYmhYSXA3S3NuRG9ZM0hwc3o3eUpmaHQ1eG1KZi03cUNjUEZfZVcxYTRkYTk4RVVhdHdiWHZORXF1NjRRZXBzZHgzRWllMFcyWVFkWjd1UTh2SE13QURUQkZqSThpNExJR3ZQNkVmdDBHaGY4X2Nac2ZabXFkNS1OOWZNOFd4Yjl3cVBNZ9IBzgFBVV95cUxNdzlfeGxscm4xR0cwRWJMMkszQWxSRGNXUjVPMk5rR1pjQlV6cWdWWEQwd1I3YW9FZ1R5YWxFUjJPUTRtV3lpaFoxYmhYSXA3S3NuRG9ZM0hwc3o3eUpmaHQ1eG1KZi03cUNjUEZfZVcxYTRkYTk4RVVhdHdiWHZORXF1NjRRZXBzZHgzRWllMFcyWVFkWjd1UTh2SE13QURUQkZqSThpNExJR3ZQNkVmdDBHaGY4X2Nac2ZabXFkNS1OOWZNOFd4Yjl3cVBNZw?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Newswise",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 4,
+    "motivi": [
+      "+3 parola chiave: sport psychology",
+      "+1 parola chiave: athlete"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "86f39639c775017c",
+    "titolo": "The identity work of being an adult athlete: a critical realist exploration across adulthood",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777273",
+    "doi": "10.1080/1612197x.2026.2777273",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-13",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b3b05268ae212b40",
+    "titolo": "Exploring lived temporalities through community-based physical activity in severe mental illness.",
+    "abstract": "",
+    "url": "https://doi.org/10.1037/spy0000444",
+    "doi": "10.1037/spy0000444",
+    "fonte": "crossref-sepp",
+    "rivista": "Sport, Exercise, and Performance Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "5880b0cd3b0bcc08",
+    "titolo": "Esports-specific eye movement training enhances neural and visual-cognitive performance in female gamers",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777284",
+    "doi": "10.1080/1612197x.2026.2777284",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "af9ac4b88b3a4291",
+    "titolo": "Beyond Hale End: Jermaine Anderson masters sport psychology - Arsenal.com",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSHRaOVFWYTlkSUVsV0I2eWxYZHJaWkNSZHBkandlNl9XZlRKc0d0VVpkc1BVTEJ4dzJKVXkxaUFzV1ZQVjNKX0hNNXdHNVJDNDhLWTRXRTJ2OUVPU2dvQlh4ZS1YNmNWVG03bjNWSkw3Vk1RM2tiVWpyVnZkYVN6M2JORUFTOXdwQ1hvMGh2aUExQTkzSkZOQTFGT0lfV25pOGc?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Arsenal.com",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 3,
+    "motivi": [
+      "+3 parola chiave: sport psychology"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "1139750a2f1667f2",
+    "titolo": "Improving physical activity-related health competence and self-regulatory determinants in physically inactive adults with multimorbidity: results from the pragmatic randomised controlled MultiPill-Exercise trial",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777271",
+    "doi": "10.1080/1612197x.2026.2777271",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-13",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "58c24bcf31974358",
+    "titolo": "Abstract Supplement: Biomarkers.",
+    "abstract": "BACKGROUND: Repetitive head impacts (RHI) are associated with chronic traumatic encephalopathy, a progressive tauopathy marked by cognitive and behavioral changes. Previously, cerebrospinal fluid (CSF) proteomic studies in former contact sport athletes with RHI exposure have identified inflammatory alterations. Here, we applied network-based and machine-learning approach to define CSF proteomic…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43184338/",
+    "doi": "10.1002/alz71966_010050",
+    "fonte": "pubmed",
+    "rivista": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6cb8f113fbf1e036",
+    "titolo": "Integrating psychology into pediatric sports medicine can support the whole athlete - Children's National",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVhkeExqcmxtbU5HZWZaa3ZWR2l0THUtbzJsbzZydjR0TW56QTV4MnZPYjU2eHZNbTMwUFdESnU1bTZRM0t6ajhOZ2djSXJ2OFNNbnlMTXUxTi02d2IyRUNVU2VsMGhwZ2pfTFJPanVJdFAxTDdRT3N0ZnVKd2dNMFl5U1g5RjZyeWc4SW1iZDRIUHVqY0lRY3FlXzJUOHQ2dHJFaEIzVkR2Y25hMWdKekF4aWVqakNUOWFrbXRaRU5iaFZoWXhTMVI5MjZIQQ?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Children's National",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 1,
+    "motivi": [
+      "+1 parola chiave: athlete"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "402a96486b561e8c",
+    "titolo": "Stroboscopic visual training in sport: applied effects, potential mechanisms, and methodological reflections - Frontiers",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVVRxUklMbERWN1hzQWVlVkdOYkRhUm4wMGFaZ2k3bGhpSHVzTTJuWnMzc0lGdHlZYm5BYl9GWlc3TUVoY0RScEs5THBaaXNoeGpSTEdRNmxKQlF0VDdpYnpLdGczUk5kLVlOQTU1cFVOTkNncmZ3ZlhoWTVkNWpFTDZ6YlM5SXItMUtjSWpManBQQQ?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Frontiers",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-14",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "b5e324efc47a3612",
     "titolo": "Genetic Polymorphisms Associated with Non-contact Muscle Injuries and Biochemical Markers of Exercise-Induced Muscle Damage: A Systematic Review.",
     "abstract": "BACKGROUND: Non-contact muscle injuries (NCMI) or exercise-induced muscle damage (EIMD) are frequently observed following physical activities and can substantially impair athletes' health, availability, and performance. Inter-individual variability in susceptibility to NCMI and EIMD suggests a potential genetic contribution. This systematic review aimed to: i) identify all single-nucleotide…",

@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-13T19:43:02.496Z",
-  "dataRaccolta": "2026-12-13",
-  "totaleNotizie": 323,
-  "notizieValide": 170,
-  "notizieScartate": 153,
-  "nuoveAggiunte": 6,
+  "ultimoAggiornamento": "2026-12-14T21:56:56.533Z",
+  "dataRaccolta": "2026-12-14",
+  "totaleNotizie": 334,
+  "notizieValide": 178,
+  "notizieScartate": 156,
+  "nuoveAggiunte": 11,
   "archiviate": 0,
   "fonti": [
     {
@@ -28,7 +28,7 @@
       "nome": "Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 5,
+      "trovate": 4,
       "errore": null
     },
     {
@@ -36,7 +36,7 @@
       "nome": "Sport, Exercise, and Performance Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 3,
       "errore": null
     },
     {
@@ -44,7 +44,7 @@
       "nome": "International Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 18,
+      "trovate": 21,
       "errore": null
     },
     {
@@ -84,24 +84,24 @@
       "nome": "PsyArXiv (preprint)",
       "categoria": "preprint",
       "stato": "ok",
-      "trovate": 5,
+      "trovate": 2,
       "errore": null
     },
     {
       "id": "gnews-it",
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
-      "stato": "errore",
+      "stato": "ok",
       "trovate": 0,
-      "errore": "HTTP 503 da news.google.com"
+      "errore": null
     },
     {
       "id": "gnews-en",
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
-      "stato": "errore",
-      "trovate": 0,
-      "errore": "HTTP 503 da news.google.com"
+      "stato": "ok",
+      "trovate": 7,
+      "errore": null
     }
   ]
 }
