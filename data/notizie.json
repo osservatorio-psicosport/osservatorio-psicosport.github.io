@@ -113,6 +113,26 @@
     "altriLink": []
   },
   {
+    "id": "514528e743b6f025",
+    "titolo": "The effects of psychological momentum on judging and actualising the affordances of interceptability and returnability",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777263",
+    "doi": "10.1080/1612197x.2026.2777263",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-16",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
     "id": "185ea733ca74d7a5",
     "titolo": "Closed Kinetic Chain Upper Extremity Stability Test Administration, Performance, and Return-to-Sport Cutoffs: A Scoping Review.",
     "abstract": "CONTEXT: The Closed Kinetic Chain Upper Extremity Stability Test (CKCUEST) is a commonly utilized functional performance test in upper extremity return-to-sport (RTS) rehabilitation, particularly in athletes with shoulder instability. Despite expected performance differences between athletic populations, a similar cutoff score is applied widely, and there has been no consolidation of test…",
@@ -239,6 +259,26 @@
     "altriLink": []
   },
   {
+    "id": "fb4529183d6be50b",
+    "titolo": "Sport psychology program gives IU Bloomington students head start helping athletes mentally prepare - News at IU",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQek1FM0tKeS1jX0ZBblA2aXhLaVllald2NjdkS2xjN3JZTEk3aFFoX3VKZlNSVks3RlBFUS1Sc3Fjc0FpSWlQNUMyeUlzVzZONHIxdWpCSl9wRXF1aVdCT1VmSUw0TUpCWnQ1WTBrSmdGUjVyWXZaYU1mTkxGNTIzYmtMVDdrNFhw?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "News at IU",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-14",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 4,
+    "motivi": [
+      "+3 parola chiave: sport psychology",
+      "+1 parola chiave: athlete"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
     "id": "483f0a4ac7d8426e",
     "titolo": "Perceived capability, opportunity, reflective motivation, and self-reported preventive anti-doping behavior among elite Korean para-athletes: an initial COM-B-informed measurement study.",
     "abstract": "BACKGROUND: Preventing inadvertent anti-doping rule violations requires athletes to check products and treatments and obtain advice when needed. Para-athletes may also require accessible information and support for impairment-related health care. OBJECTIVE: To examine the internal structure of a context-specific questionnaire and associations among perceived Capability, Opportunity, reflective…",
@@ -279,6 +319,47 @@
     "altriLink": []
   },
   {
+    "id": "a03b6022e61b4eba",
+    "titolo": "Return to Sport After Anterior Cruciate Ligament Reconstruction: Evolving Evidence on Criteria, Timing, and Risk Management.",
+    "abstract": "CONTEXT: Return to sport (RTS) after anterior cruciate ligament (ACL) reconstruction (ACLR) remains a complex clinical decision. Although historically guided by time-based criteria, contemporary evidence supports a multidimensional approach incorporating biological healing, physical performance, movement quality, psychological readiness, and sport-specific demands. EVIDENCE ACQUISITION: A…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194549/",
+    "doi": "10.1177/19417381261508294",
+    "fonte": "pubmed",
+    "rivista": "Sports health",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-15",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 3,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "7583180425b7c134",
+    "titolo": "Cross-sport transportability of workload-based machine learning for injury risk: a two-cohort study.",
+    "abstract": "BACKGROUND: Machine-learning models for sports injury risk are commonly evaluated within a single cohort, leaving uncertainty about transportability across sports and monitoring systems. We evaluated whether an athlete-relative workload model developed in competitive runners retained performance in elite women's football. METHODS: This secondary two-cohort study used public longitudinal data…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194138/",
+    "doi": "10.1186/s13102-026-02108-7",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-23",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
     "id": "a53b2199f9cd05d4",
     "titolo": "Coach and athlete perceptions of internal training load in U-16 male water polo: an exploratory single-team mixed-methods case study.",
     "abstract": "The coach-player relationship plays a role in determining athletes' performance and development. Monitoring internal training load (ITL) through the session rating of perceived exertion (sRPE) scale offers an accessible way to assess exertion, but discrepancies often arise between coaches' and players' perceptions. This study aimed to compare coaches' and players' perceptions of ITL in U-16 male…",
@@ -307,6 +388,46 @@
     "doi": "10.1177/19417381261508292",
     "fonte": "pubmed",
     "rivista": "Sports health",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-15",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "19f272c080ab3f1b",
+    "titolo": "Improved post-exercise recovery/performance following whole-body heat exposure compared to cryotherapy in trained endurance athletes.",
+    "abstract": "Cooling is one of the most commonly recovery strategies among athletes. However, a few recent studies have demonstrated possible adverse effects of this therapy. Conversely, heat exposure represents an emerging and relatively unfamiliar approach that could offer several physiological benefits. Therefore, this study aimed to examine the effects of whole-body heat and cold exposure on…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194593/",
+    "doi": "10.1080/02640414.2026.2773926",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports sciences",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-15",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "554fdfff941d47a0",
+    "titolo": "Adaptation of the Péronnet-Thibault Model to Time-Trial Cycling: Internal Validation in 50 Trained Athletes.",
+    "abstract": "The Péronnet-Thibault model, originally developed for running performance, has been widely used to predict endurance performance from physiological determinants for nearly 40 years. The aim of this study was to adapt this model to time-trial cycling by incorporating the effect of riding position on the bike, and to evaluate its validity through internal validation. Fifty trained cyclists and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193005/",
+    "doi": "10.1152/japplphysiol.90137.2026",
+    "fonte": "pubmed",
+    "rivista": "Journal of applied physiology (Bethesda, Md. : 1985)",
     "categoria": "studi",
     "tipoStudio": "altro",
     "dataPubblicazione": "2026-12-15",
@@ -360,6 +481,46 @@
     "altriLink": []
   },
   {
+    "id": "e5934625db42640a",
+    "titolo": "Development of a novel resting metabolic rate equation for paralympic male basketball players.",
+    "abstract": "BACKGROUND: The body composition of Paralympic athletes differs significantly from able-bodied athletes and non-athlete individuals with disabilities. This study aimed to develop resting metabolic rate (RMR) equation for male Paralympic basketball athletes. METHODS: Thirty-three male athletes from Paralympic basketball teams in Izmir participated. To ensure consistency, all anthropometric…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194163/",
+    "doi": "10.1186/s13102-026-02104-x",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-25",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "f7d982e102814579",
+    "titolo": "Effects of traditional and cluster resistance training using four multi-joint exercises on neuromuscular performance in striking combat sport athletes.",
+    "abstract": "BACKGROUND: This randomized 6-week intervention study compared the effects of traditional and cluster resistance training on neuromuscular performance in non-professional striking combat sport athletes. METHODS: Twenty-four participants were allocated to a traditional training group (TRG; n = 12; 2 women and 10 men) or a cluster training group (CLG; n = 12; 2 women and 10 men). Both groups…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194180/",
+    "doi": "10.1186/s13102-026-02117-6",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-09-23",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "42712f8afe7daa52",
     "titolo": "Leakage-conscious machine learning for supplied injury-risk label classification and longitudinal injury forecasting: a multi-dataset evaluation.",
     "abstract": "BACKGROUND: Machine learning is increasingly used to model sports-related injury risk, but favorable performance may be misleading when outcome labels are externally assigned, proxy-driven, highly separable, or affected by outcome-proximal information. This study evaluated model credibility across heterogeneous injury-related settings, emphasizing leakage control, baseline comparison,…",
@@ -374,6 +535,46 @@
     "punteggio": 2,
     "motivi": [
       "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6ff2e83fc069965f",
+    "titolo": "Interpretable machine learning for examining elite sport coach stressors and Ill-being: a feasibility study.",
+    "abstract": "INTRODUCTION: Sport coaching is a demanding profession characterised by sustained performance, organisational, and interpersonal stressors that may contribute to ill-being. Although previous research has identified key stressors within coaching environments, these relationships have not yet been examined using transparent and interpretable machine learning (ML) approaches designed to support…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194889/",
+    "doi": "10.3389/fspor.2026.1930971",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "89ce9c6a631605f8",
+    "titolo": "Physiological and hormonal responses to training-overload strategies in trained male endurance athletes.",
+    "abstract": "PURPOSE: To compare the influence of increased training volume vs. intensity on physiological and hormonal responses to a 2-week training-overload period in male endurance athletes. METHODS: Twenty-six male endurance athletes ( V ˙ O 2 max =66.0 ± 5.5 mL·min - ¹·kg - ¹) completed a 1-week baseline, 2-week training-overload (∼50-70% load increase) and 1-week recovery period (40% load reduction…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194867/",
+    "doi": "10.3389/fphys.2026.1971318",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
       "+1 fonte accademica (PubMed)"
     ],
     "scartata": true,
@@ -414,6 +615,80 @@
     "motivi": [
       "+1 fonte accademica (PubMed)"
     ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "78eb2aca62bb7eb8",
+    "titolo": "'Don't be scared,' how community clubs could better support adolescent menstrual health for physical activity: realist inquiry to inform intervention development.",
+    "abstract": "BACKGROUND: Globally women and girls are less physically active than men and boys. For adolescents this difference is widening with girls less active than boys in most countries, increasing the risk of non-communicable diseases such as diabetes, heart disease and cancer with significant economic health-related costs. Menstrual (period related) symptoms are a recognised barrier to adolescents…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43193988/",
+    "doi": "10.1186/s12889-026-28746-7",
+    "fonte": "pubmed",
+    "rivista": "BMC public health",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-08-17",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "7acbe78922c63652",
+    "titolo": "Correlates of throwing accuracy in youth bocce players: sport experience, psychomotor skills and selective attention.",
+    "abstract": "INTRODUCTION: In children, psychomotor skills, selective attention, age, body size and years of sport participation develop together, so a bivariate association between any of them and performance may reflect shared rather than unique variance. We examined how much of the explained variance in throwing accuracy among youth bocce players was unique to, and how much was shared among, sport…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194956/",
+    "doi": "10.3389/fpsyg.2026.2035979",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "670e394f9d37a868",
+    "titolo": "Combined dryland and in-water warm-up enhances intermittent swimming performance in high-level water polo players.",
+    "abstract": "INTRODUCTION: This study examined the acute effects of a combined dryland and in-water warm-up compared with no warm-up on water polo-specific intermittent performance and physiological, perceptual, and recovery responses in high-level water polo players. METHODS: Twenty Tier 4 players (10 males and 10 females) completed both conditions in a randomized, counterbalanced crossover design before…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43194901/",
+    "doi": "10.3389/fphys.2026.2003202",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3d0b1888ae534289",
+    "titolo": "\"Il faro e la soglia\", il libro dello Psicologo dello Sport cerignolano Giovanni Dipaola - lanotiziaweb.it",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFdqTFI4UlAxSGdOQ3A2bVRtal9ITklLVHo0cVFBeVhGWmlzOF8yYmlNV19zRU5RRkFIR0pkSlEyU3lyWFRsOW0zRFpheU51SkN3Q1RkRnU2V2trLXJuUmVGTGNQMWM4OEo1cFlMOWJnemxsRGV5d0tJcVp0MUZFQnZ0aG5GT0h2ZmlTWHJrLTdKd2VyYTZOZ0I2VVNCVzhsdXcwZEI0R3AzV1dZWFpjVE41M3Y?oc=5",
+    "doi": null,
+    "fonte": "gnews-it",
+    "rivista": "lanotiziaweb.it",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-16",
+    "dataScoperta": "2026-12-16",
+    "punteggio": 0,
+    "motivi": [],
     "scartata": true,
     "altriLink": []
   },
@@ -479,7 +754,12 @@
       "+1 parola chiave: athlete"
     ],
     "scartata": false,
-    "altriLink": []
+    "altriLink": [
+      {
+        "fonte": "gnews-en",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVnZSSmFXb19QR3Q2ZGNpVlk0Qi1TNlo5VzVmQ3RIbjlwTmxIbV9xUWk3d2NPdjdVQU1FN0JCM09yUDQ5UVMtNE1RZGtXSEhmOXFhTDBxRjg5QUFxNDVrMG43dWJrMkUzMnlKWVhHRFM5Y1BQRzJwbVZKTzB3WnVTMkFhRW9GU3p0VWw2Z1JmRWxackpnM0ZMSnhld1RnNGdqdUJsdTktYllZTDdETURncUo0RlZLZlh1QVZMaHp6RTBIajlxcEZlVjU5RDc4ZFpENFN4U3ozazdaN1hfWHNta1kwYjNibnfSAecBQVVfeXFMUFZ2UkphV29fUEd0NmRjaVZZNEItUzZaOVc1ZkN0SG45cE5sSG1fcVFpN3djT3Y3VUFNRTdCQjNPclA0OVFTLTRNUWRrV0hIZjlxYUwwcUY4OUFBcTQ1azBuN3ViazJFMzJ5SllYR0RTOWNQUEcycG1WSk8wd1p1UzJBYUVvRlN6dFVsNmdSZkVsWnJKZzNGTEp4ZXdUZzRnanVCbHU5LWJZWUw3RE1EZ3FKNEZWS2ZYdUFWTGh6ekUwSGo5cXBGZVY1OUQ3OGRaRDRTeFN6M2s3WjdYX1hzbWtZMGIzYm53?oc=5"
+      }
+    ]
   },
   {
     "id": "86f39639c775017c",

@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-16T00:55:05.118Z",
+  "ultimoAggiornamento": "2026-12-16T15:46:36.899Z",
   "dataRaccolta": "2026-12-16",
-  "totaleNotizie": 354,
-  "notizieValide": 192,
-  "notizieScartate": 162,
-  "nuoveAggiunte": 20,
+  "totaleNotizie": 368,
+  "notizieValide": 196,
+  "notizieScartate": 172,
+  "nuoveAggiunte": 14,
   "archiviate": 0,
   "fonti": [
     {
@@ -44,7 +44,7 @@
       "nome": "International Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 23,
+      "trovate": 24,
       "errore": null
     },
     {
@@ -92,7 +92,7 @@
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 0,
+      "trovate": 1,
       "errore": null
     },
     {
