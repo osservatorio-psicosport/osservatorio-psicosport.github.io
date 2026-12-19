@@ -1,5 +1,65 @@
 [
   {
+    "id": "aa1b7df949a7ba75",
+    "titolo": "Pathways to pride across cultures: when self-criticism meets social comparison among German and Taiwanese athletes",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777285",
+    "doi": "10.1080/1612197x.2026.2777285",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-18",
+    "dataScoperta": "2026-12-19",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "afe1f870179e9d21",
+    "titolo": "Autonomic Recovery in a Premier League Football Player Following Atrial Fibrillation Ablation: Daily Resting Heart Rate and Heart Rate Variability Monitoring During Return to Performance.",
+    "abstract": "BACKGROUND: Atrial fibrillation (AF) is increasingly recognized in elite athletes, yet the trajectory of autonomic recovery following catheter ablation in high-performance sport is poorly described. CASE PRESENTATION: A male professional Premier League football player (aged 36 years) underwent successful catheter ablation for paroxysmal AF, with no underlying structural or inherited cardiac…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212240/",
+    "doi": "10.1097/jsm.0000000000001531",
+    "fonte": "pubmed",
+    "rivista": "Clinical journal of sport medicine : official journal of the Canadian Academy of Sport Medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-18",
+    "dataScoperta": "2026-12-19",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "7b8a06c62793766e",
+    "titolo": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+    "abstract": "BACKGROUND: Sleep disturbances are common in Alzheimer's disease (AD) and often precede cognitive decline. Former contact-sport athletes also report poor sleep and elevated pTau217 associated with repetitive head impacts (RHI), yet objective characterisation of sleep in this population remains limited. We hypothesised that longitudinal, contactless-monitoring of sleep would identify abnormal…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210482/",
+    "doi": "10.1002/alz71968_006929",
+    "fonte": "pubmed",
+    "rivista": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-19",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "bd9ad3725d32cfe6",
     "titolo": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review.",
     "abstract": "BACKGROUND: Acute ankle injuries are among the most common sports injuries and are associated with substantial time loss and a high risk of recurrence. Understanding recovery trajectories is essential for optimizing rehabilitation and return to play (RTP) decisions. OBJECTIVE: To systematically review the literature of the temporal progression of functional and psychological outcomes in athletes…",
