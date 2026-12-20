@@ -1,5 +1,192 @@
 [
   {
+    "id": "4d43a98e16f95b79",
+    "titolo": "A scoping review and evidence map of mindfulness, mental recovery, and performance outcomes in athletes.",
+    "abstract": "Athletes face sustained physical and psychological demands, and inadequate recovery may contribute to fatigue, injury risk, and burnout. Mindfulness-based interventions (MBIs) are widely promoted in sport for stress regulation and performance support, yet recovery is often invoked as a mechanism rather than measured as a distinct construct. We conducted a scoping review with evidence mapping to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214791/",
+    "doi": "10.7717/peerj.21993",
+    "fonte": "pubmed",
+    "rivista": "PeerJ",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 13,
+    "motivi": [
+      "+3 parola chiave: burnout",
+      "+2 parola chiave: mindfulness",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "86c58cc51d99663e",
+    "titolo": "Dietary supplements in female soccer players: a scoping review of intervention and usage studies.",
+    "abstract": "BACKGROUND: Supplement use is common in women's soccer, yet most supplement trials in soccer have recruited men. We mapped the research on dietary supplements in female soccer players. METHODS: Following JBI guidance and the PRISMA extension for scoping reviews, we searched PubMed, Scopus, and Web of Science Core Collection on 11 October 2026. We charted supplements, dosing, outcomes, menstrual…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215973/",
+    "doi": "10.1080/15502783.2026.2772161",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 4,
+    "motivi": [
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "9d753a9c3350585c",
+    "titolo": "Anterior Cruciate Ligament Injuries in 5 Major European Soccer Leagues: Career Outcomes and Market Value.",
+    "abstract": "BACKGROUND: Anterior cruciate ligament (ACL) injuries are common in elite soccer and may affect return-to-play and career outcomes. However, the relationship between clinical recovery, market value, contract status, and career trajectory after an injury remains insufficiently defined. PURPOSE/HYPOTHESIS: The purpose of this study was to investigate the temporal distribution, mechanisms, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214077/",
+    "doi": "10.1177/23259671261501268",
+    "fonte": "pubmed",
+    "rivista": "Orthopaedic journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6c4a214889c59e60",
+    "titolo": "Open Debridement of Distal Semitendinosus Avulsion Injuries in Professional Baseball Players Leads to Expedited Return to Play Despite Hamstring Strength Deficits.",
+    "abstract": "BACKGROUND: Hamstring injuries are common among professional baseball players (PBPs); however, distal semitendinosus avulsions (DSTAs) are rare and sparsely reported. These injuries are difficult to diagnose and manage, with inconsistent surgical indications and limited data on operative outcomes. PURPOSE/HYPOTHESIS: The purpose of this study was to evaluate return-to-play timelines and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43214009/",
+    "doi": "10.1177/23259671261500915",
+    "fonte": "pubmed",
+    "rivista": "Orthopaedic journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "14cb4708b573dce0",
+    "titolo": "Validity and reliability of modular speed control and tracking unit developed for performance tests and training applications.",
+    "abstract": "BACKGROUND: In field-based performance assessments, accurately monitoring athletes' running pace is essential for reliable test results. The Yo-Yo Intermittent Recovery Level 1 (YIR1) test evaluates intermittent endurance, but inadequate auditory cues, environmental noise, and pacing errors may reduce consistency. The modular speed control and tracking system (INTimeSYS) effectively regulates…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212631/",
+    "doi": "10.1186/s13102-026-02251-1",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-14",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "42fac4a4a15427c9",
+    "titolo": "Sexual violence in higher education: student-athletes' perceptions of risk factors and barriers to disclosure.",
+    "abstract": "INTRODUCTION: Sexual violence (SV) can occur within higher education sport environments. Student-athletes can be both victims and perpetrators of SV, with between 29% and 45% reporting experiences of victimization. Fewer than 10% disclose these incidents to their institutions, and nearly half report mental-health consequences as well as academic or athletic difficulties following victimization.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213794/",
+    "doi": "10.3389/fpsyg.2026.1996031",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "4cea3bc4fcc4039b",
+    "titolo": "Abstract Supplement: Public Health.",
+    "abstract": "BACKGROUND: Studies have found elevated rates of neurodegenerative mortality among individuals with exposure to repetitive head impacts (RHI), including National Football League (NFL) players. This investigation addressed prior methodological limitations, including selection bias, subjective diagnoses, and retrospective reporting, by analyzing the relationship between rTBI and neurodegenerative…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43215836/",
+    "doi": "10.1002/alz71970_002634",
+    "fonte": "pubmed",
+    "rivista": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43215336/"
+      }
+    ]
+  },
+  {
+    "id": "a8854c994a63bcda",
+    "titolo": "A role-specific decision tree framework for interpreting wearable monitoring data in professional soccer.",
+    "abstract": "Wearable monitoring is routine in professional soccer, but its interpretation varies by professional role, and the resulting decisions are often made in isolation. Formative evidence from one hundred customer-discovery interviews under the National Science Foundation I-Corps program pointed to two gaps: abundant data yielding few actionable decisions, and performance and medical staff reading…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213863/",
+    "doi": "10.3389/fspor.2026.1945911",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "26bf5c0b1ad4c026",
+    "titolo": "Neuromuscular coordination and biomechanical characteristics of push-up performance in elite and non-elite gymnasts.",
+    "abstract": "BACKGROUND: The push-up is a fundamental upper-body conditioning exercise in artistic gymnastics that requires coordinated joint motion, force production, and neuromuscular control. However, the biomechanical characteristics distinguishing elite from non-elite gymnasts remain insufficiently understood. This study compared the kinematic, kinetic, and neuromuscular characteristics of elite and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43213822/",
+    "doi": "10.3389/fphys.2026.1989588",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-20",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "aa1b7df949a7ba75",
     "titolo": "Pathways to pride across cultures: when self-criticism meets social comparison among German and Taiwanese athletes",
     "abstract": "",
