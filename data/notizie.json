@@ -1,5 +1,67 @@
 [
   {
+    "id": "59890ccc15cdce23",
+    "titolo": "How to manage the impact of heat and altitude on the sleep of elite athletes?",
+    "abstract": "Sleep is recognized as essential for elite athletes' health, performance and well-being. Sleep complaints and inadequate sleep quantity and/or quality are common in the athletic population. The aim of the present review is to examine how altitude and heat can disrupt sleep in the context of elite sport; and to provide sleep hygiene strategies that are adapted to the constraints of elite sport.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217666/",
+    "doi": "10.1080/02640414.2026.2773893",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports sciences",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-20",
+    "dataScoperta": "2026-12-21",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: well-being",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "46666838db19383a",
+    "titolo": "Pre-free-throw ritualized behaviors among Chinese basketball players: a qualitative study.",
+    "abstract": "BACKGROUND: This study aimed to comprehensively explore the formation reasons and constituent elements of pre-free-throw ritualized behaviors (RBs) among Chinese basketball players under competitive pressure, and to investigate participants' perceptions of how RBs influence their psychological states and sports performance. The study was conducted within China's official Athlete Technical Level…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43216928/",
+    "doi": "10.1186/s40359-026-05822-6",
+    "fonte": "pubmed",
+    "rivista": "BMC psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-03",
+    "dataScoperta": "2026-12-21",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "a2c0f19bcfda4040",
+    "titolo": "Acute effects of stroboscopic vision on drop jump performance and lower-limb biomechanics in male collegiate soccer players.",
+    "abstract": "Drop jump performance requires efficient stretch-shortening cycle function and rapid sensorimotor regulation during landing and rebound. Stroboscopic vision intermittently disrupts visual input and may alter how athletes regulate impact, stiffness, and propulsion. This study examined the acute effects of stroboscopic vision on 45-cm bilateral drop jump performance and lower-limb biomechanics in…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219811/",
+    "doi": "10.1080/24733938.2026.2782509",
+    "fonte": "pubmed",
+    "rivista": "Science & medicine in football",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-21",
+    "dataScoperta": "2026-12-21",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "4d43a98e16f95b79",
     "titolo": "A scoping review and evidence map of mindfulness, mental recovery, and performance outcomes in athletes.",
     "abstract": "Athletes face sustained physical and psychological demands, and inadequate recovery may contribute to fatigue, injury risk, and burnout. Mindfulness-based interventions (MBIs) are widely promoted in sport for stress regulation and performance support, yet recovery is often invoked as a mechanism rather than measured as a distinct construct. We conducted a scoping review with evidence mapping to…",
