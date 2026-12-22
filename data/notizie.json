@@ -1,5 +1,90 @@
 [
   {
+    "id": "556bb9134f11662a",
+    "titolo": "Linear, Curvilinear, and Conditional Relations Between Perceived Coach High Standards, Perfectionism, and Psychological Functioning in Athletes",
+    "abstract": "Coaches play an important role in shaping athletes’ psychological experiences. With this in mind, we examined the linear and curvilinear relationship between perceived coach high standards and athletes’ psychological functioning, while testing the moderating role of athlete perfectionism and competition level. A sample of 193 athletes ( M age = 23.29) completed measures of the variables of…",
+    "url": "https://doi.org/10.1123/jcsp.2026-0013",
+    "doi": "10.1123/jcsp.2026-0013",
+    "fonte": "crossref-jcsp",
+    "rivista": "Journal of Clinical Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-22",
+    "dataScoperta": "2026-12-22",
+    "punteggio": 7,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "110d8e834255b191",
+    "titolo": "Amenorrhea: Associations with mental health and health behaviors.",
+    "abstract": "BackgroundAmenorrhea (i.e., lack of a menstrual period) is a common condition connected to both physical and mental health. Yet, most studies investigating amenorrhea have focused on specific subgroups of women (e.g., athletes). Little is known about psychological factors and health behaviors among community women from diverse backgrounds.ObjectivesWe evaluated whether the experience and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225965/",
+    "doi": "10.1177/17455057261514667",
+    "fonte": "pubmed",
+    "rivista": "Women's health (London, England)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-22",
+    "punteggio": 7,
+    "motivi": [
+      "+3 parola chiave: mental health",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "5d231aaf4d4bd9db",
+    "titolo": "The analgesic illusion: Prophylactic self-medication in endurance sport as a judgment and decision-making failure under competitive pressure. A narrative review and proposed model from sport-psychological and pharmaceutical perspectives.",
+    "abstract": "Many endurance athletes take over-the-counter non-steroidal anti-inflammatory drugs (NSAIDs) before pain occurs to protect performance rather than treat a complaint. No protective or ergogenic benefit is established for this indication; renal and gastrointestinal risks are plausible and exertion-dependent, and use persists despite available information. This review proposes a testable construct…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43223024/",
+    "doi": "10.1016/j.actpsy.2026.108307",
+    "fonte": "pubmed",
+    "rivista": "Acta psychologica",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-21",
+    "dataScoperta": "2026-12-22",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "7f8b18e7649f963b",
+    "titolo": "Aesthetic and weight class pressures in sport and appraisal pathways to disordered eating.",
+    "abstract": "Sport-related body pressures can organize similar eating behaviors around different perceived consequences. This Hypothesis and Theory article develops a sport-general Aesthetic-Weight-Class Pressure Model (AWCPM), using DanceSport and boxing as illustrations rather than exclusive or empirically established pathway types. Building on athlete-specific sociocultural models and research on…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225151/",
+    "doi": "10.3389/fpsyg.2026.1939610",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-22",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "59890ccc15cdce23",
     "titolo": "How to manage the impact of heat and altitude on the sleep of elite athletes?",
     "abstract": "Sleep is recognized as essential for elite athletes' health, performance and well-being. Sleep complaints and inadequate sleep quantity and/or quality are common in the athletic population. The aim of the present review is to examine how altitude and heat can disrupt sleep in the context of elite sport; and to provide sleep hygiene strategies that are adapted to the constraints of elite sport.…",
