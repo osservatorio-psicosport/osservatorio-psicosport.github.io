@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-22T12:24:42.453Z",
-  "dataRaccolta": "2026-12-22",
-  "totaleNotizie": 433,
-  "notizieValide": 228,
-  "notizieScartate": 205,
-  "nuoveAggiunte": 4,
+  "ultimoAggiornamento": "2026-12-23T12:00:40.549Z",
+  "dataRaccolta": "2026-12-23",
+  "totaleNotizie": 441,
+  "notizieValide": 232,
+  "notizieScartate": 209,
+  "nuoveAggiunte": 8,
   "archiviate": 0,
   "fonti": [
     {
@@ -19,9 +19,9 @@
       "id": "crossref-jasp",
       "nome": "Journal of Applied Sport Psychology",
       "categoria": "studi",
-      "stato": "ok",
-      "trovate": 5,
-      "errore": null
+      "stato": "errore",
+      "trovate": 0,
+      "errore": "The operation was aborted due to timeout"
     },
     {
       "id": "crossref-jsep",
@@ -44,7 +44,7 @@
       "nome": "International Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 21,
+      "trovate": 22,
       "errore": null
     },
     {
@@ -52,7 +52,7 @@
       "nome": "The Sport Psychologist",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 0,
+      "trovate": 1,
       "errore": null
     },
     {
@@ -100,7 +100,7 @@
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 4,
+      "trovate": 2,
       "errore": null
     }
   ]

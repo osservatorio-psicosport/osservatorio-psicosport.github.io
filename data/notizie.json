@@ -1,5 +1,165 @@
 [
   {
+    "id": "82e6da7650f0170e",
+    "titolo": "Psychological Factors and Return to Sport After Primary Anterior Cruciate Ligament Reconstruction: A Systematic Review.",
+    "abstract": "CONTEXT: Psychological factors may be associated with return to sport (RTS) after anterior cruciate ligament (ACL) reconstruction, yet findings remain inconsistent across studies. OBJECTIVE: To assess the association between different psychological factors and RTS status after primary ACL reconstruction. DATA SOURCES: MEDLINE and Embase via the Ovid platform, and the Cochrane Central Register of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230508/",
+    "doi": "10.1177/19417381261510621",
+    "fonte": "pubmed",
+    "rivista": "Sports health",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-23",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f0c46a55d05e2bf3",
+    "titolo": "The Architects of Olympic Performance in Team Sports: Insights From National-Team Head Coaches Across the Paris 2024 Olympic Cycle",
+    "abstract": "Social identity literature and elite coaching research increasingly points the importance of psychosocial processes in collective functioning. This study examined how French national head coaches in Olympic team sports managed the pre-Games, in-Games, and post-Games phases of the Paris 2024 Olympic cycle, hosted at home. Semistructured interviews with seven head coaches from Olympic team sports…",
+    "url": "https://doi.org/10.1123/tsp.2026-0027",
+    "doi": "10.1123/tsp.2026-0027",
+    "fonte": "crossref-tsp",
+    "rivista": "The Sport Psychologist",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-22",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: coach",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ea8919dd6064af01",
+    "titolo": "DNF: from “did not finish” to “do nothing fatal”: narrative transformation, pain, and gendered expectations in women’s ultra-trail running",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2777270",
+    "doi": "10.1080/1612197x.2026.2777270",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-23",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "4693412bbaab3a29",
+    "titolo": "Sleep Health Is Associated With Injury Incidence and Illness-Related Days Lost in Swiss Elite Athletes.",
+    "abstract": "BACKGROUND: Sleep health is a multidimensional construct, but its association with health outcomes in athletes has been examined most often through single sleep dimensions. This study investigated whether sleep health is associated with annual illness-related days lost and injury incidence in athletes. HYPOTHESIS: Better sleep health is associated with fewer illness-related days lost and lower…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230500/",
+    "doi": "10.1177/19417381261512559",
+    "fonte": "pubmed",
+    "rivista": "Sports health",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-23",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3fe9e47170779339",
+    "titolo": "Effects of velocity-based and traditional resistance training on physical performance, anaerobic capacity, and perceptual responses in trained male football players.",
+    "abstract": "BACKGROUND: Velocity-based resistance training (VBRT) has emerged as a prominent method for optimizing neuromuscular adaptations by accommodating daily fluctuations in athlete performance. Despite its growing popularity, comparative evidence on VBRT versus traditional resistance training (TRT) across multiple performance and perceptual outcomes in trained football players remains limited.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229282/",
+    "doi": "10.1186/s13102-026-02131-8",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-02",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "ab0206ab430e1691",
+    "titolo": "Repeated-sprint training in normobaric hypoxia improves aerobic and anaerobic capacity without altering hematological parameters in athletes.",
+    "abstract": "The purpose of this study was to explore the effects of four weeks of intermittent hypoxic (IHT) repeated sprint training administered to athletes via a hypoxia device at sea level on their hematological parameters, anaerobic performance, and aerobic capacity. Twenty-eight subjects with moderate training levels participated voluntarily in the study. The subjects were randomly assigned to either…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229252/",
+    "doi": "10.1186/s13102-026-02134-5",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-01",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "0552265b7df742f8",
+    "titolo": "The impact of taekwondo rule changes on competition demands.",
+    "abstract": "OBJECTIVE: To examine the impact of recent World Taekwondo rule changes on competition demands by analysing elite international matches, developing weight-category-specific competition simulation protocols, and quantifying physiological responses and external loads. METHODS: Fourteen international black-belt taekwondo athletes (age 20.9 ± 1.9 years) completed weight-category-specific simulation…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229239/",
+    "doi": "10.1186/s13102-026-02127-4",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-01",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "679dce564e6d13ba",
+    "titolo": "Temporal patterns in maximal relative power output among Czech youth ice hockey players (2019-2023): a repeated cross-sectional study.",
+    "abstract": "The aim of the study was to examine recent patterns in maximal relative power output during ramp cycle ergometer testing among Czech youth ice hockey players between 2019 and 2023, and to quantify the proportion of players meeting historical performance benchmarks, which have previously been discussed in relation to paediatric fitness and cardiometabolic risk, while acknowledging that these…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43229305/",
+    "doi": "10.1186/s13102-026-02147-0",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-10",
+    "dataScoperta": "2026-12-23",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "556bb9134f11662a",
     "titolo": "Linear, Curvilinear, and Conditional Relations Between Perceived Coach High Standards, Perfectionism, and Psychological Functioning in Athletes",
     "abstract": "Coaches play an important role in shaping athletes’ psychological experiences. With this in mind, we examined the linear and curvilinear relationship between perceived coach high standards and athletes’ psychological functioning, while testing the moderating role of athlete perfectionism and competition level. A sample of 193 athletes ( M age = 23.29) completed measures of the variables of…",
