@@ -1,5 +1,266 @@
 [
   {
+    "id": "080ce793277b2e7c",
+    "titolo": "Exercise as Training Under Interoceptive Uncertainty: A Candidate Pathway to Stress Resilience",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103313",
+    "doi": "10.1016/j.psychsport.2026.103313",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "a74ecda7d0cfaada",
+    "titolo": "The mediating role of healthy living awareness in the relationship between physical activity barriers and athlete burnout.",
+    "abstract": "This study examined the relationship between physical activity barriers and athlete burnout, as well as the mediating role of healthy lifestyle awareness in this relationship. The research was conducted with 305 licensed university athletes studying at faculties of sports sciences in Türkiye and actively participating in sports. Data were collected using the Athlete Burnout Scale, the Physical…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235418/",
+    "doi": "10.1186/s13102-026-02141-6",
+    "fonte": "pubmed",
+    "rivista": "BMC sports science, medicine & rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-06",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 5,
+    "motivi": [
+      "+3 parola chiave: burnout",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "62902a6458ea4a92",
+    "titolo": "Bringing attention back: rhythm, repetitive self-cueing, and well-being among elite Chinese aerobic gymnasts.",
+    "abstract": "OBJECTIVE: Repetitive practices may be relevant to athlete well-being, yet their boundary with self-talk, ritual, and music-based attention remains unclear. This study examined how elite Chinese aerobic gymnasts use rhythm and repetitive cues to organise attention and emotion, where their accounts meet or resist a contemplative interpretation, and how they describe the relevance of these…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236709/",
+    "doi": "10.1080/00049530.2026.2763226",
+    "fonte": "pubmed",
+    "rivista": "Australian journal of psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2027-01-01",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: well-being",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "d52374c7298d9dcc",
+    "titolo": "A Digital Twin Framework for Modeling Respiratory Dynamics and Predicting Ventilatory Constraints in Endurance Athletes.",
+    "abstract": "Endurance athletes experience high ventilatory demands that may precipitate expiratory flow limitation (EFL), impairing oxygen delivery, accelerating fatigue, and limiting performance. This motivates the need for continuous respiratory assessment frameworks capable of optimizing training strategies. We propose a personalized respiratory digital twin framework that enables continuous estimation…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43232569/",
+    "doi": "10.1109/embc60369.2026.11836758",
+    "fonte": "pubmed",
+    "rivista": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-07-01",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: flow",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "e439637761427120",
+    "titolo": "Between rehabilitation and play: coaches' experiences of supporting return to sport after ACL injury in community team sports.",
+    "abstract": "During on-field rehabilitation (OFR) and return to sport (RTS) after anterior cruciate ligament (ACL) injury, athletes are progressively reintegrated into sport-specific training and coaches become more involved in supporting participation. In community sport settings, where access to medical support may be limited, little is known about how coaches experience and manage this role. Understanding…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236089/",
+    "doi": "10.1136/bmjsem-2026-003609",
+    "fonte": "pubmed",
+    "rivista": "BMJ open sport & exercise medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "30f93386fc5aff87",
+    "titolo": "Positive and Negative Affect Imagery Ability as Individual Differences: Evidence From PETTLEP-Based Imagery.",
+    "abstract": "Affective imagery ability-the ease with which a person generates positive and negative emotional images-is an individual difference with broad relevance for cognition and behavior, yet its links to how people imagine remain underexplored. The present study examined whether positive and negative affect imagery, two affective-valence dimensions, relate to structured performance imagery and whether…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43230767/",
+    "doi": "10.1177/00332941261520618",
+    "fonte": "pubmed",
+    "rivista": "Psychological reports",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-23",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 3,
+    "motivi": [
+      "+2 parola chiave: imagery",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ce8f0942c7eed8f7",
+    "titolo": "Sport and Exercise Psychologist’s professional and ethical considerations on using generative artificial intelligence",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103311",
+    "doi": "10.1016/j.psychsport.2026.103311",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "e273148b4d264674",
+    "titolo": "Epidemiological profile of musculoskeletal injuries in professional kata athletes: a retrospective descriptive study.",
+    "abstract": "BACKGROUND: Exposure-adjusted injury risk in high-intensity kata performance remains poorly characterized. This study quantified the incidence, distribution, and context of musculoskeletal injuries among professional kata athletes. METHODS: In a retrospective descriptive study, 210 Iranian Super League athletes (104 males, 106 females; mean ± SD age 23.5 ± 4.7 years) completed a standardized…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235180/",
+    "doi": "10.1186/s13018-026-07298-x",
+    "fonte": "pubmed",
+    "rivista": "Journal of orthopaedic surgery and research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-06",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "e50ff9a38f609ae9",
+    "titolo": "Decision-making under uncertainty in performance medicine: A framework for return-to-play and load management in elite sport.",
+    "abstract": "OBJECTIVES: To provide a framework to support a structured interdisciplinary decision-making process and conceptualization of uncertainty in RTPs and load management in elite sport. DESIGN: Conceptual analysis integrating existing knowledge on athlete monitoring, clinical reasoning, interprofessional decision-making in elite sports, and principles of performance medicine. SETTING: Elite sport…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43233568/",
+    "doi": "10.1016/j.ptsp.2026.102031",
+    "fonte": "pubmed",
+    "rivista": "Physical therapy in sport : official journal of the Association of Chartered Physiotherapists in Sports Medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-17",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "90df89af4a113f51",
+    "titolo": "Gastrointestinal and colorectal symptoms in athletes and sportspeople: normalisation, misattribution and under-investigation.",
+    "abstract": "Endurance sport is widely promoted for its cardiovascular and metabolic benefits; however, its impact on gastrointestinal health is less well reported and discussed. Gastrointestinal symptoms are highly prevalent among athletes, yet are frequently normalised as an expected consequence of training. This assumption risks misattribution of symptoms, delayed diagnosis of underlying pathology and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43236109/",
+    "doi": "10.1136/bmjsem-2026-003457",
+    "fonte": "pubmed",
+    "rivista": "BMJ open sport & exercise medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c6f089f269398c72",
+    "titolo": "Aseptic osteonecrosis of the lateral cuneiform and proximal epiphysis of the third metatarsal bones: a case report.",
+    "abstract": "BACKGROUND: Aseptic osteonecrosis of the tarsal bones sometimes occurs in tarsal navicular bone and metatarsal head in young patients. There are a few studies that have reported aseptic osteonecrosis of the cuneiform bones, and only one study has reported a case of aseptic osteonecrosis of the lateral cuneiform bone. This report aims to present a case of symptomatic aseptic osteonecrosis of the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43235377/",
+    "doi": "10.1186/s12891-026-10539-z",
+    "fonte": "pubmed",
+    "rivista": "BMC musculoskeletal disorders",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-10-05",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "2a4da0e3c3750576",
+    "titolo": "Oltre le barriere: sport, disabilità e possibilità - Ordine degli Psicologi del Lazio",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKc3FJTTdoM1ZRMkZvMEEteTVudnk1T3gzMy1kazVxS1ZqbzZaQVBuUU5tNTU5eUpMRzVsNjIyeGlCWUI3TGR2VG41UlRRaXktZHd5Mzh1ZnpKTEdsRk45QmtZVTZFQQ?oc=5",
+    "doi": null,
+    "fonte": "gnews-it",
+    "rivista": "Ordine degli Psicologi del Lazio",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-23",
+    "dataScoperta": "2026-12-24",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "038b8d272e860b23",
+    "titolo": "Erratum. From Temporal Mindsets to the Finish Line: A Prospective Study of Time Perspectives and Trail-Running Performance",
+    "abstract": "",
+    "url": "https://doi.org/10.1123/jsep.2026-0448",
+    "doi": "10.1123/jsep.2026-0448",
+    "fonte": "crossref-jsep",
+    "rivista": "Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-23",
+    "dataScoperta": "2026-12-24",
+    "punteggio": -9,
+    "motivi": [
+      "+3 rivista specializzata",
+      "-12 parola esclusa: erratum"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "82e6da7650f0170e",
     "titolo": "Psychological Factors and Return to Sport After Primary Anterior Cruciate Ligament Reconstruction: A Systematic Review.",
     "abstract": "CONTEXT: Psychological factors may be associated with return to sport (RTS) after anterior cruciate ligament (ACL) reconstruction, yet findings remain inconsistent across studies. OBJECTIVE: To assess the association between different psychological factors and RTS status after primary ACL reconstruction. DATA SOURCES: MEDLINE and Embase via the Ovid platform, and the Cochrane Central Register of…",
