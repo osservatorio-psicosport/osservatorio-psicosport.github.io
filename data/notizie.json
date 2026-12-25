@@ -1,5 +1,495 @@
 [
   {
+    "id": "0454e39e87200201",
+    "titolo": "Harmonious Passion Moderates the Link Between Obsessive Passion and Psychological Resilience in Adult Swimmers Aged 18-89 Years.",
+    "abstract": "Background/Objectives: Swimming is a lifelong sport, and psychological resilience is a key resource for sustaining it. The dualistic model of passion distinguishes harmonious passion (HP) from obsessive passion (OP), yet the two usually coexist. We examined whether HP moderates the association between OP and resilience, and whether this interplay differs across adulthood. Methods: In a…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239277/",
+    "doi": "10.3390/sports14120542",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: psychological",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "42792ef0b42f2ed1",
+    "titolo": "Psychological Factors and Musculoskeletal Injury History in Young Athletes: An Exploratory Machine Learning Study.",
+    "abstract": "Background and Objectives: Musculoskeletal injuries are a major concern in young athletes and may be linked to psychological factors. This study examined the associations between competitive anxiety, general stress, emotional exhaustion, and retrospectively reported 12-month musculoskeletal injury history in young athletes. Methods: This cross-sectional study included 237 competitive athletes…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238657/",
+    "doi": "10.3390/jfmk11040503",
+    "fonte": "pubmed",
+    "rivista": "Journal of functional morphology and kinesiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "519ed5f72ba354e5",
+    "titolo": "Athletes' Psychological, Physical, and Behavioral Responses Following Mistakes During Competition: A Qualitative Study.",
+    "abstract": "Athletes' responses following mistakes during competition remain insufficiently understood, particularly across psychological, physical, and behavioral domains. This exploratory qualitative study examined athletes' retrospective accounts of memorable mistakes that they perceived as having influenced their subsequent performance. Semi-structured interviews were conducted with eight university…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239313/",
+    "doi": "10.3390/sports14120577",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-13",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "43f475ac21e42b09",
+    "titolo": "Reliability, Measurement Error, and Exploratory Diagnostic Discrimination of the King-Devick Test in Women's Flat-Track Roller Derby and Rugby League: A Four-Season Retrospective Cohort Study.",
+    "abstract": "Background : The King-Devick Test (KDT) is widely used as an adjunct to concussion assessment, yet its measurement properties and diagnostic performance in female athletes from understudied contact sports remain unclear. Purpose : To evaluate the reliability, measurement error, and exploratory diagnostic discrimination of the KDT in women's flat-track roller derby (WFTRD) and women's rugby…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238653/",
+    "doi": "10.3390/jfmk11040499",
+    "fonte": "pubmed",
+    "rivista": "Journal of functional morphology and kinesiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-26",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 4,
+    "motivi": [
+      "+2 parola chiave: concussion",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "8a034c5287c2bda0",
+    "titolo": "Sustaining youth engagement in gymnastics: A multi-level lens on policy, practices, and (mis)alignment within the Swedish Gymnastics Federation",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/10413200.2026.2765216",
+    "doi": "10.1080/10413200.2026.2765216",
+    "fonte": "crossref-jasp",
+    "rivista": "Journal of Applied Sport Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-22",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "abb440dd0ca90e99",
+    "titolo": "Effects of a Light-Based Reactive Training Program on Visuomotor Response Performance in Junior Male Handball Players: A Randomized Controlled Trial.",
+    "abstract": "Background and Objectives: Randomized evidence on light-based reactive training in youth handball is scarce; this study examined its effects in junior male players. Methods: Sixty players aged 12-13 years were randomized (1:1) to an experimental group, which added BlazePodTM-based reactive exercises to conventional training twice weekly from May to September 2026, or to a control group, which…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238689/",
+    "doi": "10.3390/jfmk11040535",
+    "fonte": "pubmed",
+    "rivista": "Journal of functional morphology and kinesiology",
+    "categoria": "studi",
+    "tipoStudio": "rct",
+    "dataPubblicazione": "2026-12-19",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 3,
+    "motivi": [
+      "+2 studio randomizzato controllato (RCT)",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "af351abf995906ec",
+    "titolo": "Bloody Embarrassing: Exploring Barriers to Menstrual Cycle Communication Among Australian Team-Sport Athletes, Coaches, and Support Staff.",
+    "abstract": "This exploratory, descriptive cross-sectional study examined menstrual cycle (MC) communication in elite women's team sports, focusing on three contextual factors: opportunity, environment, and responsibility. National-level female athletes ( n = 69) and coaches, sport science and sports medicine (SSSM) staff ( n = 41) from four sports, recruited through convenience sampling, completed…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239328/",
+    "doi": "10.3390/sports14120592",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-16",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ab15b9c2711f7a73",
+    "titolo": "The Association of Anticipated Affective Valence with Physical Activity Attendance and the Role of Intention",
+    "abstract": "",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103312",
+    "doi": "10.1016/j.psychsport.2026.103312",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "0a624f8d703343a6",
+    "titolo": "AthleteGuard: An Exploratory Evaluation of Machine-Learning-Adaptive Control Charts for Internal Training Load and Wellness Monitoring in Elite Women's Soccer.",
+    "abstract": "Adaptive control charts may identify persistent changes in athlete monitoring, but their value depends on forecasting and calibration. We evaluated AthleteGuard, which is a simulation-trained random forest that uses past residuals to set the smoothing weight of a multivariate exponentially weighted moving average chart. We compared matched adaptive and simpler policies in 22 athletes from two…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239329/",
+    "doi": "10.3390/sports14120593",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-17",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "f6da37ea78731c92",
+    "titolo": "Birth Quartile and Age at Competitive Achievement in Elite Spanish Middle-Distance Orienteering.",
+    "abstract": "The aim of this study was to analyse the Relative Age Effect (RAE) and age at first observed competitive achievement in the middle-distance events of the Spanish Foot Orienteering Championships (CEOM) in the female (F-E) and male (M-E) elite categories over 19 seasons (2005-2023). In this retrospective analysis, we linked 1448 season-ranking records to 383 athletes (137 women and 246 men) and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239304/",
+    "doi": "10.3390/sports14120568",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-07",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "7fc56f137aaf0d19",
+    "titolo": "A Virtual Reality Handball Task for Assessing Psychomotor Performance in Elite Athletes, Healthy Controls, and Rehabilitation Patients: A Pilot Study of Group Differences.",
+    "abstract": "In interceptive sports such as handball, anticipation and reaction speed are critical perceptual-motor skills. Virtual reality (VR) provides controlled environments for investigating motor performance and inhibitory processes. This pilot cross-sectional study examined group differences in a sport-specific VR handball task simulating a goalkeeper's ball-interception scenario with Go/No-Go…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239284/",
+    "doi": "10.3390/sports14120548",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "12285669d972d593",
+    "titolo": "Physical Growth of Young Portuguese Track and Field Athletes: The EXPERT Study.",
+    "abstract": "Adolescents of the same chronological age may differ considerably in biological maturity, with implications for body size, body proportions, body composition, and physical performance. This study examined height growth trajectories in Portuguese youth track and field athletes, estimated key biological growth parameters, and compared findings with previous longitudinal research. Data were drawn…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239279/",
+    "doi": "10.3390/sports14120543",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "000ef6abe09373b8",
+    "titolo": "Associations Between Technical Performance and Match-Specific Unforced Errors in Turkish National Badminton Players Aged 15-17 Years.",
+    "abstract": "This study examined the relationships between standardized technical performance and match-specific unforced errors in national-level badminton players aged 15-17 years, with a focus on patterns observed in male and female players. Twenty national team athletes (10 male and 10 female players) participated. Unforced errors were recorded across 55 official matches from six competitions organized…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239269/",
+    "doi": "10.3390/sports14120533",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-25",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "8a4e96c1954b55d6",
+    "titolo": "Prevalence and use of sports supplements among highly trained Spanish weightlifters.",
+    "abstract": "BACKGROUND: Olympic weightlifting requires high levels of strength and power relative to body mass, making sports nutrition and supplementation important for performance and recovery. However, evidence regarding sports supplement (SS) use in weightlifters remains limited. The aim of this study was to determine the prevalence and patterns of SS use among highly trained Spanish weightlifters…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237544/",
+    "doi": "10.1080/15502783.2026.2781992",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "705239d3eacf3c40",
+    "titolo": "Lower-Limb Power and Leg-Tuck Performance Are Associated With Grenade-Throwing Qualification in Male Cadets: An Explainable Artificial Intelligence Screening Study.",
+    "abstract": "Han, H-P, Huang, T-H, Zheng, C-Z, Lin, H-Y, Ho, W-H, and Chang, N-J. Lower-limb power and leg-tuck performance are associated with grenade-throwing qualification in male cadets: An explainable artificial intelligence screening study. J Strength Cond Res XX(X): 000-000, 2026-Grenade throwing is a critical combat skill in basic military training, yet its key physical correlates remain poorly…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240554/",
+    "doi": "10.1519/jsc.0000000000005791",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-24",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "c1aa2dfcd9be50f5",
+    "titolo": "Percentage-Based Change of Direction Deficit More Directly Measures Change of Direction Ability at the NFL Combine Than Absolute Measures.",
+    "abstract": "Mann, JB, Doyle, BP, Weakley, J, Yentes, JM, Chengavarayan, KP, and Riechman, SE. Percentage-based change of direction deficit more directly measures change of direction ability at the NFL combine than absolute measures. J Strength Cond Res XX(X): 000-000, 2026-Change of direction deficit (CODD) was developed to isolate change of direction (COD) performance from linear sprint ability, though…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240099/",
+    "doi": "10.1519/jsc.0000000000005784",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-24",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "64b4ae0525dbd14c",
+    "titolo": "Transitions in Short-Course Triathlon: A Critical Narrative Review of Physiological, Kinematic, and Neuromuscular Responses, Performance Implications, and Training Strategies.",
+    "abstract": "Triathlon transitions involve not only the change between disciplines but also the effects of preceding exercise on subsequent performance. This critical narrative review examined the swimming-to-cycling (T1) and cycling-to-running (T2) transitions in super-sprint, sprint, and Olympic-distance triathlon, with a focus on physiological, biomechanical, and neuromuscular responses, competitive…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238688/",
+    "doi": "10.3390/jfmk11040534",
+    "fonte": "pubmed",
+    "rivista": "Journal of functional morphology and kinesiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-19",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "27d92e9623117382",
+    "titolo": "Acute Effects of Static and Dynamic Stretching Followed by a Specific Warm-Up on Physical Performance in Adolescent Basketball Players.",
+    "abstract": "(1) Background: The effects of stretching followed by sport-specific activities on physical performance in adolescent basketball players remain unclear. This study examined acute changes in flexibility, vertical jump height, sprint performance, and change-of-direction performance following static and dynamic stretching, before and after a subsequent basketball-specific warm-up. (2) Methods:…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239327/",
+    "doi": "10.3390/sports14120591",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-15",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "9a0490c4abb81c0d",
+    "titolo": "Early Physical Abilities and Adult Competitive Level in Basketball: A Position-Specific Prospective Cohort Study.",
+    "abstract": "The long-term validity of position-specific physical profiling in basketball is largely untested. This prospective cohort study examined whether physical abilities measured in elite youth players are associated with the competitive level reached in adulthood (adult performance level, APL). Fifty-six players from Serbian youth national teams (26 guards, 20 forwards, 10 centers) completed 22 motor…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239309/",
+    "doi": "10.3390/sports14120573",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-10",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "28647815fff9d8e0",
+    "titolo": "Match-Day Physical Performance and Recovery Across Estimated Menstrual Cycle Phases in Elite Women's Football: A Full-Season Observational Study.",
+    "abstract": "Evidence on menstrual cycle (MC) phase and match performance in elite women's football is limited. Studies of official match running have modeled between-player differences only. Twenty-two naturally menstruating players were monitored across 26 Serie A matches (2022-2023; 260 observations). MC phases (menstrual, MP; follicular, FP; ovulatory, OP; luteal, LP) were estimated by calendar-based…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239302/",
+    "doi": "10.3390/sports14120566",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-04",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "0ca0b4760c7df820",
+    "titolo": "Special-Exercise Strength Measures for Exploratory Cross-Sectional Estimation of Training Total in High-Performance Weightlifters.",
+    "abstract": "Special exercises are routinely used during weightlifting preparation when recent maximal snatch and clean-and-jerk performances are unavailable or deliberately not tested. This study developed and internally assessed an exploratory cross-sectional model for estimating a training total from special-exercise strength measures while accounting for sex and body mass. Retrospective records from 27…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239296/",
+    "doi": "10.3390/sports14120560",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-02",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "62949536b1dfd622",
+    "titolo": "Beat the Clock: Race-Component Profiles Associated with Breaking the Sub-60 min Barrier in Male PRO HYROX.",
+    "abstract": "Background: Hyrox is growing in popularity worldwide; however, the race-component profiles distinguishing ≤60:00 min performances remain to be fully characterized. We aimed to assess the association between race component times and finishing in ≤60:00 min in the HYROX Men's PRO category. Methods: We performed a retrospective observational study examining data available on the official HYROX…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239288/",
+    "doi": "10.3390/sports14120552",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "d1c4130252a16280",
+    "titolo": "Determination of Rowing Ergometer Power and Endurance Capacity in Rowers of Different Training Levels.",
+    "abstract": "Rowing is a sport where both endurance and power components play an important role. The aim of our study was to analyze the first (VTh1) and second (VTh2) ventilatory thresholds, critical power (CP) and endurance capacity, as well as to estimate 1500 m performance in elite male rowers. Forty-three international-level trained male rowers (U19, U23 and elite) with different age groups performed an…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43239285/",
+    "doi": "10.3390/sports14120549",
+    "fonte": "pubmed",
+    "rivista": "Sports (Basel, Switzerland)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "373130606f4eecd1",
+    "titolo": "Acute Cardiovascular, Handgrip-Strength, and Perceptual Responses to a Grappling-Based Operational Restraint Simulation in Tactical Law Enforcement Trainees: A Pilot Study.",
+    "abstract": "Background: Physical control of a resistant person imposes substantial cardiovascular and upper-limb demands, yet integrated evidence from grappling-based law-enforcement restraint tasks is limited. This pilot study characterized acute responses and explored associations with physical fitness. Methods: Thirty male tactical law enforcement trainees formed 15 two-person patrols. Physical fitness…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43238644/",
+    "doi": "10.3390/jfmk11040490",
+    "fonte": "pubmed",
+    "rivista": "Journal of functional morphology and kinesiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-23",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "a6fc740b3d29ea63",
+    "titolo": "Hope: From Theory to Practice - Frontiers",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNai1kSDJwT3MxSzM0S01KWm43NWRwN1dYYXBNUUZFUm4xYndHUVJjLS1MeC1WRkNubDc3X3g5TWNiSVFjbkU5SUZuZDN1ZkNxaHNpV29UMW5KQ0lVcFlLbm5TVTUtRTVfdDFreVB6T3N6S0h1RlYxc3h0VlMxR1BtcjRBVUtuSy1Ka0xmVTZ2TGlkdw?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Frontiers",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-24",
+    "dataScoperta": "2026-12-25",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "080ce793277b2e7c",
     "titolo": "Exercise as Training Under Interoceptive Uncertainty: A Candidate Pathway to Stress Resilience",
     "abstract": "",
