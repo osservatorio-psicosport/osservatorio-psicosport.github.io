@@ -1,5 +1,26 @@
 [
   {
+    "id": "7350a863aa742696",
+    "titolo": "High-risk movements leading to ankle sprains in contact team sports: a meta-analysis.",
+    "abstract": "Ankle sprains are among the most frequent injuries in contact team sports, yet the movements during which they occur have not been synthesized. This systematic review and meta-analysis (PROSPERO: CRD420260644291) summarized injury mechanisms and movement patterns of ankle sprains in video-analysis studies. PubMed, Web of Science, SPOLIT, and Google Scholar were searched until May 2026. Risk of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241766/",
+    "doi": "10.1055/a-3039-6126",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-12-25",
+    "dataScoperta": "2026-12-26",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
     "id": "0454e39e87200201",
     "titolo": "Harmonious Passion Moderates the Link Between Obsessive Passion and Psychological Resilience in Adult Swimmers Aged 18-89 Years.",
     "abstract": "Background/Objectives: Swimming is a lifelong sport, and psychological resilience is a key resource for sustaining it. The dualistic model of passion distinguishes harmonious passion (HP) from obsessive passion (OP), yet the two usually coexist. We examined whether HP moderates the association between OP and resilience, and whether this interplay differs across adulthood. Methods: In a…",
