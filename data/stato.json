@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-26T11:26:28.474Z",
-  "dataRaccolta": "2026-12-26",
-  "totaleNotizie": 480,
-  "notizieValide": 249,
-  "notizieScartate": 231,
-  "nuoveAggiunte": 1,
+  "ultimoAggiornamento": "2026-12-27T11:34:56.696Z",
+  "dataRaccolta": "2026-12-27",
+  "totaleNotizie": 483,
+  "notizieValide": 251,
+  "notizieScartate": 232,
+  "nuoveAggiunte": 3,
   "archiviate": 0,
   "fonti": [
     {
@@ -12,7 +12,7 @@
       "nome": "Psychology of Sport and Exercise",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 14,
+      "trovate": 13,
       "errore": null
     },
     {
@@ -28,7 +28,7 @@
       "nome": "Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 3,
+      "trovate": 2,
       "errore": null
     },
     {
@@ -44,7 +44,7 @@
       "nome": "International Journal of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 22,
+      "trovate": 18,
       "errore": null
     },
     {
@@ -68,7 +68,7 @@
       "nome": "International Review of Sport and Exercise Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 1,
+      "trovate": 2,
       "errore": null
     },
     {
