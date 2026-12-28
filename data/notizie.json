@@ -1,5 +1,46 @@
 [
   {
+    "id": "de4cdf445eb6c5ba",
+    "titolo": "Sex Differences in Adolescents' Psychological Responses to Sport-Related Concussion and Their Association With Time to Medical Clearance to Return To Sport.",
+    "abstract": "OBJECTIVE: The aim of this study was to examine sex differences in adolescents' psychological responses to sport-related concussion (SRC) and their associations with time to medical clearance to return to sport (RTS). SETTING: Fourteen high-concussion-risk sports across Canada. PARTICIPANTS: The study included 576 athletes aged 10-18 years (M age = 15.93 years, SD = 1.41; 46.7% female) with SRC…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244167/",
+    "doi": "10.1097/htr.0000000000001246",
+    "fonte": "pubmed",
+    "rivista": "The Journal of head trauma rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-28",
+    "dataScoperta": "2026-12-28",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: concussion",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "4811adc5f0508b6a",
+    "titolo": "Sport motivation and skill learning in university elective courses: sport education model versus traditional instruction - Frontiers",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kb0pxUmgwdC1CRUp1bW9qd2h3VkUtOUlRcC1BQnBUM2lRNldCdEVSN0hFX2REWGxOV1NmN2FjQXVfVmpMS3FPa3ZBdHh1bkk5R3hJZDZnOHpjcmN5RWpFcW9DOHpiWWh2Sl9SbFNVb1k?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "Frontiers",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-28",
+    "dataScoperta": "2026-12-28",
+    "punteggio": 2,
+    "motivi": [
+      "+2 parola chiave: motivation"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "1556998baec2459b",
     "titolo": "Team norms and sport-related concussions: a scoping review of definition, conceptualization, and measurement",
     "abstract": "",
