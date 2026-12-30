@@ -1,5 +1,409 @@
 [
   {
+    "id": "820ca8f9e09c71d8",
+    "titolo": "Effects of whey protein compared with other protein sources on body composition in physically active adults: a systematic review and meta-analysis.",
+    "abstract": "BACKGROUND: Among protein sources, whey protein (WP) is well-known to boost athletes' performance and recovery. However, its effects compared with other protein types remain controversial. Therefore, the present systematic review and meta-analysis were designed to compare the effects of WP with other protein sources on body composition in physically active adults. METHODS: Three major electronic…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251711/",
+    "doi": "10.1080/15502783.2026.2780120",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "meta-analisi",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 meta-analisi",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "9f5e628155b577e6",
+    "titolo": "Diagnostic performance of specific ECG patterns for conditions associated with sudden cardiac death in young athletes: a systematic review.",
+    "abstract": "OBJECTIVE: To systematically review the diagnostic performance of specific ECG patterns in young athletes for detecting cardiovascular conditions associated with sudden cardiac arrest/death (SCA/D). DESIGN: Systematic review. DATA SOURCES: MEDLINE, EMBASE, CINAHL, Scopus and Web of Science through 14 June 2025. ELIGIBILITY CRITERIA: Original research studies inclusive of young athletes (12-<35…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254409/",
+    "doi": "10.1136/bjsports-2026-112620",
+    "fonte": "pubmed",
+    "rivista": "British journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "3df3966f44045fe4",
+    "titolo": "Machine learning-based sports talent identification models: A scoping review.",
+    "abstract": "Scientific talent identification constitutes the foundation and safeguard for athlete development, and the integration of machine-learning techniques offers unprecedented opportunities for discovering elite sporting potential. However, current research on machine-learning-based talent identification remains at an early stage and lacks systematic understanding. Adopting a scoping-review…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251521/",
+    "doi": "10.1080/02640414.2026.2785124",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports sciences",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-28",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f0c8279ee90f4530",
+    "titolo": "Surgical Management of Anterior Shoulder Instability in Contact and Collision Athletes: A Scoping Review of Procedure Selection, Clinical Outcomes, and Return to Sport.",
+    "abstract": "BACKGROUND: The surgical treatment of anterior shoulder instability in contact and collision athletes spans soft tissue repair, humeral-sided augmentation, open capsular procedures, and coracoid transfer. Sport exposure, bone loss, lesion tracking, and return-to-sport definitions vary substantially across studies. PURPOSE: To map athlete-specific clinical evidence on operative procedure…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255817/",
+    "doi": "10.1177/23259671261497129",
+    "fonte": "pubmed",
+    "rivista": "Orthopaedic journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-11-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "725203cd4de5154c",
+    "titolo": "Instruction-based and evaluation-based learning in high-performance sport",
+    "abstract": "Expert sporting performance critically depends on effective strategy choices. In practice, such choices typically rely on instruction-based teaching, which, while sometimes effective, may limit exploration and bias athletes toward suboptimal strategies. Inspired by the reinforcement learning (RL) framework, we asked whether high-performance athletes learn strategy choices more effectively…",
+    "url": "https://doi.org/10.1016/j.psychsport.2026.103310",
+    "doi": "10.1016/j.psychsport.2026.103310",
+    "fonte": "crossref-pse",
+    "rivista": "Psychology of Sport and Exercise",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 4,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": [
+      {
+        "fonte": "pubmed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43254141/"
+      }
+    ]
+  },
+  {
+    "id": "9770a547965a557b",
+    "titolo": "Perception regarding the use of ergogenic supplements among the Italian rowing olympic team: a questionnaire-based study.",
+    "abstract": "PURPOSE: A cross-sectional survey aimed to characterize ergogenic supplement use and perceived psychophysical status among elite Italian rowers during the pre-Olympic preparation for the Paris Olympic Games. METHODS: A survey involving 34 rowers assessed ergogenic supplement use, including type, frequency, perceived benefits, and sources of advice. The DALDA questionnaire evaluated well-being…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254388/",
+    "doi": "10.1080/15502783.2026.2753343",
+    "fonte": "pubmed",
+    "rivista": "Journal of the International Society of Sports Nutrition",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-31",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 3,
+    "motivi": [
+      "+2 parola chiave: well-being",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "9164bc784cbc0730",
+    "titolo": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
+    "abstract": "PURPOSE: This work aimed to synthesize and interpret the main training characteristics of world-class athletes in Olympic endurance sports by identifying shared principles, meaningful sport-specific distinctions, and key areas of uncertainty, and to provide a cross-disciplinary overview to inform coaches, athletes, governing bodies, athlete-development pathways, and future research directions at…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
+    "doi": "10.1123/ijspp.2026-0353",
+    "fonte": "pubmed",
+    "rivista": "International journal of sports physiology and performance",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "47d6ee2c983f5984",
+    "titolo": "Navigating nutrition knowledge and dietary decision-making among recreational athletes and coaches: Perspectives on protein, pork and dietary fats.",
+    "abstract": "BACKGROUND: Dietary protein plays an important role in athletic performance, recovery, and metabolic health, yet factors beyond nutritional composition alone influence the inclusion of specific protein sources in athletes' diets. Pork is a nutrient-dense source of complete protein and essential micronutrients, but cultural beliefs, perceptions of healthfulness, digestibility, and access to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252282/",
+    "doi": "10.17159/2078-516x/2026/v38i1a27257",
+    "fonte": "pubmed",
+    "rivista": "South African journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "0d34eade7d750e4e",
+    "titolo": "Returning to world-class performance: lessons from the Milano Cortina 2026 Winter Olympic Games.",
+    "abstract": "Returning injured or burned-out elite athletes to training and competition requires an integrated, athlete-centered approach that combines adapted training, rehabilitation, recovery, and sports medicine. This paper presents successful return-to-competition cases and discusses criteria-based progression, technologies and organizational requirements that facilitate athletes' successful return to…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251946/",
+    "doi": "10.3389/fspor.2026.1980979",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "ecf0231150df8811",
+    "titolo": "Characterization of Right Atrial Remodeling and Strain in Olympic Athletes by Two-Dimensional Speckle Tracking Echocardiography.",
+    "abstract": "AIMS: Right atrial (RA) remodeling in athletes has received limited attention compared to left heart adaptations. This study aimed to characterize RA remodeling and described right atrial strain values in a large cohort of Olympic athletes, exploring the relationship between RA morphology, atrial deformation, and the overall degree of cardiac remodeling. METHODS AND RESULTS: A total of 651…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251518/",
+    "doi": "10.1111/echo.70714",
+    "fonte": "pubmed",
+    "rivista": "Echocardiography (Mount Kisco, N.Y.)",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2027-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b593c814722d06e5",
+    "titolo": "Comparing the 2017 and 2025 International Criteria for ECG interpretation in athletes: performance in 32 134 young individuals.",
+    "abstract": "OBJECTIVE: To compare the 2017 (IC17) and 2025 (IC25) International Criteria for ECG interpretation in athletes in a large cohort of young individuals using custom ECG interpretation software and expert clinician overread. METHODS: 32 134 ECGs from active young individuals including competitive athletes, age 12 to <35 years, were analysed using Cardea 20/20 (Cardiac Insight Inc.) ECG…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254408/",
+    "doi": "10.1136/bjsports-2026-112986",
+    "fonte": "pubmed",
+    "rivista": "British journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "0c990c6e8c0b3bff",
+    "titolo": "Anterior cruciate ligament injury in alpine skiing: Current concepts.",
+    "abstract": "Alpine skiing is a globally popular winter sport that carries a well-documented and substantial risk of serious injuries. Among these, anterior cruciate ligament (ACL) rupture accounts for the greatest time loss of any injury in elite alpine skiers and generates long-term physical, economic, and quality-of-life consequences for affected individuals. The true burden of ACL injury remains…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253821/",
+    "doi": "10.1016/j.jisako.2026.101274",
+    "fonte": "pubmed",
+    "rivista": "Journal of ISAKOS : joint disorders & orthopaedic sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b5bc7867fa50a42d",
+    "titolo": "Special considerations for the female athlete during menopause.",
+    "abstract": "PURPOSE OF REVIEW: There are an increasing number of women participating in sport throughout middle age but few resources that explain how to advise them during the menopause transition. This review provides an overview of performance changes, impacts on training, and clinical considerations for the menopausal athlete. RECENT FINDINGS: Research finds that aerobic capacity appears preserved…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252838/",
+    "doi": "10.1097/gco.0000000000001179",
+    "fonte": "pubmed",
+    "rivista": "Current opinion in obstetrics & gynecology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "afb4a8e8e4794183",
+    "titolo": "Global Practices in the Management of Partial ACL Tears: A Follow-up Survey of International Surgeons.",
+    "abstract": "BACKGROUND: Partial anterior cruciate ligament (ACL) tears are increasingly recognized, but management is complex. A prior survey of international expert surgeons from the ACL Study Group (ACLSG) found most favored nonoperative management of a case of a partial ACL injury with return to sport after 3 months and passing functional assessment. PURPOSE: To present the results of a follow-up survey…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255840/",
+    "doi": "10.1177/23259671261470950",
+    "fonte": "pubmed",
+    "rivista": "Orthopaedic journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "dd4a699cd672b72c",
+    "titolo": "Impact of Probiotic Supplementation on Gut Microbiota, Physical Fitness and Upper Respiratory Tract Infections in Competitive Swimmers: A Randomized Trial.",
+    "abstract": "Elite swimmers are frequently exposed to high training loads and environmental stressors, such as chlorinated pool air, which may influence susceptibility to upper respiratory tract infections (URTIs) and negatively affect gut microbiota composition. This study explored the effects of single-strain probiotic supplementation on gut microbiota composition, self-reported URTI occurrence, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255247/",
+    "doi": "10.1002/ejsc.70305",
+    "fonte": "pubmed",
+    "rivista": "European journal of sport science",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2027-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "dfcb798f77110948",
+    "titolo": "Individualized strength training based on the force-velocity profile for improving jump performance in adolescent basketball players.",
+    "abstract": "The primary aim of this study was to investigate the effectiveness of individualized training (IT) based on the force-velocity (FV) profile with a follow-up period on FV variables, jump, and sprint performance in adolescent basketball players. Thirty-five national-level basketball players (age: 16 ± 1 years) performed either an eight-week IT or balanced training (BT), both with an eight-week BT…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251504/",
+    "doi": "10.1080/02640414.2026.2782228",
+    "fonte": "pubmed",
+    "rivista": "Journal of sports sciences",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-28",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "1cd7e5b9dff13cdf",
+    "titolo": "Sports Dentistry in High-Performance Sport: Reflections from the First South African Sports Dentistry Conference.",
+    "abstract": "The South African Sports Dentistry Association convened the inaugural South African Sports Dentistry Conference. It was held at the Stellenbosch Academy of Sport on 5 December 2025 and provided a multidisciplinary forum to examine the role of Oral health in sport. The conference drew 47 delegates and brought together dental professionals, sports physicians, sporting organisations, industry…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252206/",
+    "doi": "10.17159/2078-516x/2026/v38i1a27573",
+    "fonte": "pubmed",
+    "rivista": "South African journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "b921c9dcc2e6f78e",
+    "titolo": "Health-related quality of life of long-distance runners in the Mpumalanga Province, South Africa.",
+    "abstract": "BACKGROUND: Long-distance running is a popular sport associated with many benefits, including a reduced risk of cardiovascular disease and improved quality of life. Positive physical, mental, emotional, and overall health benefits have been reported among individuals who participate in long-distance running. Most studies investigated the different aspects of health-related quality of life…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252204/",
+    "doi": "10.17159/2078-516x/2026/v38i1a26539",
+    "fonte": "pubmed",
+    "rivista": "South African journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "486337654cb171ad",
+    "titolo": "Readiness decay and re-warm-up across competition intervals: a mechanism-based time-course framework.",
+    "abstract": "Warm-up benefits are transient, yet competition and training impose passive intervals from 10 min to over an hour: the transition to the start, half-time, bench time for substitutes, multibout days, and rest between exercises. Earlier syntheses were confined to single sports or did not time each benefit. This narrative review places the decay of each mechanism on one conceptual time axis, and…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251953/",
+    "doi": "10.3389/fphys.2026.1996900",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "bee08f7dd55693eb",
+    "titolo": "«Comunicare per fare squadra – La comunicazione nello sport della vela»: la I-Zona investe nella Comunicazione - Liguriasport",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQekN3cTlJTDVONUQ3UHJ2TkRqZFRTdjFxUEN3M0c1MjU2TXBtOEJoaC1KM25lcFdSU2tnR3M2akhtZWRoSzdMRkN4XzVVSmdlajhkOVY2Zlp0MGY1VTh5RkF6SjJKRldwZ1g4NUhMTTh0Y2xHSGZmdU9Wcy0xOWdleFZjdjJJNmlYRnJKSkxVVHdkSFBhcEtHV1pOTS1RdXF5ZkMtOGo1WEhIdFB5N1pSM2Z2dGtCLXhmT2NCVzFBZEFJNi1QaEFPUC1rbG1SeTRPYnhvMTY1VFYzbFN3WXdv?oc=5",
+    "doi": null,
+    "fonte": "gnews-it",
+    "rivista": "Liguriasport",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2026-12-30",
+    "punteggio": 0,
+    "motivi": [],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "e85726970ba44cc9",
     "titolo": "Acceptance, mindfulness, and psychological flexibility in elite sport: a systematic review and integrated conceptual framework for contemporary performance psychology interventions.",
     "abstract": "BACKGROUND: Psychological functioning is increasingly recognized as a critical determinant of performance, resilience, recovery, and long-term well-being in elite sport. Over the past decade, sport psychology has shifted from symptom-control approaches toward third-wave cognitive-behavioral interventions emphasizing mindfulness, acceptance, and psychological flexibility. PURPOSE: This systematic…",
