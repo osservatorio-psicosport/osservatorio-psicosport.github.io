@@ -1,5 +1,66 @@
 [
   {
+    "id": "e0951ea18ce0a3d4",
+    "titolo": "It’s all fun and games, or is it? A scoping review of the use of humour in sport contexts",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2780663",
+    "doi": "10.1080/1612197x.2026.2780663",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-31",
+    "punteggio": 6,
+    "motivi": [
+      "+3 revisione sistematica",
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "fb435f150b922e3b",
+    "titolo": "Sport Psychology and High Performance Athletes (2024) - IMDb",
+    "abstract": "",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMEZsX0t4U0dOTDF0NXZfaUVGQ0FRQzBfRUJmMW8zRWxJZUFGcEttM1hkNV9JbEF0T1NNV3JPOXYyNFdKUDIxTTlYR0g2V0Q4UFpFNkhxcDNTS1ROOFBYbWJKU0xXbUk2OWhra29iX3MtQ1pYdUcza2pnWENUejNkT1ZB?oc=5",
+    "doi": null,
+    "fonte": "gnews-en",
+    "rivista": "IMDb",
+    "categoria": "divulgazione",
+    "tipoStudio": null,
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2026-12-31",
+    "punteggio": 4,
+    "motivi": [
+      "+3 parola chiave: sport psychology",
+      "+1 parola chiave: athlete"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "269d970c8978e7bf",
+    "titolo": "Cross-Attention Guided Transformer-BiLSTM Framework for Intelligent Training Load Regulation and Personalized Recommendation in Adolescent Volleyball.",
+    "abstract": "Smart training load monitoring and personalized recommendations are becoming key factors in enhancing athletic performance and mitigating fatigue and injury risk for young volleyball athletes. Traditional training recommendation approaches are mostly based on either physiological indicators or single-modal sensor data, which have limited capacity to adapt to the complex interactions among…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43257308/",
+    "doi": "10.3791/74391",
+    "fonte": "pubmed",
+    "rivista": "Journal of visualized experiments : JoVE",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-22",
+    "dataScoperta": "2026-12-31",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
     "id": "820ca8f9e09c71d8",
     "titolo": "Effects of whey protein compared with other protein sources on body composition in physically active adults: a systematic review and meta-analysis.",
     "abstract": "BACKGROUND: Among protein sources, whey protein (WP) is well-known to boost athletes' performance and recovery. However, its effects compared with other protein types remain controversial. Therefore, the present systematic review and meta-analysis were designed to compare the effects of WP with other protein sources on body composition in physically active adults. METHODS: Three major electronic…",

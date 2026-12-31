@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-30T12:32:34.587Z",
-  "dataRaccolta": "2026-12-30",
-  "totaleNotizie": 532,
-  "notizieValide": 272,
+  "ultimoAggiornamento": "2026-12-31T12:52:23.288Z",
+  "dataRaccolta": "2026-12-31",
+  "totaleNotizie": 535,
+  "notizieValide": 275,
   "notizieScartate": 260,
-  "nuoveAggiunte": 20,
+  "nuoveAggiunte": 3,
   "archiviate": 0,
   "fonti": [
     {
@@ -92,7 +92,7 @@
       "nome": "Google News (Italiano)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 3,
+      "trovate": 2,
       "errore": null
     },
     {
