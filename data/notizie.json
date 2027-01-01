@@ -1,5 +1,368 @@
 [
   {
+    "id": "ccf99d92377c2a6e",
+    "titolo": "Team identification and prosocial behavior among Chinese university student-athletes: the roles of psychological resilience and perceived motivational climate.",
+    "abstract": "PURPOSE: This study examined associations between team identification and an aggregate score from the Prosocial and Antisocial Behavior in Sport Scale (PABSS) representing a broad constructive behavioral orientation among Chinese university student-athletes. Psychological resilience was examined as an indirect pathway, and task- and ego-involving climates were examined as moderators of the…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259916/",
+    "doi": "10.3389/fpsyg.2026.1847680",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 6,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "f9a841d52a0115d1",
+    "titolo": "Prophylactic knee bracing for primary injury prevention in sports: Biomechanical support but inconsistent clinical evidence-A systematic review.",
+    "abstract": "PURPOSE: Knee injuries, particularly anterior cruciate ligament (ACL) and medial collateral ligament (MCL) injuries, are common in pivoting sports and cause long-term impairment. Prophylactic knee braces aim to reduce first-time injury risk, but their effectiveness remains controversial. This review evaluated whether prophylactic bracing reduces primary knee ligament injury risk in uninjured…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261546/",
+    "doi": "10.1002/jeo2.71043",
+    "fonte": "pubmed",
+    "rivista": "Journal of experimental orthopaedics",
+    "categoria": "studi",
+    "tipoStudio": "revisione",
+    "dataPubblicazione": "2027-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 5,
+    "motivi": [
+      "+1 parola chiave: injury",
+      "+3 revisione sistematica",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b6d660189e9b978c",
+    "titolo": "Controlling coach behaviors and competitive trait anxiety in taekwondo athletes: the serial mediating roles of psychological need thwarting and fear of failure.",
+    "abstract": "OBJECTIVE: According to basic psychological need theory, controlling coach behaviors impair athletes' psychological functioning by thwarting their basic psychological needs. However, the psychological process through which psychological need thwarting is linked to competitive trait anxiety still lacks a clear theoretical explanation. Incorporating the appraisal process of…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259975/",
+    "doi": "10.3389/fpsyg.2026.2052468",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 5,
+    "motivi": [
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "5af2e7cd6cd15324",
+    "titolo": "Barriers to Implementing Anterior Cruciate Ligament Injury Prevention/Neuromuscular Training Programs: A Survey Study of Youth Soccer Coaches.",
+    "abstract": "BACKGROUND: Injury prevention programs have been shown to be successful in decreasing the rate of anterior cruciate ligament (ACL) injuries. The challenge for these programs lies in successful implementation and compliance. Two injury prevention/neuromuscular training (NMT) programs, FIFA 11+ and NMT core, agility, and plyometrics (CAP), were evaluated. The primary aim was to identify barriers…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261079/",
+    "doi": "10.1016/j.jposna.2026.100486",
+    "fonte": "pubmed",
+    "rivista": "Journal of the Pediatric Orthopaedic Society of North America",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2027-02-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 3,
+    "motivi": [
+      "+1 parola chiave: coach",
+      "+1 parola chiave: injury",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "b6db039668c254b6",
+    "titolo": "Effects of small-sided games on tactical decision-making in female university soccer players",
+    "abstract": "",
+    "url": "https://doi.org/10.1080/1612197x.2026.2757846",
+    "doi": "10.1080/1612197x.2026.2757846",
+    "fonte": "crossref-ijsep",
+    "rivista": "International Journal of Sport and Exercise Psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-31",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 3,
+    "motivi": [
+      "+3 rivista specializzata"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "fb1aeb4b2b940c54",
+    "titolo": "Suffering in silence? Understanding saddle-related health problems in female competitive cycling: developing the SADDLE framework.",
+    "abstract": "OBJECTIVE: To determine the prevalence and impact of saddle-related health problems among competitive female cyclists and explore athletes' experiences of symptom recognition, disclosure, help-seeking and management. METHODS: A sequential mixed-methods study was conducted. Phase one comprised a cross-sectional 21-item survey of 156 female competitive cyclists examining saddle-related health…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263616/",
+    "doi": "10.1136/bjsports-2026-112776",
+    "fonte": "pubmed",
+    "rivista": "British journal of sports medicine",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-31",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "6064991c79a15165",
+    "titolo": "Between 2000 and 2022, National Football League Combine Athletes Became Taller, Leaner, and Faster.",
+    "abstract": "PURPOSE: To examine changes in the National Football League (NFL) Combine player body composition and performance between 2000 and 2022. METHODS: NFL Combine data from 2000 to 2022 was obtained through an open-records internet search. NFL Combine height, weight, and performance data was collected on all players with available records over this time period. The final dataset had information on…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263969/",
+    "doi": "10.1002/ars2.70185",
+    "fonte": "pubmed",
+    "rivista": "Arthroscopy, sports medicine, and rehabilitation",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-30",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "26b7dabc84c4541b",
+    "titolo": "Training Efficiency Index Is Associated With Changes in Submaximal Heart Rate Over Preseason Training in Professional Rugby League Athletes.",
+    "abstract": "Fary, T, Duthie, G, Campbell, P, Jennings, J, Ballard, D, Speranza, M, and Johnston, RD. Training efficiency index is associated with changes in submaximal heart rate over preseason training in professional rugby league athletes. J Strength Cond Res XX(X): 000-000, 2026-Training Efficiency Index (TEI) is an integrated method that expresses the relationship between external and internal training…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262578/",
+    "doi": "10.1519/jsc.0000000000005751",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-29",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "30ff5e69d8ac262a",
+    "titolo": "Japanese Versions of the Low Energy Availability in Males Questionnaire and Low Energy Availability in Females Questionnaire: Translation, Cultural Adaptation, Reliability, and Validity in Japanese Athletes.",
+    "abstract": "BACKGROUND: The Low Energy Availability in Males Questionnaire (LEAM-Q) and Low Energy Availability in Females Questionnaire (LEAF-Q) are used to assess symptoms and risk related to low energy availability (LEA). This study aimed to develop Japanese versions of the LEAM-Q and LEAF-Q and evaluate their reliability and validity. METHODS: Japanese versions were developed through forward…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261548/",
+    "doi": "10.7759/cureus.120510",
+    "fonte": "pubmed",
+    "rivista": "Cureus",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-11-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "2056323f728570b7",
+    "titolo": "Who does the evaluative work? Evaluative judgement as a learning outcome in digital sport training.",
+    "abstract": "Digital technologies are moving beyond measuring sports performance to evaluating its quality and recommending action. Learning to perform a task and learning to judge performance quality are related but distinct learning outcomes. Improvements in one do not necessarily indicate improvements in the other. Drawing on research in motor learning, educational assessment, and coaching pedagogy, this…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264248/",
+    "doi": "10.3389/fspor.2026.2076735",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: coach",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "23f8cb85a825044e",
+    "titolo": "Science and technology support for athletic performance during the Beijing 2022 winter olympic cycle: a descriptive analysis of China's National Key R&D Program.",
+    "abstract": "Elite sport relies on integrated sport-science support systems, but few studies have examined how national-level science and technology (S&T) programs are organized to support Olympic performance. This descriptive study documents the structure and strategic priorities of China's National Key R&D Program \"Science and Technology Winter Olympic\" special programme, which funded 61 approved projects…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264235/",
+    "doi": "10.3389/fspor.2026.1972060",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3001569c3d41a509",
+    "titolo": "Asymmetry-targeted unilateral plyometric training: effects on interlimb muscle-activation timing, reactive strength, and kicking performance in university Taekwondo athletes.",
+    "abstract": "BACKGROUND: Interlimb reactive strength asymmetry may influence Taekwondo kicking performance, yet the benefits of preferentially training the lower-performing limb under matched training volumes remain unclear. This study examined the effects of asymmetry-targeted unilateral plyometric training (ATUP) on reactive strength, interlimb muscle-activation timing, and roundhouse-kicking performance.…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43264018/",
+    "doi": "10.3389/fphys.2026.2044724",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in physiology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "5d580ddc90d6f717",
+    "titolo": "Child health safeguarding in Olympic high-performance sports: a qualitative study of young figure skaters' personal experiences.",
+    "abstract": "INTRODUCTION: Although the participation of children in high-performance sports is increasing, knowledge is limited on child protection in these settings. This study aimed to examine personal experiences of child health safeguarding in figure skating, an Olympic high-performance sport with competitive athletes on all continents. Figure skaters typically enter the high-performance context in…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261224/",
+    "doi": "10.1136/bmjph-2026-005464",
+    "fonte": "pubmed",
+    "rivista": "BMJ public health",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "59ffbb8754391ec6",
+    "titolo": "Configurational pathways to human capital value realization: an NCA-fsQCA analysis of achievement, digital attention and institutional capital in China's elite sport system.",
+    "abstract": "Global digital transformation is reshaping athlete career development and human capital value realization, yet state-funded \"whole-nation\" sport systems face a persistent \"high performance, low value\" paradox in which recognized athletic achievement is not reliably converted into market or institutional reward. This study integrates Necessary Condition Analysis (NCA) and fuzzy-set Qualitative…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260333/",
+    "doi": "10.3389/fpsyg.2026.1909761",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "486198e34c486248",
+    "titolo": "Prescribed relative loads influence performance and acute responses during a 5-min clean and jerk \"As Much Load as Possible\" workout in trained CrossFit athletes.",
+    "abstract": "INTRODUCTION: \"As Much Load as Possible\" (AMLAP) is a CrossFit® format in which athletes freely select the barbell load within a fixed time cap to maximize total accumulated load. This study examined the acute performance, physiological, and neuromuscular responses to different relative loads during a 5-min clean and jerk (CJ) AMLAP workout. METHODS: Thirty CrossFit® athletes (men and women)…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260225/",
+    "doi": "10.3389/fspor.2026.2019054",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in sports and active living",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "3a86c983d24f90ae",
+    "titolo": "Mindful parenting and adolescent athletes' social-emotional competence: an actor-partner interdependence model of maternal and paternal effects via parenting behavior.",
+    "abstract": "BACKGROUND: Family systems provide a vital developmental context for adolescent athletes navigating competitive sport and psychosocial maturation. However, prior research has relied largely on single-parent frameworks, overlooking both the parenting behaviors that may link mindful parenting to adolescent social-emotional competence (SEC) and co-parental interplay. This study aimed to examine how…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43260143/",
+    "doi": "10.3389/fpsyg.2026.1898742",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "4d25bf3cde7bda6e",
+    "titolo": "Combined galvanic vestibular stimulation and virtual reality for vestibular rehabilitation: a pilot and feasibility study.",
+    "abstract": "BACKGROUND: Vestibular dysfunction significantly impairs balance, spatial orientation, and quality of life. Although vestibular rehabilitation therapy (VRT) remains the standard of care, its effectiveness may be influenced by patient adherence, engagement, and individual treatment response. Emerging approaches such as galvanic vestibular stimulation (GVS) and virtual reality (VR) have…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43263122/",
+    "doi": "10.1055/s-0046-1829364",
+    "fonte": "pubmed",
+    "rivista": "Arquivos de neuro-psiquiatria",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2027-01-01",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "a1e25a8dd347bf7d",
+    "titolo": "Principal Component Analysis of Countermovement Jump Force-Time Characteristics in Elite Weightlifters.",
+    "abstract": "Kipp, K, Flores, FJ, Mundy, P, McMahon, JJ, and Soriano, MA. Principal component analysis of countermovement jump force-time characteristics in elite weightlifters. J Strength Cond Res XX(X): 000-000, 2026-Countermovement jump (CMJ) assessments are widely used in strength and conditioning, but relationships between multidimensional CMJ force-time characteristics and weightlifting performance…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43261944/",
+    "doi": "10.1519/jsc.0000000000005795",
+    "fonte": "pubmed",
+    "rivista": "Journal of strength and conditioning research",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-12-31",
+    "dataScoperta": "2027-01-01",
+    "punteggio": 1,
+    "motivi": [
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "e0951ea18ce0a3d4",
     "titolo": "It’s all fun and games, or is it? A scoping review of the use of humour in sport contexts",
     "abstract": "",

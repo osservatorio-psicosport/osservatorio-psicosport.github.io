@@ -1,10 +1,10 @@
 {
-  "ultimoAggiornamento": "2026-12-31T12:52:23.288Z",
-  "dataRaccolta": "2026-12-31",
-  "totaleNotizie": 535,
-  "notizieValide": 275,
-  "notizieScartate": 260,
-  "nuoveAggiunte": 3,
+  "ultimoAggiornamento": "2027-01-01T13:23:38.265Z",
+  "dataRaccolta": "2027-01-01",
+  "totaleNotizie": 553,
+  "notizieValide": 280,
+  "notizieScartate": 273,
+  "nuoveAggiunte": 18,
   "archiviate": 0,
   "fonti": [
     {
@@ -60,7 +60,7 @@
       "nome": "Journal of Clinical Sport Psychology",
       "categoria": "studi",
       "stato": "ok",
-      "trovate": 7,
+      "trovate": 6,
       "errore": null
     },
     {
@@ -100,7 +100,7 @@
       "nome": "Google News (Inglese)",
       "categoria": "divulgazione",
       "stato": "ok",
-      "trovate": 2,
+      "trovate": 1,
       "errore": null
     }
   ]
