@@ -1,5 +1,68 @@
 [
   {
+    "id": "7a96ea07b409d2a8",
+    "titolo": "Resilience, interpersonal behaviors, and wellbeing in sub-elite athletes: a structural equation modeling approach.",
+    "abstract": "Subjective well-being in competitive sports can be linked to individual psychological resources and interpersonal experiences within the sporting environment. The objective was to determine whether resilience and interpersonal behaviors predict well-being among soccer players participating in the 2025 Copa Peru, hailing from the provinces of Puno and San Roman. A quantitative approach was…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265986/",
+    "doi": "10.3389/fpsyg.2026.1966112",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in psychology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-02",
+    "punteggio": 8,
+    "motivi": [
+      "+2 parola chiave: resilience",
+      "+2 parola chiave: well-being",
+      "+2 parola chiave: psychological",
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": false,
+    "altriLink": []
+  },
+  {
+    "id": "31c5c5e1763445c2",
+    "titolo": "Cross-sectional and longitudinal associations between body composition, strength, and explosive performance in trained male and female athletes.",
+    "abstract": "PURPOSE: To investigate the associations between body composition and sprinting, jumping, strength, and power performance in trained athletes, both cross-sectionally and longitudinally. METHODS: One hundred and twelve athletes (66 males, height: 186.9 ± 7.4 cm, weight: 84.4 ± 11.2 kg; 46 females, height: 170.4 ± 6.1 cm, weight: 67.3 ± 10.4 kg), with a mean age of 22.2 ± 4.5 y, from multiple…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43266500/",
+    "doi": "10.7717/peerj.22048",
+    "fonte": "pubmed",
+    "rivista": "PeerJ",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-02",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
+    "id": "ec5ee32e7ed9d2f2",
+    "titolo": "Multimodal temporal transformer for dynamic representation of the approach run and prediction of takeoff kinematics and jump performance in athletics.",
+    "abstract": "INTRODUCTION: The approach run largely determines takeoff mechanics and performance in athletic jumps, yet wearable sensor data are rarely linked to takeoff variables in a physically interpretable way. METHODS: We developed a biomechanically constrained multimodal deep learning framework that estimates takeoff velocity, angle and center of mass height and composes them into the jump result…",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43265947/",
+    "doi": "10.3389/fbioe.2026.2002294",
+    "fonte": "pubmed",
+    "rivista": "Frontiers in bioengineering and biotechnology",
+    "categoria": "studi",
+    "tipoStudio": "altro",
+    "dataPubblicazione": "2026-01-01",
+    "dataScoperta": "2027-01-02",
+    "punteggio": 2,
+    "motivi": [
+      "+1 parola chiave: athlete",
+      "+1 fonte accademica (PubMed)"
+    ],
+    "scartata": true,
+    "altriLink": []
+  },
+  {
     "id": "ccf99d92377c2a6e",
     "titolo": "Team identification and prosocial behavior among Chinese university student-athletes: the roles of psychological resilience and perceived motivational climate.",
     "abstract": "PURPOSE: This study examined associations between team identification and an aggregate score from the Prosocial and Antisocial Behavior in Sport Scale (PABSS) representing a broad constructive behavioral orientation among Chinese university student-athletes. Psychological resilience was examined as an indirect pathway, and task- and ego-involving climates were examined as moderators of the…",
